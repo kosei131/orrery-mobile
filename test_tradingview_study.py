@@ -269,7 +269,7 @@ class AlignedAccountTests(unittest.TestCase):
             valuation_source=xauusd_valuation_source(spec), expected_contract_size=100)
         inputs = dict(contract_spec=spec, expected_plan_sha256=digest, development_end_s=14400)
 
-        with patch('orrery_aligned_account_study.compare_sessions', return_value={}) as replay:
+        with patch('orrery_aligned_account_study.compare_sessions', return_value={'blocked_sessions': 0, 'sessions_with_open_positions': 0}) as replay:
             report = compare_xauusd_holdout([session], settings, **inputs)
             evaluator = replay.call_args.kwargs['pnl_quote']
             self.assertEqual(evaluator('XAUUSD', 'BUY', .25, 100, 102, 14400000), 50)
@@ -301,6 +301,10 @@ class AlignedAccountTests(unittest.TestCase):
         result = compare_xauusd_holdout([session], settings, cost_spec=costs, **inputs)
         self.assertEqual(result['cost_spec'], costs)
         self.assertEqual(result['blocked_sessions'], 1)
+        self.assertFalse(result['all_sessions_replayed'])
+        self.assertFalse(result['all_positions_closed'])
+        self.assertFalse(result['six_month_backtest_complete'])
+        self.assertFalse(result['market_edge_verified'])
         self.assertFalse(result['cost_source_authenticity_verified'])
         for updated, reason in (
             (dict(costs, slippage=None), 'nonnegative'),
@@ -328,7 +332,7 @@ class AlignedAccountTests(unittest.TestCase):
         protocol = dict(development_end_s=14400, valuation_source='fixture/v1')
         plan = session_plan_sha256([session], settings, **protocol)
         digest = holdout_data_sha256([session])
-        with patch('orrery_aligned_account_study.compare_sessions', return_value={}) as replay:
+        with patch('orrery_aligned_account_study.compare_sessions', return_value={'blocked_sessions': 0, 'sessions_with_open_positions': 0}) as replay:
             result = compare_holdout([dict(session, path='relocated')], settings,
                                      expected_plan_sha256=plan, expected_data_sha256=digest,
                                      pnl_quote=account_fixture.pnl, **protocol)
@@ -472,3 +476,21 @@ class AccountEnginePinTests(unittest.TestCase):
                 return raw + b'\n# synthetic mutation\n' if path.name == name else raw
             with self.subTest(name=name), patch.object(Path, 'read_bytes', changed):
                 self.assertNotEqual(account_pipeline_sha256(), baseline)
+
+class HoldoutCompletenessTests(unittest.TestCase):
+    def test_missing_or_open_sessions_do_not_look_complete(self):
+        from unittest.mock import patch
+        from orrery_aligned_account_study import compare_holdout, session_plan_sha256
+        sessions = [dict(start_s=14400, end_s=28800, raw_csvs=None, path=None, catalog_sha256=None)]
+        protocol = dict(development_end_s=14400, valuation_source='synthetic/v1')
+        digest = session_plan_sha256(sessions, {}, **protocol)
+        for blocked, opened in ((1,0), (0,1), (0,0)):
+            with self.subTest(blocked=blocked, opened=opened), patch(
+                    'orrery_aligned_account_study.compare_sessions',
+                    return_value=dict(blocked_sessions=blocked, sessions_with_open_positions=opened)):
+                result = compare_holdout(sessions, {}, expected_plan_sha256=digest,
+                                         pnl_quote=account_fixture.pnl, **protocol)
+                self.assertEqual(result['all_sessions_replayed'], blocked == 0)
+                self.assertEqual(result['all_positions_closed'], blocked == 0 and opened == 0)
+                self.assertFalse(result['six_month_backtest_complete'])
+                self.assertFalse(result['market_edge_verified'])

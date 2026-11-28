@@ -256,6 +256,10 @@ def compare_holdout(sessions, settings, *, expected_plan_sha256,
         raise ValueError('Holdout data SHA256 mismatch')
     result = compare_sessions(sessions, settings, pnl_quote=pnl_quote, **account_assumptions)
     return dict(result, plan_sha256=digest, data_sha256=data_digest,
+                all_sessions_replayed=result['blocked_sessions'] == 0,
+                all_positions_closed=(result['blocked_sessions'] == 0
+                                      and result['sessions_with_open_positions'] == 0),
+                six_month_backtest_complete=False, market_edge_verified=False,
                 pipeline_sha256=pipeline_digest,
                 development_end_s=development_end_s,
                 valuation_source=valuation_source)
