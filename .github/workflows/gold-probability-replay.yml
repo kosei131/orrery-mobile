@@ -6,6 +6,10 @@ on:
       - orrery_gold_expectancy_study.py
       - orrery_gold_entry_friction_study.py
       - orrery_gold_entry_routing.py
+      - orrery_gold_h1_entry_benchmark.py
+      - test_gold_h1_entry_benchmark.py
+      - orrery_gold_benchmark_panel.py
+      - test_orrery_gold_benchmark_panel.py
       - orrery_gold_h1_initial_motion.py
       - test_gold_h1_initial_motion.py
       - orrery_gold_h1_excursion.py
@@ -50,14 +54,14 @@ jobs:
               curl -fsS --retry 2 --max-time 30 "$base/xauusd/$side/m1/xauusd_${side}_m1_2025_$month.csv" -o "$temp/prior/${side}_2025_$month.csv"
             done
           done
-          python3 -m unittest -v test_gold_session_hourly test_gold_hourly_trend test_gold_clock_audit test_gold_h1_state test_gold_h1_vhf_rising test_gold_h1_q2 test_gold_h1_excursion test_gold_h1_half_target test_gold_h1_initial_motion
+          python3 -m unittest -v test_gold_session_hourly test_gold_hourly_trend test_gold_clock_audit test_gold_h1_state test_gold_h1_vhf_rising test_gold_h1_q2 test_gold_h1_excursion test_gold_h1_half_target test_gold_h1_initial_motion test_gold_h1_entry_benchmark test_orrery_gold_benchmark_panel
           python3 orrery_gold_session_hourly.py "$temp/current" "$temp/prior" "$RUNNER_TEMP/gold_session_hourly_results.json"
           python3 orrery_gold_h1_state.py "$temp/current" "$temp/prior" "$RUNNER_TEMP/gold_h1_state_results.json"
           python3 orrery_gold_h1_vhf_rising.py "$temp/current" "$temp/prior" "$RUNNER_TEMP/gold_h1_vhf_rising_results.json"
           python3 orrery_gold_probability_study.py "$temp/current" "$temp/prior"
           python3 orrery_gold_expectancy_study.py "$temp/current" "$temp/prior"
           python3 orrery_gold_entry_friction_study.py "$temp/current" "$temp/prior"
-      - name: Replay independent Gold Q2 history
+      - name: Replay separate Gold Q2 history
         shell: bash
         run: |
           set -euo pipefail
@@ -79,6 +83,7 @@ jobs:
           python3 orrery_gold_h1_excursion.py "$GOLD_H1_ARCHIVE_CURRENT" "$GOLD_H1_ARCHIVE_PRIOR" "$temp" "$RUNNER_TEMP/gold_h1_excursion_results.json"
           python3 orrery_gold_h1_half_target.py "$GOLD_H1_ARCHIVE_CURRENT" "$GOLD_H1_ARCHIVE_PRIOR" "$temp" "$RUNNER_TEMP/gold_h1_half_target_results.json"
           python3 orrery_gold_h1_initial_motion.py "$GOLD_H1_ARCHIVE_CURRENT" "$GOLD_H1_ARCHIVE_PRIOR" "$temp" "$RUNNER_TEMP/gold_h1_initial_motion_results.json"
+          python3 orrery_gold_h1_entry_benchmark.py "$GOLD_H1_ARCHIVE_CURRENT" "$GOLD_H1_ARCHIVE_PRIOR" "$temp" "$RUNNER_TEMP/gold_h1_entry_benchmark_results.json"
       - name: Save session hourly research results
         uses: actions/upload-artifact@v4
         with:
@@ -91,4 +96,5 @@ jobs:
             ${{ runner.temp }}/gold_h1_excursion_results.json
             ${{ runner.temp }}/gold_h1_half_target_results.json
             ${{ runner.temp }}/gold_h1_initial_motion_results.json
+            ${{ runner.temp }}/gold_h1_entry_benchmark_results.json
           if-no-files-found: error

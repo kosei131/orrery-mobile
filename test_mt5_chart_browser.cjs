@@ -1,6 +1,6 @@
 // Render the actual dashboard HTML with intercepted synthetic responses only.
 const {chromium}=require('playwright');const {execFileSync}=require('node:child_process');const assert=require('node:assert/strict');
-(async()=>{const html=execFileSync('python',['-c','import mt5_local_dashboard as d; print(d.HTML)'],{encoding:'utf8'});const b=await chromium.launch({headless:true,channel:process.env.ORRERY_BROWSER_CHANNEL||undefined});try{const p=await b.newPage({viewport:{width:390,height:844}});let errors=0;p.on('pageerror',()=>errors++);let mode='available';let extra={};
+(async()=>{const html=execFileSync('python',['-c','import mt5_local_dashboard as d; print(d.HTML)'],{encoding:'utf8'});const b=await chromium.launch({headless:true,channel:process.env.ORRERY_BROWSER_CHANNEL||undefined,executablePath:process.env.ORRERY_BROWSER_EXECUTABLE||undefined});try{const p=await b.newPage({viewport:{width:390,height:844}});let errors=0;p.on('pageerror',()=>errors++);let mode='available';let extra={};
 await p.route('**/*',async r=>{const url=new URL(r.request().url());if(url.pathname==='/')return r.fulfill({contentType:'text/html',body:html});if(url.pathname==='/api/snapshot'){const data={...extra,status:mode==='simulated'?'SIMULATED_TEST_DATA':'READ_ONLY_DEMO',broker_server:'TEST_ONLY',account_last4:'0000',checked_at_utc:'FIXTURE',balance:100,equity:100,margin_free:100,currency:'USD',positions:[],quotes:[],history_7d_count:0,analysis:{charts:[{symbol:'XAUUSD',timeframe:'5m',status:'RESEARCH_LEVELS_ONLY',levels:[{kind:'NEAREST_SUPPORT',price:99.5}],indicators:{atr:1,adx:25,ema_fast:100,ema_slow:99},reference_plans:[{side:'BUY',reference_entry:100,structural_sl:99.5,structural_tp:102,gross_reward_risk:4}]}]},charts:['5m','15m','4H'].map(timeframe=>({symbol:'XAUUSD',timeframe,status:mode==='available'?'CLOSED_BARS_AVAILABLE':'STALE',bars:mode==='available'?[{open:100,close:101,low:99,high:102},{open:101,close:100,low:99,high:102},{open:100,close:100,low:99,high:101}]:[]}))};return r.fulfill({json:data});}return r.abort()});
 await p.goto('http://127.0.0.1:8765/#TEST_FIXTURE');await p.waitForFunction(()=>document.querySelectorAll('#charts rect').length===3);assert.equal(await p.locator('#charts svg').count(),1);assert.match(await p.locator('#analysis').textContent(),/\u69cb\u9020SL/);assert.match(await p.locator('#analysis').textContent(),/\u7d14\u671f\u5f85\u5024: \u672a\u691c\u8a3c/);assert.equal(await p.locator('#charts text').count(),1);
 const archived=JSON.parse(execFileSync('python',['-c',"from orrery_halftrend_panel import load_panel;from hashlib import sha256;from pathlib import Path;import json;p=Path('research_evidence/local-history-20261101/tradingview_halftrend_cohorts.json');print(json.dumps(load_panel(p,sha256(p.read_bytes()).hexdigest())))"],{encoding:'utf8'}));
@@ -20,6 +20,16 @@ assert.match(await p.locator('#entryArchive').textContent(),/正式LSR02とは�
 assert.match(await p.locator('#entryArchive').textContent(),/CONFIRMATION_SWEEP_EXTREME.*取引案 22.*モデル決着 13.*未評価 9/);
 assert.match(await p.locator('#entryArchive').textContent(),/EXPIRED.*11/);
 assert.match(await p.locator('#entryArchive').textContent(),/timeout終値評価/);
+assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+const benchmark=JSON.parse(execFileSync('python',['-c',"from orrery_gold_benchmark_panel import load_panel;from hashlib import sha256;from pathlib import Path;import json;p=Path('research_evidence/local-history-20261101/gold_h1_entry_benchmark_results.json');print(json.dumps(load_panel(p,sha256(p.read_bytes()).hexdigest())))"],{encoding:'utf8'}));
+extra={...extra,gold_benchmark_archive:benchmark};
+await p.locator('#refresh').click();
+await p.waitForFunction(()=>document.getElementById('goldBenchmarkArchive').textContent.includes('比較群中央値'));
+assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/戦略全体/);
+assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/平均 -0.0020R/);
+assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/比較不足 4件/);
+assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/予測確率・p値ではありません/);
+if(process.env.ORRERY_BENCHMARK_SCREENSHOT)await p.locator('#goldBenchmarkArchive').screenshot({path:process.env.ORRERY_BENCHMARK_SCREENSHOT});
 assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
 const readiness=JSON.parse(execFileSync('python',['-c',"from orrery_prospective_status import current_status;from datetime import datetime;import json;print(json.dumps(current_status(datetime.fromisoformat('2026-11-03T05:07:00+00:00'))))"],{encoding:'utf8'}));
 extra={...extra,prospective_readiness:readiness};
@@ -47,6 +57,8 @@ await p.waitForFunction(()=>document.getElementById('prospectiveArchive').textCo
 assert.match(await p.locator('#prospectiveArchive').textContent(),/未読込/);
 await p.evaluate(()=>drawProspectiveStatus({}));
 assert.match(await p.locator('#prospectiveStatus').textContent(),/未読込/);
+await p.evaluate(()=>drawGoldBenchmarkArchive({}));
+assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/未読込/);
 await p.evaluate(()=>drawEntryArchive({}));
 assert.match(await p.locator('#entryArchive').textContent(),/未読込/);
 await p.evaluate(()=>drawHalftrendArchive({}));
