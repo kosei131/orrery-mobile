@@ -18,6 +18,7 @@ TradingView/OANDA取得用connectorもdirectoryで該当能力を確認できな
 `orrery_oanda_practice_capture.py`はOANDA公式のfxTrade Practiceホストに固定。
 ライブ環境、任意URL、注文、残高照会、口座一覧取得への切替機能はない。
 XAU_USDのみ、M5/M15/H4の順に3 GET。各時間足最大500本、各応答4MiB、20秒上限。
+新規接続は0.6秒以上空け、毎秒2新規接続の公式上限以内にする。
 リトライなし。エラーが出た時点で停止する。
 
 公式仕様：
@@ -70,9 +71,9 @@ original_halftrend_plan_eligible=false、tradingview_source_equivalence_verified
 
 ## 検証
 
-新規12件：デモ専用GET、Gold/BA/UTC、認証不足時の無通信、改変/未来/未確定/
+新規13件：デモ専用GET、Gold/BA/UTC、認証不足時の無通信、改変/未来/未確定/
 crossed quote/重複JSON拒否、429時1要求停止、出力/例外への秘密情報非表示、
 既存出力保持、部分成功を完全取得としないことを模擬応答で確認。
 
-Python全1,524件中1,519成功・5skip・失敗0。既存polling検査も成功。
+Python全1,525件中1,520成功・5skip・失敗0。既存polling検査も成功。
 元HalfTrend40ソース/計画、新Q1固定44pinsは一致。注文・マージ・外部公開なし。

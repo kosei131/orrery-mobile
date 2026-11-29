@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
+import time
 import urllib.request
 from urllib.parse import urlencode
 
@@ -123,6 +124,8 @@ def capture(output, *, account, token, now, count=120, download=request_page):
     prepared=[]
     for frame in FRAMES:
         # Exactly three sequential GETs; no retries and stop immediately on errors.
+        if prepared:
+            time.sleep(0.6)  # Stay below two new connections/second, including fast responses.
         raw=download(account,token,frame,now,count)
         page,audit=decode(raw,frame,now,count)
         prepared.append((frame,raw,page,audit))

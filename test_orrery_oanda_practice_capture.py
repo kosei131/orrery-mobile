@@ -42,6 +42,11 @@ class CaptureTests(unittest.TestCase):
         content=''.join(x.read_text() for x in self.out.iterdir())
         self.assertNotIn(ACCOUNT,content);self.assertNotIn(TOKEN,content)
         self.assertEqual(r['frames']['H4']['confirmed'],1)
+    def test_success_spaces_new_connections_without_retry(self):
+        with patch('orrery_oanda_practice_capture.time.sleep') as pause:
+            self.collect()
+        self.assertEqual(pause.call_args_list,[unittest.mock.call(0.6),unittest.mock.call(0.6)])
+
     def test_incomplete_not_used_but_source_preserved(self):
         p=page();c=deepcopy(p['candles'][0]);c.update(time='2026-11-28T12:00:00Z',complete=False);p['candles'].append(c)
         clean,a=decode(raw(p),'M5',NOW,120)
