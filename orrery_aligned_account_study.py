@@ -172,7 +172,14 @@ def compare_sessions(sessions, settings, **account_inputs):
         row['zero_candidate_arms'] = empty
         sessions_without_candidates += all(count == 0 for count in counts.values())
         zero_candidate_arms.update(empty)
+    declared_seconds = sum(row['end_s'] - row['start_s'] for row in rows)
+    replayed_seconds = sum(row['end_s'] - row['start_s'] for row in rows
+                           if row['result']['accounts'] is not None)
     return dict(sessions=rows, completed_sessions=completed,
+                declared_session_seconds=declared_seconds,
+                replayed_session_seconds=replayed_seconds,
+                blocked_session_seconds=declared_seconds - replayed_seconds,
+                replayed_session_fraction=replayed_seconds / declared_seconds,
                 sessions_without_candidates=sessions_without_candidates,
                 zero_candidate_sessions_by_arm=dict(zero_candidate_arms),
                 sessions_with_open_positions=sessions_with_open_positions,

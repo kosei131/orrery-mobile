@@ -201,6 +201,10 @@ class AlignedAccountTests(unittest.TestCase):
                                            path='catalog', expected_catalog_sha256='digest',
                                            expected_start_s=14400, slippage=.1)
         self.assertEqual(result['completed_sessions'], 1)
+        self.assertEqual(result['declared_session_seconds'], 43200)
+        self.assertEqual(result['replayed_session_seconds'], 28800)
+        self.assertEqual(result['blocked_session_seconds'], 14400)
+        self.assertAlmostEqual(result['replayed_session_fraction'], 2/3)
         self.assertEqual(result['sessions_without_candidates'], 0)
         self.assertEqual(result['zero_candidate_sessions_by_arm'], {'VHF03': 1})
         self.assertEqual(result['sessions'][1]['zero_candidate_arms'], ['VHF03'])
