@@ -31,6 +31,14 @@ assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/比較不�
 assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/予測確率・p値ではありません/);
 if(process.env.ORRERY_BENCHMARK_SCREENSHOT)await p.locator('#goldBenchmarkArchive').screenshot({path:process.env.ORRERY_BENCHMARK_SCREENSHOT});
 assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+const q1=JSON.parse(execFileSync('python',['-c',"from orrery_gold_q1_panel import load_panel;from hashlib import sha256;from pathlib import Path;import json;p=Path('research_evidence/local-history-20261101/gold_h1_q1_results.json');print(json.dumps(load_panel(p,sha256(p.read_bytes()).hexdigest())))"],{encoding:'utf8'}));
+extra={...extra,gold_q1_validation:q1};
+await p.locator('#refresh').click();
+await p.waitForFunction(()=>document.getElementById('goldQ1Validation').textContent.includes('TP_05R'));
+assert.match(await p.locator('#goldQ1Validation').textContent(),/平均 -0.1520R/);
+assert.match(await p.locator('#goldQ1Validation').textContent(),/採用保留/);
+assert.match(await p.locator('#goldQ1Validation').textContent(),/口座DDではありません/);
+assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
 const readiness=JSON.parse(execFileSync('python',['-c',"from orrery_prospective_status import current_status;from datetime import datetime;import json;print(json.dumps(current_status(datetime.fromisoformat('2026-11-03T05:07:00+00:00'))))"],{encoding:'utf8'}));
 extra={...extra,prospective_readiness:readiness};
 await p.locator('#refresh').click();
@@ -57,6 +65,8 @@ await p.waitForFunction(()=>document.getElementById('prospectiveArchive').textCo
 assert.match(await p.locator('#prospectiveArchive').textContent(),/未読込/);
 await p.evaluate(()=>drawProspectiveStatus({}));
 assert.match(await p.locator('#prospectiveStatus').textContent(),/未読込/);
+await p.evaluate(()=>drawGoldQ1Validation({}));
+assert.match(await p.locator('#goldQ1Validation').textContent(),/未読込/);
 await p.evaluate(()=>drawGoldBenchmarkArchive({}));
 assert.match(await p.locator('#goldBenchmarkArchive').textContent(),/未読込/);
 await p.evaluate(()=>drawEntryArchive({}));

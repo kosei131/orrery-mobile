@@ -67,7 +67,7 @@ class H1Q1Tests(unittest.TestCase):
             for month in (1,2,3):
                 path=root/f'ask_2025_{month:02}.csv';raw=path.read_bytes().replace(b'100.1',b'99.1').replace(b'100.3',b'99.3').replace(b'99.89999999999999',b'98.9').replace(b'100.19999999999999',b'99.2')
                 path.write_bytes(raw);manifest['files'][path.name].update(git_blob_sha=sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest(),bytes=len(raw))
-            with self.assertRaises(ValueError):load_q1(root,manifest)
+            with self.assertRaisesRegex(ValueError,'Crossed quotes'):load_q1(root,manifest)
 
 
 if __name__=='__main__':unittest.main()

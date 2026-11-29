@@ -1,0 +1,618 @@
+{
+  "study": "gold_h1_q1_fixed_validation_v1",
+  "start_utc": 1735689600,
+  "end_utc_exclusive": 1743465600,
+  "complete_h1": 1439,
+  "passing_signals": 51,
+  "arms": {
+    "TP_05R": {
+      "candidates": 37,
+      "resolved": 37,
+      "statuses": {
+        "RESOLVED_REFERENCE": 37
+      },
+      "exit_reasons": {
+        "TP_TOUCH": 14,
+        "SESSION_CLOSE": 9,
+        "TIMEOUT_CLOSE": 4,
+        "SL_TOUCH": 10
+      },
+      "scenarios": [
+        {
+          "additional_cost_price": 0,
+          "mean_resolved_r": -0.13083895941738324,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.609997101913909,
+          "resolved_sequence_drawdown_r": 7.818841080203155
+        },
+        {
+          "additional_cost_price": 0.3,
+          "mean_resolved_r": -0.15196776446849727,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.5619718132352555,
+          "resolved_sequence_drawdown_r": 8.384973779503067
+        },
+        {
+          "additional_cost_price": 0.6,
+          "mean_resolved_r": -0.1730965695196113,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.5170162675476826,
+          "resolved_sequence_drawdown_r": 8.951106478802979
+        }
+      ],
+      "gross_total_resolved_r": -4.84104149844318,
+      "extra_cost_total_resolved_r": 0.7817657868912189,
+      "net_total_resolved_r": -5.622807285334399,
+      "net_mean_all_candidates_r": -0.15196776446849727,
+      "descriptive_win_fraction_wilson95": [
+        0.3103856980437303,
+        0.6161595310782052
+      ],
+      "by_exit_reason": {
+        "SESSION_CLOSE": {
+          "count": 9,
+          "net_total_r": -0.634334527013579
+        },
+        "SL_TOUCH": {
+          "count": 10,
+          "net_total_r": -10.23099621601146
+        },
+        "TIMEOUT_CLOSE": {
+          "count": 4,
+          "net_total_r": -1.4496922447407967
+        },
+        "TP_TOUCH": {
+          "count": 14,
+          "net_total_r": 6.692215702431437
+        }
+      },
+      "skipped": {
+        "OCCUPIED_OR_UNKNOWN_OUTCOME": 9,
+        "CLOSED_OR_PERIOD_END": 5
+      },
+      "resolved_per_calendar_week": 2.8777777777777778,
+      "by_utc_month": {
+        "2025-01": {
+          "candidates": 9,
+          "resolved": 9,
+          "statuses": {
+            "RESOLVED_REFERENCE": 9
+          },
+          "exit_reasons": {
+            "TP_TOUCH": 2,
+            "SESSION_CLOSE": 2,
+            "TIMEOUT_CLOSE": 3,
+            "SL_TOUCH": 2
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.2506247254944524,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.3071609165233748,
+              "resolved_sequence_drawdown_r": 3.189328450318141
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.27403556441038224,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.2758946405040462,
+              "resolved_sequence_drawdown_r": 3.3151763465468482
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.29744640332631206,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.24727286687748118,
+              "resolved_sequence_drawdown_r": 3.4410242427755557
+            }
+          ],
+          "gross_total_resolved_r": -2.2556225294500716,
+          "extra_cost_total_resolved_r": 0.21069755024336856,
+          "net_total_resolved_r": -2.46632007969344,
+          "net_mean_all_candidates_r": -0.27403556441038224,
+          "descriptive_win_fraction_wilson95": [
+            0.06322510711784671,
+            0.5474110308930111
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.12073750712630292
+            },
+            "SL_TOUCH": {
+              "count": 2,
+              "net_total_r": -2.046630800606275
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 3,
+              "net_total_r": -1.2386554805877203
+            },
+            "TP_TOUCH": {
+              "count": 2,
+              "net_total_r": 0.9397037086268584
+            }
+          }
+        },
+        "2025-02": {
+          "candidates": 8,
+          "resolved": 8,
+          "statuses": {
+            "RESOLVED_REFERENCE": 8
+          },
+          "exit_reasons": {
+            "TP_TOUCH": 2,
+            "TIMEOUT_CLOSE": 1,
+            "SESSION_CLOSE": 4,
+            "SL_TOUCH": 1
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.07532332952818054,
+              "positive_rate_pct": 50.0,
+              "pf": 0.7169379921576632,
+              "resolved_sequence_drawdown_r": 1.649311757364631
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.09319318860696828,
+              "positive_rate_pct": 50.0,
+              "pf": 0.660581621741359,
+              "resolved_sequence_drawdown_r": 1.7330364405364094
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.11106304768575605,
+              "positive_rate_pct": 50.0,
+              "pf": 0.60759645908947,
+              "resolved_sequence_drawdown_r": 1.8167611237081878
+            }
+          ],
+          "gross_total_resolved_r": -0.6025866362254443,
+          "extra_cost_total_resolved_r": 0.14295887263030202,
+          "net_total_resolved_r": -0.7455455088557463,
+          "net_mean_all_candidates_r": -0.09319318860696829,
+          "descriptive_win_fraction_wilson95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.4744855986811303
+            },
+            "SL_TOUCH": {
+              "count": 1,
+              "net_total_r": -1.0180945569849298
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 1,
+              "net_total_r": -0.21103676415307637
+            },
+            "TP_TOUCH": {
+              "count": 2,
+              "net_total_r": 0.9580714109633902
+            }
+          }
+        },
+        "2025-03": {
+          "candidates": 20,
+          "resolved": 20,
+          "statuses": {
+            "RESOLVED_REFERENCE": 20
+          },
+          "exit_reasons": {
+            "SL_TOUCH": 7,
+            "TP_TOUCH": 10,
+            "SESSION_CLOSE": 3
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.09914161663838321,
+              "positive_rate_pct": 55.0,
+              "pf": 0.7178827151489952,
+              "resolved_sequence_drawdown_r": 4.4606319145276325
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.12054708483926062,
+              "positive_rate_pct": 55.0,
+              "pf": 0.666724088225688,
+              "resolved_sequence_drawdown_r": 4.700709989013848
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.14195255304013804,
+              "positive_rate_pct": 55.0,
+              "pf": 0.6183940535959167,
+              "resolved_sequence_drawdown_r": 4.9407880635000785
+            }
+          ],
+          "gross_total_resolved_r": -1.9828323327676642,
+          "extra_cost_total_resolved_r": 0.42810936401754834,
+          "net_total_resolved_r": -2.4109416967852124,
+          "net_mean_all_candidates_r": -0.12054708483926062,
+          "descriptive_win_fraction_wilson95": [
+            0.34208534245034233,
+            0.7418021417443759
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 3,
+              "net_total_r": -0.03911142120614575
+            },
+            "SL_TOUCH": {
+              "count": 7,
+              "net_total_r": -7.166270858420255
+            },
+            "TP_TOUCH": {
+              "count": 10,
+              "net_total_r": 4.794440582841188
+            }
+          }
+        }
+      }
+    },
+    "TP_2R": {
+      "candidates": 35,
+      "resolved": 35,
+      "statuses": {
+        "RESOLVED_REFERENCE": 35
+      },
+      "exit_reasons": {
+        "TIMEOUT_CLOSE": 14,
+        "SESSION_CLOSE": 10,
+        "SL_TOUCH": 10,
+        "TP_TOUCH": 1
+      },
+      "scenarios": [
+        {
+          "additional_cost_price": 0,
+          "mean_resolved_r": -0.10544267196570321,
+          "positive_rate_pct": 40.0,
+          "pf": 0.7034008441690807,
+          "resolved_sequence_drawdown_r": 6.9046764772283264
+        },
+        {
+          "additional_cost_price": 0.3,
+          "mean_resolved_r": -0.12638377709595863,
+          "positive_rate_pct": 40.0,
+          "pf": 0.6567571677111206,
+          "resolved_sequence_drawdown_r": 7.442249405006413
+        },
+        {
+          "additional_cost_price": 0.6,
+          "mean_resolved_r": -0.147324882226214,
+          "positive_rate_pct": 40.0,
+          "pf": 0.6132237276336336,
+          "resolved_sequence_drawdown_r": 8.028560268072004
+        }
+      ],
+      "gross_total_resolved_r": -3.6904935187996126,
+      "extra_cost_total_resolved_r": 0.732938679558939,
+      "net_total_resolved_r": -4.423432198358552,
+      "net_mean_all_candidates_r": -0.12638377709595863,
+      "descriptive_win_fraction_wilson95": [
+        0.2555072885938059,
+        0.5642729098710749
+      ],
+      "by_exit_reason": {
+        "SESSION_CLOSE": {
+          "count": 10,
+          "net_total_r": -0.6841055801690518
+        },
+        "SL_TOUCH": {
+          "count": 10,
+          "net_total_r": -10.231771789389473
+        },
+        "TIMEOUT_CLOSE": {
+          "count": 14,
+          "net_total_r": 4.517027563183771
+        },
+        "TP_TOUCH": {
+          "count": 1,
+          "net_total_r": 1.9754176080162016
+        }
+      },
+      "skipped": {
+        "OCCUPIED_OR_UNKNOWN_OUTCOME": 11,
+        "CLOSED_OR_PERIOD_END": 5
+      },
+      "resolved_per_calendar_week": 2.7222222222222223,
+      "by_utc_month": {
+        "2025-01": {
+          "candidates": 9,
+          "resolved": 9,
+          "statuses": {
+            "RESOLVED_REFERENCE": 9
+          },
+          "exit_reasons": {
+            "TIMEOUT_CLOSE": 5,
+            "SESSION_CLOSE": 2,
+            "SL_TOUCH": 2
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.1868202306926812,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.4835451404379732,
+              "resolved_sequence_drawdown_r": 3.1893284503181416
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.21023106960861104,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.4444901903017565,
+              "resolved_sequence_drawdown_r": 3.3151763465468487
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.23364190852454086,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.40873850880618756,
+              "resolved_sequence_drawdown_r": 3.4410242427755557
+            }
+          ],
+          "gross_total_resolved_r": -1.6813820762341307,
+          "extra_cost_total_resolved_r": 0.21069755024336856,
+          "net_total_resolved_r": -1.8920796264774993,
+          "net_mean_all_candidates_r": -0.21023106960861104,
+          "descriptive_win_fraction_wilson95": [
+            0.06322510711784671,
+            0.5474110308930111
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.12073750712630292
+            },
+            "SL_TOUCH": {
+              "count": 2,
+              "net_total_r": -2.046630800606275
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 5,
+              "net_total_r": 0.27528868125507894
+            }
+          }
+        },
+        "2025-02": {
+          "candidates": 8,
+          "resolved": 8,
+          "statuses": {
+            "RESOLVED_REFERENCE": 8
+          },
+          "exit_reasons": {
+            "TIMEOUT_CLOSE": 2,
+            "TP_TOUCH": 1,
+            "SESSION_CLOSE": 4,
+            "SL_TOUCH": 1
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": 0.07403362216679452,
+              "positive_rate_pct": 50.0,
+              "pf": 1.278215340049905,
+              "resolved_sequence_drawdown_r": 1.649311757364631
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": 0.056163763088006774,
+              "positive_rate_pct": 50.0,
+              "pf": 1.2045537197426508,
+              "resolved_sequence_drawdown_r": 1.7330364405364092
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": 0.03829390400921901,
+              "positive_rate_pct": 50.0,
+              "pf": 1.1352984979398568,
+              "resolved_sequence_drawdown_r": 1.816761123708188
+            }
+          ],
+          "gross_total_resolved_r": 0.5922689773343561,
+          "extra_cost_total_resolved_r": 0.14295887263030202,
+          "net_total_resolved_r": 0.4493101047040541,
+          "net_mean_all_candidates_r": 0.05616376308800676,
+          "descriptive_win_fraction_wilson95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.4744855986811303
+            },
+            "SL_TOUCH": {
+              "count": 1,
+              "net_total_r": -1.0180945569849298
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.03352734764608731
+            },
+            "TP_TOUCH": {
+              "count": 1,
+              "net_total_r": 1.9754176080162016
+            }
+          }
+        },
+        "2025-03": {
+          "candidates": 18,
+          "resolved": 18,
+          "statuses": {
+            "RESOLVED_REFERENCE": 18
+          },
+          "exit_reasons": {
+            "SL_TOUCH": 7,
+            "TIMEOUT_CLOSE": 7,
+            "SESSION_CLOSE": 4
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.1445211344388799,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.6314416747659197,
+              "resolved_sequence_drawdown_r": 4.960631914527632
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.1655923709213948,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.5908278621004739,
+              "resolved_sequence_drawdown_r": 5.120778181428905
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.18666360740390975,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.5526620040553794,
+              "resolved_sequence_drawdown_r": 5.377122625519982
+            }
+          ],
+          "gross_total_resolved_r": -2.6013804198998383,
+          "extra_cost_total_resolved_r": 0.3792822566852684,
+          "net_total_resolved_r": -2.9806626765851068,
+          "net_mean_all_candidates_r": -0.1655923709213948,
+          "descriptive_win_fraction_wilson95": [
+            0.24559518127005633,
+            0.6628358435795723
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.08888247436161859
+            },
+            "SL_TOUCH": {
+              "count": 7,
+              "net_total_r": -7.167046431798268
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 7,
+              "net_total_r": 4.27526622957478
+            }
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "source_files": {
+      "bid_2025_01.csv": {
+        "sha256": "4596e50b3fb203e12a9eee24942e0d22db8a2e409b71f9546a1e6ee6f80233a0",
+        "rows": 44640,
+        "first_open_utc": "2025-01-01T00:00:00+00:00",
+        "last_open_utc": "2025-01-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2945
+      },
+      "bid_2025_02.csv": {
+        "sha256": "59c6380fcccc11883f74d09bbc3fc7cddf093d0e8c00e8d6826cf19fe7350e58",
+        "rows": 40320,
+        "first_open_utc": "2025-02-01T00:00:00+00:00",
+        "last_open_utc": "2025-02-28T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "bid_2025_03.csv": {
+        "sha256": "24b0bfbf3baa5d2bd314cb081a78835b182e1bb410d916e47479a780618874cb",
+        "rows": 44640,
+        "first_open_utc": "2025-03-01T00:00:00+00:00",
+        "last_open_utc": "2025-03-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "ask_2025_01.csv": {
+        "sha256": "b8c99a0e1b2f40c0eb8348364ca22b4c81ae395baf43547bec16e7ca41163617",
+        "rows": 44640,
+        "first_open_utc": "2025-01-01T00:00:00+00:00",
+        "last_open_utc": "2025-01-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2945
+      },
+      "ask_2025_02.csv": {
+        "sha256": "7f6c9348a43b99fadd6e8304d9c15108d14a328451b028353d52a7fa6ba0e355",
+        "rows": 40320,
+        "first_open_utc": "2025-02-01T00:00:00+00:00",
+        "last_open_utc": "2025-02-28T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "ask_2025_03.csv": {
+        "sha256": "4351c24c8855c0d644cf26d2060befda3d48aaccb3aa5cb51351852ad4a5f455",
+        "rows": 44640,
+        "first_open_utc": "2025-03-01T00:00:00+00:00",
+        "last_open_utc": "2025-03-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      }
+    },
+    "paired_minutes": 86744,
+    "unpaired_minutes": {
+      "bid": 0,
+      "ask": 0
+    },
+    "removed_flat_paired_minutes": 42856
+  },
+  "source_repository": "kevingtlin/Market-Data-Lab",
+  "source_revision": "b60bd71d0e34a42cb962daf688ff252e73f409ca",
+  "clock_audit": {
+    "minutes": {
+      "missing_open": 1636,
+      "missing_closed": 41220,
+      "present_open": 86744
+    },
+    "utc_h4_classes": {
+      "missing_scheduled_open_minutes": 16,
+      "complete_standard_h4": 313,
+      "complete_partial_session_h4": 68,
+      "no_scheduled_open_minutes": 143
+    },
+    "continuity": {
+      "H1": {
+        "strict_longest": 23,
+        "session_hypothesis": {
+          "longest_chain": 415,
+          "closed_gap_carries": 55,
+          "open_gap_resets": 8
+        }
+      },
+      "H4": {
+        "strict_longest": 5,
+        "session_hypothesis": {
+          "longest_chain": 5,
+          "closed_gap_carries": 0,
+          "open_gap_resets": 62
+        }
+      }
+    }
+  },
+  "plan_sha256": "2dc74958e66213c7519db67f54550d20c32d585ee78c91f94f46a855e036ead0",
+  "first_evaluation_in_saved_h1_workflow": true,
+  "historical_period_selected_before_outcomes": true,
+  "independent_holdout_verified": false,
+  "prospective_calendar_period": false,
+  "forecast_calibrated": false,
+  "execution_allowed": false,
+  "adoption_allowed": false,
+  "account_return_pct": null,
+  "account_max_dd_pct": null,
+  "full_result_sha256": "dbde8c0d61b32baf3fc3e0037a423d843000edee711f9a6b5a7bde3736eb883a"
+}

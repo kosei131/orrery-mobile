@@ -60,7 +60,9 @@ class GoldBenchmarkPanelTests(unittest.TestCase):
                     writer=csv.writer(stream);writer.writerow(['timestamp_utc','bid_open','bid_high','bid_low','bid_close'])
                     for i in range(100):writer.writerow([datetime.fromtimestamp(i*step,timezone.utc).isoformat(),100,102,99,101])
             process=subprocess.Popen([sys.executable,'-u','mt5_local_dashboard.py','--history-dir',tmp,
-                '--gold-benchmark-report',str(PATH),'--gold-benchmark-report-sha256',sha256(PATH.read_bytes()).hexdigest()],
+                '--gold-benchmark-report',str(PATH),'--gold-benchmark-report-sha256',sha256(PATH.read_bytes()).hexdigest(),
+                '--gold-q1-report','research_evidence/local-history-20261101/gold_h1_q1_results.json',
+                '--gold-q1-report-sha256',sha256(Path('research_evidence/local-history-20261101/gold_h1_q1_results.json').read_bytes()).hexdigest()],
                 stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
             try:
                 process.stdout.readline();line=process.stdout.readline()
@@ -74,6 +76,8 @@ class GoldBenchmarkPanelTests(unittest.TestCase):
                 self.assertNotIn('trials',panel)
                 self.assertIsNone(value['balance'])
                 self.assertFalse(panel['execution_allowed'])
+                self.assertEqual(value['gold_q1_validation']['arms']['TP_05R']['resolved'],37)
+                self.assertLess(value['gold_q1_validation']['arms']['TP_05R']['mean_r'],0)
             finally:
                 process.terminate()
                 try:process.wait(timeout=5)
