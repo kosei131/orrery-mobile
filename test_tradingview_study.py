@@ -498,3 +498,21 @@ class HoldoutCompletenessTests(unittest.TestCase):
                 self.assertEqual(result['all_positions_closed'], blocked == 0 and opened == 0)
                 self.assertFalse(result['six_month_backtest_complete'])
                 self.assertFalse(result['market_edge_verified'])
+
+class HoldoutObservationCutoffTests(unittest.TestCase):
+    def test_future_end_is_refused_without_changing_fixed_plan(self):
+        from unittest.mock import patch
+        from orrery_aligned_account_study import compare_holdout, session_plan_sha256
+        sessions=[dict(start_s=14400,end_s=28800,raw_csvs=None,path=None,catalog_sha256=None)]
+        protocol=dict(development_end_s=14400,valuation_source='synthetic/v1')
+        digest=session_plan_sha256(sessions,{},**protocol)
+        with patch('orrery_aligned_account_study.compare_sessions') as replay:
+            for cutoff in (28799, True, -1):
+                with self.subTest(cutoff=cutoff), self.assertRaises(ValueError):
+                    compare_holdout(sessions,{},expected_plan_sha256=digest,
+                                    observed_through_s=cutoff,pnl_quote=account_fixture.pnl,**protocol)
+            replay.assert_not_called()
+        result=compare_holdout(sessions,{},expected_plan_sha256=digest,
+                               observed_through_s=28800,pnl_quote=account_fixture.pnl,**protocol)
+        self.assertEqual(result['plan_sha256'],digest)
+        self.assertEqual(result['blocked_sessions'],1)

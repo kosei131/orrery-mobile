@@ -249,8 +249,14 @@ def account_pipeline_sha256():
 def compare_holdout(sessions, settings, *, expected_plan_sha256,
                     development_end_s, valuation_source, pnl_quote,
                     expected_data_sha256=None, expected_pipeline_sha256=None,
+                    observed_through_s=None,
                     **account_assumptions):
     """Replay only the declared protocol, using the separately supplied data."""
+    if observed_through_s is not None:
+        if type(observed_through_s) is not int or observed_through_s < 0:
+            raise ValueError('Explicit observed-through UTC seconds required')
+        if any(row['end_s'] > observed_through_s for row in sessions):
+            raise ValueError('Declared sessions extend beyond observed-through cutoff')
     digest = session_plan_sha256(sessions, settings, development_end_s=development_end_s,
                                 valuation_source=valuation_source, **account_assumptions)
     if digest != expected_plan_sha256:
@@ -308,6 +314,7 @@ def xauusd_cost_assumptions(spec):
 
 def compare_xauusd_holdout(sessions, settings, *, contract_spec, expected_plan_sha256,
                            development_end_s, cost_spec=None, expected_pipeline_sha256=None,
+                           observed_through_s=None,
                            **account_assumptions):
     """Use one pinned linear USD contract for the full declared holdout."""
     spec = dict(contract_spec)
@@ -337,6 +344,7 @@ def compare_xauusd_holdout(sessions, settings, *, contract_spec, expected_plan_s
         sessions, settings, expected_plan_sha256=expected_plan_sha256,
         development_end_s=development_end_s, valuation_source=source,
         pnl_quote=pnl_quote, expected_contract_size=size,
-        expected_pipeline_sha256=expected_pipeline_sha256, **account_assumptions)
+        expected_pipeline_sha256=expected_pipeline_sha256,
+        observed_through_s=observed_through_s, **account_assumptions)
     return dict(result, contract_spec=spec, cost_spec=None if cost_spec is None else dict(cost_spec),
                 broker_spec_authenticity_verified=False, cost_source_authenticity_verified=False)
