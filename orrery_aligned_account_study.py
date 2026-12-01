@@ -274,6 +274,10 @@ def compare_holdout(sessions, settings, *, expected_plan_sha256,
                                       and result['sessions_with_open_positions'] == 0),
                 six_month_backtest_complete=False, market_edge_verified=False,
                 pipeline_sha256=pipeline_digest,
+                observed_through_s=observed_through_s,
+                observation_cutoff_checked=observed_through_s is not None,
+                pipeline_pin_checked=expected_pipeline_sha256 is not None,
+                data_pin_checked=expected_data_sha256 is not None,
                 development_end_s=development_end_s,
                 valuation_source=valuation_source)
 

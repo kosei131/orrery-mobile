@@ -341,6 +341,7 @@ class AlignedAccountTests(unittest.TestCase):
                                      expected_plan_sha256=plan, expected_data_sha256=digest,
                                      pnl_quote=account_fixture.pnl, **protocol)
             self.assertEqual(result['data_sha256'], digest)
+            self.assertTrue(result['data_pin_checked'])
             self.assertEqual(replay.call_count, 1)
             for updated in (dict(session, raw_csvs=dict(raw, M5=b'changed')),
                             dict(session, catalog_sha256='changed'),
@@ -516,3 +517,7 @@ class HoldoutObservationCutoffTests(unittest.TestCase):
                                observed_through_s=28800,pnl_quote=account_fixture.pnl,**protocol)
         self.assertEqual(result['plan_sha256'],digest)
         self.assertEqual(result['blocked_sessions'],1)
+        self.assertEqual(result['observed_through_s'],28800)
+        self.assertTrue(result['observation_cutoff_checked'])
+        self.assertFalse(result['pipeline_pin_checked'])
+        self.assertFalse(result['data_pin_checked'])
