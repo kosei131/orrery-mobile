@@ -1,0 +1,10 @@
+{
+  "study": "gold_h1_q1_fixed_validation_v1",
+  "condition_freeze_commit": "91e13c988f76b425544d096a4c31e570425d5fbc",
+  "plan_sha256": "2dc74958e66213c7519db67f54550d20c32d585ee78c91f94f46a855e036ead0",
+  "result_sha256": "dbde8c0d61b32baf3fc3e0037a423d843000edee711f9a6b5a7bde3736eb883a",
+  "source_manifest_sha256": "396519e6a6f9592d4f13648b5325214ed62fb576cc6f437bc9fcf59aeb09f446",
+  "receipt_created_at_utc": "2026-11-29T03:31:27.391877+00:00",
+  "independent_holdout_verified": false,
+  "parameters_changed_after_evaluation": false
+}

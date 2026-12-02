@@ -1,0 +1,114 @@
+{
+  "study": "gold_current_data_availability_review_v1",
+  "checked_at_utc": "2026-11-29T06:43:49.438758+00:00",
+  "research_head": "f0313156309dd4fc5f3153eca0212a59c7f0f0c6",
+  "source_repository": "kevingtlin/Market-Data-Lab",
+  "source_head": "9d19afba6e1a1c2f9c4fbe85cb2fcf2778584dc7",
+  "source_commit_time": "2026-11-20T01:16:30+08:00",
+  "source_inventory_sha256": "859219f17988e65f577f0632aea74d6feae56b930fa98cabb75d19dde837c5dc",
+  "latest_listed_files": {
+    "bid": "xauusd/bid/m1/xauusd_bid_m1_2026_10.csv",
+    "ask": "xauusd/ask/m1/xauusd_ask_m1_2026_10.csv"
+  },
+  "november_m1_listed": false,
+  "current_intraday_bars_acquired": false,
+  "current_market_quote_verified": false,
+  "tradingview_candle_connector_available": false,
+  "oanda_api": {
+    "url": "https://developer.oanda.com/rest-live-v20/pricing-ep/",
+    "requires_bearer_authorization": true,
+    "requested": false,
+    "reason": "No authorized demo market-data session connected; do not open live accounts"
+  },
+  "oanda_holiday_notice": {
+    "url": "https://www.oanda.com/bvi-en/cfds/holiday-trading-hours/",
+    "division": "Global Markets BVI",
+    "nov27_metals_early_close_et": "2026-11-27T14:44:00-05:00",
+    "applicability_to_tradingview_feed_verified": false
+  },
+  "oanda_weekly_hours": {
+    "url": "https://www.oanda.com/bvi-en/cfds/hours-of-operation/",
+    "xauusd_ny": "Sun-Fri 18:05 - 16:59",
+    "source_division": "Global Markets BVI",
+    "current_feed_session_verified": false
+  },
+  "prospective_clock_status": {
+    "status": "NO_PROSPECTIVE_INPUT_ATTACHED",
+    "phase": "IN_PROGRESS",
+    "observed_at_utc": "2026-11-29T06:43:49.442541+00:00",
+    "plan_sha256": "580ec6b919f6da6e9adb8b0973f89f3af2112000dce56ca559899bd10803c434",
+    "start_open_utc": "2026-11-03T00:00:00Z",
+    "end_close_utc": "2026-12-01T00:00:00Z",
+    "start_hst": "2026-11-02T14:00:00-10:00",
+    "end_hst": "2026-11-30T14:00:00-10:00",
+    "closed_bar_cutoff_upper_bound_utc": "2026-11-29T06:43:49Z",
+    "elapsed_calendar_seconds": 2270629,
+    "planned_calendar_seconds": 2419200,
+    "frames": {
+      "5m": {
+        "interval_seconds": 300,
+        "earliest_evaluation_open_utc": "2026-11-03T00:00:00Z",
+        "latest_possible_nominal_open_utc": "2026-11-29T06:38:49Z",
+        "actual_bar_count": null,
+        "feed_grid_verified": false
+      },
+      "15m": {
+        "interval_seconds": 900,
+        "earliest_evaluation_open_utc": "2026-11-03T00:00:00Z",
+        "latest_possible_nominal_open_utc": "2026-11-29T06:28:49Z",
+        "actual_bar_count": null,
+        "feed_grid_verified": false
+      },
+      "4H": {
+        "interval_seconds": 14400,
+        "earliest_evaluation_open_utc": "2026-11-03T00:00:00Z",
+        "latest_possible_nominal_open_utc": "2026-11-29T02:43:49Z",
+        "actual_bar_count": null,
+        "feed_grid_verified": false
+      }
+    },
+    "source_declared": "OANDA:XAUUSD via TradingView MCP",
+    "prospective_candidates": null,
+    "net_expectancy_r": null,
+    "account_return_pct": null,
+    "complete_session_coverage_verified": false,
+    "data_acquired": false,
+    "execution_allowed": false,
+    "adopted": false,
+    "limitation": "Clock bounds only, not observed bars, session coverage or data availability. No prospective input attached to this view."
+  },
+  "net_expectancy_r": null,
+  "account_return_pct": null,
+  "execution_allowed": false,
+  "adoption_allowed": false,
+  "source_inventory_counts": {
+    "bid": 204,
+    "ask": 204
+  },
+  "latest_listed_blobs": [
+    {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2026_08.csv",
+      "git_blob_sha": "8c1b3f514c58878098968b4695b0875115e4f6ab"
+    },
+    {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2026_09.csv",
+      "git_blob_sha": "25af18907731147c1d8696e88b98332aba5c3cf0"
+    },
+    {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2026_10.csv",
+      "git_blob_sha": "bb13bfbd1518e405b400b53172a78eb2e6ca40c4"
+    },
+    {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2026_08.csv",
+      "git_blob_sha": "bbc0ec334863388d6d6230a032eec52fc0381c2c"
+    },
+    {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2026_09.csv",
+      "git_blob_sha": "5384b8ee82dabee67fe9f10ac2693ccb4d298ff0"
+    },
+    {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2026_10.csv",
+      "git_blob_sha": "17a189cf2503e4a89ead412546f2c78baf51d851"
+    }
+  ]
+}
