@@ -12,6 +12,38 @@ from orrery_bar_quote_alignment import audit_session
 from orrery_tradingview_study import INTERVALS, study
 
 
+def paired_account_metrics(accounts):
+    """Descriptive same-session comparison; never select a strategy automatically.
+
+    Reuse the account engine's cost-adjusted closed-trade statistics. Open
+    positions and no-trade arms cannot produce a settled return comparison.
+    Sampled equity DD is kept separate from closed-trade R statistics.
+    """
+    arms = {}
+    for name in ('LSR02', 'VHF03'):
+        account = accounts[name]
+        stats = account['closed_statistics']
+        flat = account['open_position'] is None
+        settled = flat and stats['trades'] > 0
+        arms[name] = dict(
+            closed_trades=stats['trades'], open_positions=int(not flat),
+            win_rate=stats['win_rate'], expectancy_r=stats['expectancy_r'],
+            profit_factor=stats['profit_factor'],
+            settled_net_return_fraction=(account['balance_change_usd'] /
+                                         account['initial_equity_usd'] if settled else None),
+            max_sampled_equity_drawdown_usd=account['max_sampled_equity_drawdown_usd'])
+    comparable = all(a['closed_trades'] > 0 and not a['open_positions'] for a in arms.values())
+    keys = ('win_rate', 'expectancy_r', 'profit_factor', 'settled_net_return_fraction',
+            'max_sampled_equity_drawdown_usd')
+    delta = {key: (arms['VHF03'][key] - arms['LSR02'][key]
+                   if comparable and all(arms[name][key] is not None for name in arms) else None)
+             for key in keys}
+    return dict(arms=arms, vhf_minus_lsr02=delta,
+                settled_comparison_available=comparable,
+                selection_effect_causal=False, market_edge_verified=False,
+                strategy_adopted=False, execution_allowed=False)
+
+
 def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
             price_tolerance, volume_min, volume_max, volume_step, pnl_quote,
             round_trip_cost_per_lot_usd, cost_source, slippage, max_ticks=500000,
@@ -111,6 +143,7 @@ def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
                 or set(entered) != set(settled)):
             raise ValueError('Account entry and disposition IDs disagree')
     return dict(result, status='ALIGNED_SESSION_MODEL_ACCOUNTS', accounts=accounts,
+                paired_metrics=paired_account_metrics(accounts),
                 account_activity=activity,
                 candidate_counts=dict(LSR02=len(plans), VHF03=len(selected)),
                 out_of_window_candidates=len(compiled['plans']) - len(plans))

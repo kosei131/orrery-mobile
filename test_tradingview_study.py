@@ -160,6 +160,8 @@ class AlignedAccountTests(unittest.TestCase):
         result = self.run_comparison()
         self.assertEqual(result['status'], 'ALIGNED_SESSION_MODEL_ACCOUNTS')
         self.assertEqual(result['candidate_counts'], {'LSR02': 0, 'VHF03': 0})
+        self.assertFalse(result['paired_metrics']['settled_comparison_available'])
+        self.assertTrue(all(v is None for v in result['paired_metrics']['vhf_minus_lsr02'].values()))
         for activity in result['account_activity'].values():
             self.assertEqual(activity, dict(entries=0, closed_trades=0, open_positions=0,
                                             decisions_by_status={}, nonentry_reasons={}))
@@ -521,3 +523,47 @@ class HoldoutObservationCutoffTests(unittest.TestCase):
         self.assertTrue(result['observation_cutoff_checked'])
         self.assertFalse(result['pipeline_pin_checked'])
         self.assertFalse(result['data_pin_checked'])
+
+class PairedAccountMetricTests(unittest.TestCase):
+    def account(self, outcome, fee=.1):
+        from lsr03_account_replay import replay_account
+        quotes = [account_fixture.q(1)]
+        if outcome == 'win':
+            quotes.append(account_fixture.q(1000, 102, 102.1))
+        elif outcome == 'loss':
+            quotes.append(account_fixture.q(1000, 99, 99.1))
+        return replay_account(
+            quotes, [] if outcome == 'empty' else [account_fixture.plan()],
+            symbol='XAUUSD', volume_min=.01, volume_max=100, volume_step=.01,
+            pnl_quote=account_fixture.pnl, round_trip_cost_per_lot_usd=fee,
+            cost_source='SYNTHETIC_ONLY', slippage=0)
+
+    def test_real_engine_net_statistics_and_direction_of_delta(self):
+        from orrery_aligned_account_study import paired_account_metrics
+        baseline, filtered = self.account('loss'), self.account('win')
+        result = paired_account_metrics(dict(LSR02=baseline, VHF03=filtered))
+        self.assertTrue(result['settled_comparison_available'])
+        for name, account in (('LSR02', baseline), ('VHF03', filtered)):
+            row = result['arms'][name]
+            self.assertEqual(row['expectancy_r'], account['closed_statistics']['expectancy_r'])
+            self.assertAlmostEqual(row['settled_net_return_fraction'], account['balance_change_usd']/3000)
+        self.assertGreater(result['vhf_minus_lsr02']['expectancy_r'], 0)
+        self.assertIsNone(result['vhf_minus_lsr02']['profit_factor'])
+        self.assertFalse(result['strategy_adopted'])
+        self.assertFalse(result['selection_effect_causal'])
+
+    def test_no_trade_or_unclosed_arm_does_not_imply_improvement(self):
+        from orrery_aligned_account_study import paired_account_metrics
+        for state in ('empty', 'open'):
+            with self.subTest(state=state):
+                result = paired_account_metrics(dict(LSR02=self.account('loss'), VHF03=self.account(state)))
+                self.assertFalse(result['settled_comparison_available'])
+                self.assertIsNone(result['arms']['VHF03']['settled_net_return_fraction'])
+                self.assertTrue(all(value is None for value in result['vhf_minus_lsr02'].values()))
+
+    def test_fee_changes_flow_through_existing_account_engine(self):
+        from orrery_aligned_account_study import paired_account_metrics
+        cheap, costly = self.account('win', 0), self.account('win', .5)
+        result = paired_account_metrics(dict(LSR02=cheap, VHF03=costly))
+        self.assertLess(result['vhf_minus_lsr02']['settled_net_return_fraction'], 0)
+        self.assertLess(result['vhf_minus_lsr02']['expectancy_r'], 0)
