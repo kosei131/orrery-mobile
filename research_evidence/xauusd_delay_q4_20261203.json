@@ -1,0 +1,1806 @@
+{
+  "source_url": "https://www.histdata.com/f-a-q/data-files-detailed-specification/",
+  "plan_sha256": "f64cc854c4c1b910d1943d8c81244401653a39b9bd868593f3f7d29790a3402a",
+  "previous_Jan_Feb_resolved_at_0s_per_tie": 21,
+  "previous_Jan_Feb_primary_total_r_at_0s": 6.351509627244954,
+  "primary_extra_usd_per_oz": 0.6,
+  "zero_delay_differential": "Exact entry, exit and skip parity to original replay on each of six month/tie combinations.",
+  "unit_tests_passed": 5,
+  "execution_allowed": false,
+  "account_pnl": null,
+  "months": [
+    {
+      "month": "202510",
+      "audit": {
+        "ticks": 9259985,
+        "out_of_order_rows": 1,
+        "quote_seconds": 1658010,
+        "first_est": "2025-10-01T00:00:00-05:00",
+        "last_est": "2025-10-31T15:59:58-05:00"
+      },
+      "bar_ties": {
+        "0": {
+          "confirmed": 29,
+          "delays": {
+            "0": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7478918198682917,
+                  "mean_r": 0.04985945465788611,
+                  "one_r_unknown_stress": -0.2521081801317083
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.4343846775855361,
+                  "mean_r": 0.028958978505702407,
+                  "one_r_unknown_stress": -0.5656153224144639
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.12087753530278061,
+                  "mean_r": 0.008058502353518708,
+                  "one_r_unknown_stress": -0.8791224646972193,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5518294390009368
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.4977759579305723
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.3289846278317152
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.620361580085552
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.9793816537114614
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.5061367492627307,
+                  "mean_r": -0.03374244995084871,
+                  "one_r_unknown_stress": -1.5061367492627307
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.8863473126638721,
+                  "mean_r": 0.059089820844258144,
+                  "one_r_unknown_stress": -0.11365268733612788
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.5733957404737731,
+                  "mean_r": 0.038226382698251536,
+                  "one_r_unknown_stress": -0.42660425952622694
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.2604441682836737,
+                  "mean_r": 0.017362944552244915,
+                  "one_r_unknown_stress": -0.7395558317163262,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.641810614958064
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.6765117695672851
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.38135198135198134
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.7308967455645718
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.945629489325122
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.3654589760965256,
+                  "mean_r": -0.024363931739768373,
+                  "one_r_unknown_stress": -1.3654589760965257
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7331756067473612,
+                  "mean_r": 0.04887837378315741,
+                  "one_r_unknown_stress": -0.26682439325263885
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.422370132710576,
+                  "mean_r": 0.028158008847371734,
+                  "one_r_unknown_stress": -0.577629867289424
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.11156465867379023,
+                  "mean_r": 0.007437643911586015,
+                  "one_r_unknown_stress": -0.8884353413262098,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5796135270106813
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.5546087566062969
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.4006323396567299
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.8725090901618506
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.7495161951246074
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.5100462893997805,
+                  "mean_r": -0.034003085959985364,
+                  "one_r_unknown_stress": -1.5100462893997806
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 1.0624965377723248,
+                  "mean_r": 0.07083310251815499,
+                  "one_r_unknown_stress": 0.06249653777232478
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7407292463729298,
+                  "mean_r": 0.04938194975819532,
+                  "one_r_unknown_stress": -0.2592707536270702
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.4189619549735347,
+                  "mean_r": 0.027930796998235648,
+                  "one_r_unknown_stress": -0.5810380450264653,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5753678259327346
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.6072658847166859
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.4251927575153773
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.7233439922632552
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.6151350058972533
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.22457262782525508,
+                  "mean_r": -0.014971508521683672,
+                  "one_r_unknown_stress": -1.2245726278252551
+                }
+              }
+            }
+          }
+        },
+        "1": {
+          "confirmed": 29,
+          "delays": {
+            "0": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7478918198682917,
+                  "mean_r": 0.04985945465788611,
+                  "one_r_unknown_stress": -0.2521081801317083
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.4343846775855361,
+                  "mean_r": 0.028958978505702407,
+                  "one_r_unknown_stress": -0.5656153224144639
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.12087753530278061,
+                  "mean_r": 0.008058502353518708,
+                  "one_r_unknown_stress": -0.8791224646972193,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5518294390009368
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.4977759579305723
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.3289846278317152
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.620361580085552
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.9793816537114614
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.5061367492627307,
+                  "mean_r": -0.03374244995084871,
+                  "one_r_unknown_stress": -1.5061367492627307
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.8863473126638721,
+                  "mean_r": 0.059089820844258144,
+                  "one_r_unknown_stress": -0.11365268733612788
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.5733957404737731,
+                  "mean_r": 0.038226382698251536,
+                  "one_r_unknown_stress": -0.42660425952622694
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.2604441682836737,
+                  "mean_r": 0.017362944552244915,
+                  "one_r_unknown_stress": -0.7395558317163262,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.641810614958064
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.6765117695672851
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.38135198135198134
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.7308967455645718
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.945629489325122
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.3654589760965256,
+                  "mean_r": -0.024363931739768373,
+                  "one_r_unknown_stress": -1.3654589760965257
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7331756067473612,
+                  "mean_r": 0.04887837378315741,
+                  "one_r_unknown_stress": -0.26682439325263885
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.422370132710576,
+                  "mean_r": 0.028158008847371734,
+                  "one_r_unknown_stress": -0.577629867289424
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.11156465867379023,
+                  "mean_r": 0.007437643911586015,
+                  "one_r_unknown_stress": -0.8884353413262098,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5796135270106813
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.5546087566062969
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.4006323396567299
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.8725090901618506
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.7495161951246074
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.5100462893997805,
+                  "mean_r": -0.034003085959985364,
+                  "one_r_unknown_stress": -1.5100462893997806
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 13
+              },
+              "outcomes": {
+                "TARGET": 3,
+                "TIMEOUT": 6,
+                "STOP": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 1.0624965377723248,
+                  "mean_r": 0.07083310251815499,
+                  "one_r_unknown_stress": 0.06249653777232478
+                },
+                "0.3": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.7407292463729298,
+                  "mean_r": 0.04938194975819532,
+                  "one_r_unknown_stress": -0.2592707536270702
+                },
+                "0.6": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": 0.4189619549735347,
+                  "mean_r": 0.027930796998235648,
+                  "one_r_unknown_stress": -0.5810380450264653,
+                  "by_entry_week": {
+                    "2025-09-29": {
+                      "n": 3,
+                      "r": 1.5753678259327346
+                    },
+                    "2025-10-06": {
+                      "n": 4,
+                      "r": 0.6072658847166859
+                    },
+                    "2025-10-13": {
+                      "n": 1,
+                      "r": -0.4251927575153773
+                    },
+                    "2025-10-20": {
+                      "n": 3,
+                      "r": -0.7233439922632552
+                    },
+                    "2025-10-27": {
+                      "n": 4,
+                      "r": -0.6151350058972533
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 15,
+                  "unknown": 1,
+                  "wins": 7,
+                  "total_r": -0.22457262782525508,
+                  "mean_r": -0.014971508521683672,
+                  "one_r_unknown_stress": -1.2245726278252551
+                }
+              }
+            }
+          }
+        }
+      },
+      "execution_allowed": false,
+      "plan_sha256": "f64cc854c4c1b910d1943d8c81244401653a39b9bd868593f3f7d29790a3402a"
+    },
+    {
+      "month": "202511",
+      "audit": {
+        "ticks": 6633800,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1370064,
+        "first_est": "2025-11-02T18:00:00-05:00",
+        "last_est": "2025-11-30T23:59:59-05:00"
+      },
+      "bar_ties": {
+        "0": {
+          "confirmed": 32,
+          "delays": {
+            "0": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.004547269215824,
+                  "mean_r": 0.2085228028839927,
+                  "one_r_unknown_stress": 5.004547269215824
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.396897758593605,
+                  "mean_r": 0.18320407327473354,
+                  "one_r_unknown_stress": 4.396897758593605
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 3.7892482479713854,
+                  "mean_r": 0.15788534366547438,
+                  "one_r_unknown_stress": 3.7892482479713854,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": 0.1280460535881177
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.692839376929559
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.5954861857131757
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.5638490031668844
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.5739492267269464,
+                  "mean_r": 0.1072478844469561,
+                  "one_r_unknown_stress": 2.5739492267269464
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.726861437258614,
+                  "mean_r": 0.19695255988577556,
+                  "one_r_unknown_stress": 4.726861437258614
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.106298128027155,
+                  "mean_r": 0.17109575533446478,
+                  "one_r_unknown_stress": 4.106298128027155
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 3.485734818795696,
+                  "mean_r": 0.145238950783154,
+                  "one_r_unknown_stress": 3.485734818795696,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": -0.29775206429167145
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.622899546669815
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.7672153226005585
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.9278026590181117
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.244608200332779,
+                  "mean_r": 0.09352534168053246,
+                  "one_r_unknown_stress": 2.244608200332779
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.303586055399391,
+                  "mean_r": 0.22098275230830797,
+                  "one_r_unknown_stress": 5.303586055399391
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.686922629981266,
+                  "mean_r": 0.1952884429158861,
+                  "one_r_unknown_stress": 4.686922629981266
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 4.070259204563142,
+                  "mean_r": 0.16959413352346422,
+                  "one_r_unknown_stress": 4.070259204563142,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": -0.22117147902701262
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.7517087807661795
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.408779817283871
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.948501720107846
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.836932353726892,
+                  "mean_r": 0.1182055147386205,
+                  "one_r_unknown_stress": 2.836932353726892
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 6.210013618904569,
+                  "mean_r": 0.25875056745435704,
+                  "one_r_unknown_stress": 6.210013618904569
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.583592573239214,
+                  "mean_r": 0.2326496905516339,
+                  "one_r_unknown_stress": 5.583592573239214
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.957171527573858,
+                  "mean_r": 0.20654881364891076,
+                  "one_r_unknown_stress": 4.957171527573858,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": 0.1938488754181385
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 5.08478723393476
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.5704220770583412
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 1.2489574952793014
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 3.7043294362431483,
+                  "mean_r": 0.1543470598434645,
+                  "one_r_unknown_stress": 3.7043294362431483
+                }
+              }
+            }
+          }
+        },
+        "1": {
+          "confirmed": 32,
+          "delays": {
+            "0": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.004547269215824,
+                  "mean_r": 0.2085228028839927,
+                  "one_r_unknown_stress": 5.004547269215824
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.396897758593605,
+                  "mean_r": 0.18320407327473354,
+                  "one_r_unknown_stress": 4.396897758593605
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 3.7892482479713854,
+                  "mean_r": 0.15788534366547438,
+                  "one_r_unknown_stress": 3.7892482479713854,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": 0.1280460535881177
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.692839376929559
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.5954861857131757
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.5638490031668844
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.5739492267269464,
+                  "mean_r": 0.1072478844469561,
+                  "one_r_unknown_stress": 2.5739492267269464
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.726861437258614,
+                  "mean_r": 0.19695255988577556,
+                  "one_r_unknown_stress": 4.726861437258614
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.106298128027155,
+                  "mean_r": 0.17109575533446478,
+                  "one_r_unknown_stress": 4.106298128027155
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 3.485734818795696,
+                  "mean_r": 0.145238950783154,
+                  "one_r_unknown_stress": 3.485734818795696,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": -0.29775206429167145
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.622899546669815
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.7672153226005585
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.9278026590181117
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.244608200332779,
+                  "mean_r": 0.09352534168053246,
+                  "one_r_unknown_stress": 2.244608200332779
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.303586055399391,
+                  "mean_r": 0.22098275230830797,
+                  "one_r_unknown_stress": 5.303586055399391
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.686922629981266,
+                  "mean_r": 0.1952884429158861,
+                  "one_r_unknown_stress": 4.686922629981266
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 4.070259204563142,
+                  "mean_r": 0.16959413352346422,
+                  "one_r_unknown_stress": 4.070259204563142,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": -0.22117147902701262
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 4.7517087807661795
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.408779817283871
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 0.948501720107846
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 2.836932353726892,
+                  "mean_r": 0.1182055147386205,
+                  "one_r_unknown_stress": 2.836932353726892
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "POSITION_OR_UNKNOWN_GAP": 2,
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {
+                "TIMEOUT": 10,
+                "TARGET": 7,
+                "STOP": 7
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 6.210013618904569,
+                  "mean_r": 0.25875056745435704,
+                  "one_r_unknown_stress": 6.210013618904569
+                },
+                "0.3": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 5.583592573239214,
+                  "mean_r": 0.2326496905516339,
+                  "one_r_unknown_stress": 5.583592573239214
+                },
+                "0.6": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 14,
+                  "total_r": 4.957171527573858,
+                  "mean_r": 0.20654881364891076,
+                  "one_r_unknown_stress": 4.957171527573858,
+                  "by_entry_week": {
+                    "2025-11-03": {
+                      "n": 6,
+                      "r": 0.1938488754181385
+                    },
+                    "2025-11-10": {
+                      "n": 7,
+                      "r": 5.08478723393476
+                    },
+                    "2025-11-17": {
+                      "n": 6,
+                      "r": -1.5704220770583412
+                    },
+                    "2025-11-24": {
+                      "n": 5,
+                      "r": 1.2489574952793014
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 24,
+                  "unknown": 0,
+                  "wins": 13,
+                  "total_r": 3.7043294362431483,
+                  "mean_r": 0.1543470598434645,
+                  "one_r_unknown_stress": 3.7043294362431483
+                }
+              }
+            }
+          }
+        }
+      },
+      "execution_allowed": false,
+      "plan_sha256": "f64cc854c4c1b910d1943d8c81244401653a39b9bd868593f3f7d29790a3402a"
+    },
+    {
+      "month": "202512",
+      "audit": {
+        "ticks": 7784838,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1480271,
+        "first_est": "2025-12-01T00:00:00-05:00",
+        "last_est": "2025-12-31T16:58:59-05:00"
+      },
+      "bar_ties": {
+        "0": {
+          "confirmed": 21,
+          "delays": {
+            "0": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.843645793579035,
+                  "mean_r": -0.4036371494649196,
+                  "one_r_unknown_stress": -5.843645793579035
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.241996134568542,
+                  "mean_r": -0.4368330112140452,
+                  "one_r_unknown_stress": -6.241996134568542
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.64034647555805,
+                  "mean_r": -0.4700288729631708,
+                  "one_r_unknown_stress": -6.64034647555805,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.088339222614841
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": -0.6692324414367006
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.0587787248906797
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.14459079473138967
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.6794052918844389
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -6.437047157537064,
+                  "mean_r": -0.536420596461422,
+                  "one_r_unknown_stress": -7.437047157537064
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "NO_FRESH_DELAYED_QUOTE": 1,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 4,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.3218714190398893,
+                  "mean_r": -0.3019883108218081,
+                  "one_r_unknown_stress": -4.321871419039889
+                },
+                "0.3": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.678839304934704,
+                  "mean_r": -0.3344399368122458,
+                  "one_r_unknown_stress": -4.678839304934704
+                },
+                "0.6": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -4.035807190829519,
+                  "mean_r": -0.3668915628026836,
+                  "one_r_unknown_stress": -5.035807190829519,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1040221914008321
+                    },
+                    "2025-12-08": {
+                      "n": 3,
+                      "r": 0.764213109213109
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.113753178750422
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": 0.007495206553948057
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.5897401364453219
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.749742962619149,
+                  "mean_r": -0.431794814783559,
+                  "one_r_unknown_stress": -5.749742962619149
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.5339413535256448,
+                  "mean_r": -0.29449511279380375,
+                  "one_r_unknown_stress": -4.533941353525645
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.9684137310381415,
+                  "mean_r": -0.3307011442531785,
+                  "one_r_unknown_stress": -4.968413731038142
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.402886108550638,
+                  "mean_r": -0.3669071757125532,
+                  "one_r_unknown_stress": -5.402886108550638,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1083815028901733
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": 0.46112082965137224
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.1358980851530296
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.004649560874806269
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.6150777892840011
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.271830863575631,
+                  "mean_r": -0.43931923863130257,
+                  "one_r_unknown_stress": -6.271830863575631
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.983587007359328,
+                  "mean_r": -0.33196558394661063,
+                  "one_r_unknown_stress": -4.983587007359327
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.40597187082218,
+                  "mean_r": -0.367164322568515,
+                  "one_r_unknown_stress": -5.40597187082218
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 2,
+                  "total_r": -4.828356734285031,
+                  "mean_r": -0.40236306119041926,
+                  "one_r_unknown_stress": -5.828356734285031,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1063829787234043
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": 0.11045381963733486
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.1926160268300796
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.07029113720443944
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.5695204111644427
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 2,
+                  "total_r": -5.6731264612107335,
+                  "mean_r": -0.4727605384342278,
+                  "one_r_unknown_stress": -6.6731264612107335
+                }
+              }
+            }
+          }
+        },
+        "1": {
+          "confirmed": 21,
+          "delays": {
+            "0": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.843645793579035,
+                  "mean_r": -0.4036371494649196,
+                  "one_r_unknown_stress": -5.843645793579035
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.241996134568542,
+                  "mean_r": -0.4368330112140452,
+                  "one_r_unknown_stress": -6.241996134568542
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.64034647555805,
+                  "mean_r": -0.4700288729631708,
+                  "one_r_unknown_stress": -6.64034647555805,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.088339222614841
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": -0.6692324414367006
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.0587787248906797
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.14459079473138967
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.6794052918844389
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -6.437047157537064,
+                  "mean_r": -0.536420596461422,
+                  "one_r_unknown_stress": -7.437047157537064
+                }
+              }
+            },
+            "15": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "NO_FRESH_DELAYED_QUOTE": 1,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 4,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.3218714190398893,
+                  "mean_r": -0.3019883108218081,
+                  "one_r_unknown_stress": -4.321871419039889
+                },
+                "0.3": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.678839304934704,
+                  "mean_r": -0.3344399368122458,
+                  "one_r_unknown_stress": -4.678839304934704
+                },
+                "0.6": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -4.035807190829519,
+                  "mean_r": -0.3668915628026836,
+                  "one_r_unknown_stress": -5.035807190829519,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1040221914008321
+                    },
+                    "2025-12-08": {
+                      "n": 3,
+                      "r": 0.764213109213109
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.113753178750422
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": 0.007495206553948057
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.5897401364453219
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 11,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.749742962619149,
+                  "mean_r": -0.431794814783559,
+                  "one_r_unknown_stress": -5.749742962619149
+                }
+              }
+            },
+            "30": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.5339413535256448,
+                  "mean_r": -0.29449511279380375,
+                  "one_r_unknown_stress": -4.533941353525645
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.9684137310381415,
+                  "mean_r": -0.3307011442531785,
+                  "one_r_unknown_stress": -4.968413731038142
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.402886108550638,
+                  "mean_r": -0.3669071757125532,
+                  "one_r_unknown_stress": -5.402886108550638,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1083815028901733
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": 0.46112082965137224
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.1358980851530296
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.004649560874806269
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.6150777892840011
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -5.271830863575631,
+                  "mean_r": -0.43931923863130257,
+                  "one_r_unknown_stress": -6.271830863575631
+                }
+              }
+            },
+            "60": {
+              "skipped": {
+                "NO_TIMELY_QUOTE": 2,
+                "STRUCTURE_INVALIDATED": 5,
+                "POSITION_OR_UNKNOWN_GAP": 1
+              },
+              "outcomes": {
+                "STOP": 5,
+                "TARGET": 1,
+                "TIMEOUT": 6,
+                "UNKNOWN_GAP": 1
+              },
+              "scenarios": {
+                "0.0": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 4,
+                  "total_r": -3.983587007359328,
+                  "mean_r": -0.33196558394661063,
+                  "one_r_unknown_stress": -4.983587007359327
+                },
+                "0.3": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 3,
+                  "total_r": -4.40597187082218,
+                  "mean_r": -0.367164322568515,
+                  "one_r_unknown_stress": -5.40597187082218
+                },
+                "0.6": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 2,
+                  "total_r": -4.828356734285031,
+                  "mean_r": -0.40236306119041926,
+                  "one_r_unknown_stress": -5.828356734285031,
+                  "by_entry_week": {
+                    "2025-12-01": {
+                      "n": 1,
+                      "r": -1.1063829787234043
+                    },
+                    "2025-12-08": {
+                      "n": 4,
+                      "r": 0.11045381963733486
+                    },
+                    "2025-12-15": {
+                      "n": 3,
+                      "r": -2.1926160268300796
+                    },
+                    "2025-12-22": {
+                      "n": 1,
+                      "r": -0.07029113720443944
+                    },
+                    "2025-12-29": {
+                      "n": 3,
+                      "r": -1.5695204111644427
+                    }
+                  }
+                },
+                "1.2": {
+                  "resolved": 12,
+                  "unknown": 1,
+                  "wins": 2,
+                  "total_r": -5.6731264612107335,
+                  "mean_r": -0.4727605384342278,
+                  "one_r_unknown_stress": -6.6731264612107335
+                }
+              }
+            }
+          }
+        }
+      },
+      "execution_allowed": false,
+      "plan_sha256": "f64cc854c4c1b910d1943d8c81244401653a39b9bd868593f3f7d29790a3402a"
+    }
+  ],
+  "by_tie": {
+    "0": {
+      "0": {
+        "n": 51,
+        "wins": 24,
+        "unknown": 2,
+        "total_r": -1.7302206922838839,
+        "mean_r": -0.03392589592713498,
+        "stress_r": -3.7302206922838836,
+        "monthly_r": [
+          0.12087753530278061,
+          3.7892482479713854,
+          -5.64034647555805
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": 72
+      },
+      "15": {
+        "n": 50,
+        "wins": 25,
+        "unknown": 2,
+        "total_r": -0.2896282037501497,
+        "mean_r": -0.0057925640750029934,
+        "stress_r": -2.2896282037501496,
+        "monthly_r": [
+          0.2604441682836737,
+          3.485734818795696,
+          -4.035807190829519
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      },
+      "30": {
+        "n": 51,
+        "wins": 23,
+        "unknown": 2,
+        "total_r": -0.2210622453137065,
+        "mean_r": -0.004334553829680519,
+        "stress_r": -2.2210622453137066,
+        "monthly_r": [
+          0.11156465867379023,
+          4.070259204563142,
+          -4.402886108550638
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      },
+      "60": {
+        "n": 51,
+        "wins": 23,
+        "unknown": 2,
+        "total_r": 0.5477767482623616,
+        "mean_r": 0.010740720554163951,
+        "stress_r": -1.4522232517376383,
+        "monthly_r": [
+          0.4189619549735347,
+          4.957171527573858,
+          -4.828356734285031
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      }
+    },
+    "1": {
+      "0": {
+        "n": 51,
+        "wins": 24,
+        "unknown": 2,
+        "total_r": -1.7302206922838839,
+        "mean_r": -0.03392589592713498,
+        "stress_r": -3.7302206922838836,
+        "monthly_r": [
+          0.12087753530278061,
+          3.7892482479713854,
+          -5.64034647555805
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": 72
+      },
+      "15": {
+        "n": 50,
+        "wins": 25,
+        "unknown": 2,
+        "total_r": -0.2896282037501497,
+        "mean_r": -0.0057925640750029934,
+        "stress_r": -2.2896282037501496,
+        "monthly_r": [
+          0.2604441682836737,
+          3.485734818795696,
+          -4.035807190829519
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      },
+      "30": {
+        "n": 51,
+        "wins": 23,
+        "unknown": 2,
+        "total_r": -0.2210622453137065,
+        "mean_r": -0.004334553829680519,
+        "stress_r": -2.2210622453137066,
+        "monthly_r": [
+          0.11156465867379023,
+          4.070259204563142,
+          -4.402886108550638
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      },
+      "60": {
+        "n": 51,
+        "wins": 23,
+        "unknown": 2,
+        "total_r": 0.5477767482623616,
+        "mean_r": 0.010740720554163951,
+        "stress_r": -1.4522232517376383,
+        "monthly_r": [
+          0.4189619549735347,
+          4.957171527573858,
+          -4.828356734285031
+        ],
+        "all_months_positive": false,
+        "n_plus_prior_months_at_zero_only": null
+      }
+    }
+  },
+  "decision": "Do not adopt, deploy, or select a favorable delay. Despite exceeding 50 resolved, held-out Q4 is negative at 0/15/30s; 60s becomes negative with illustrative unknown-exit stress. December was negative in all five active entry weeks at 0s, and at every tested delay even without the additional fee."
+}
