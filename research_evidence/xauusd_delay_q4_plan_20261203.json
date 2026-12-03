@@ -1,0 +1,42 @@
+{
+  "source": "HistData XAUUSD Generic ASCII Bid/Ask, fixed EST",
+  "months": [
+    {
+      "month": "202510",
+      "start": "2025-10-01T05:00:00+00:00",
+      "end": "2025-11-01T05:00:00+00:00",
+      "archive_sha": "9ec95dac974956eb1913d0093dd4ae958691d2df02bc6abe8429f9da38f34094"
+    },
+    {
+      "month": "202511",
+      "start": "2025-11-01T05:00:00+00:00",
+      "end": "2025-12-01T05:00:00+00:00",
+      "archive_sha": "477f1fce22031a87502242501bc7c70a4b4f64ef2c9ceb98e5b9d7fa6e263674"
+    },
+    {
+      "month": "202512",
+      "start": "2025-12-01T05:00:00+00:00",
+      "end": "2026-01-01T05:00:00+00:00",
+      "archive_sha": "97a05aede81c24541311402ed2b040fd3582a2d8dd905d68214c1cd97d0a8da7"
+    }
+  ],
+  "sources": {
+    "orrery_xauusd_delay_replay.py": "3d2adb8eaab134a1fdf7a2b6c3087f706b43d992fe7454346c0156b687cba065",
+    "test_orrery_xauusd_delay_replay.py": "d4d7efeaae7181113f2a5038695f61166b90072ca2b5fbd2dabb896383ff8dbb",
+    "orrery_xauusd_vhf_signals.py": "729cbf226469cfdd72f6486852c96b4cf7cba3ac6c2c360f50992d35e5179c64",
+    "orrery_xauusd_vhf_ablation.py": "8c84f1ae1973e69b9194cd55582c45e5eb903d395bbe5a37cf13a19e502b3c9a",
+    "orrery_xauusd_october_entry.py": "a84fafcacecdde7a85bda304885e76ff75eb6e10839225dd0482df355419f7ff",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43",
+    "orrery_real_bars_lsr_bridge.py": "5042cede47d7c5b2b9e27e98ed7dd43f79cc2cee10ea71968ca719640528af79"
+  },
+  "rules": [
+    "No new signal rules: confirmed M15 sweep + M5 confirmation, VHF off. Prior risks and exits unchanged.",
+    "Exactly 0, 15, 30 and 60 seconds from confirmation close; quote within 2s after decision time. Quote freshness and user delay distinct.",
+    "Use original structural stop, original 1.5R target and original timeout timestamp. Reject earlier level touches and entries out of the original bracket. Actual entry-to-stop distance normalizes R.",
+    "Single-position guard at confirmation; conservative same-second quotes, stop-first and incomplete history stays unknown.",
+    "Report both bar tie conventions. Primary additional round-trip sensitivity USD 0.60/oz plus quote spread; repeat 0, .30 and 1.20. Stress each unknown filled trade at -1R.",
+    "Keep the earlier 50 resolved research floor across comparable immediate-entry samples, but require positive replication by month and robust delay rather than choosing a winning delay in hindsight. No execution or adoption."
+  ]
+}
