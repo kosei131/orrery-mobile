@@ -1,0 +1,31 @@
+{
+  "source": "https://www.histdata.com/f-a-q/data-files-detailed-specification/",
+  "intent": "Compare one frozen filter only, no search over VHF thresholds or exits. Historical robustness screen, not trading approval.",
+  "months": [
+    {
+      "month": "202601",
+      "start": "2026-01-01T05:00:00+00:00",
+      "end": "2026-02-01T05:00:00+00:00",
+      "archive_sha256": "a3b3c071cfa0810dfbaaa05b990101c46019a962ba35d05ef5a8dd9c09a59b98"
+    }
+  ],
+  "files": {
+    "orrery_xauusd_vhf_signals.py": "729cbf226469cfdd72f6486852c96b4cf7cba3ac6c2c360f50992d35e5179c64",
+    "orrery_xauusd_vhf_ablation.py": "8c84f1ae1973e69b9194cd55582c45e5eb903d395bbe5a37cf13a19e502b3c9a",
+    "orrery_xauusd_october_entry.py": "a84fafcacecdde7a85bda304885e76ff75eb6e10839225dd0482df355419f7ff",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba",
+    "orrery_real_bars_lsr_bridge.py": "5042cede47d7c5b2b9e27e98ed7dd43f79cc2cee10ea71968ca719640528af79",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43"
+  },
+  "rules": [
+    "Immediate confirmed entry only; M15 sweep, unique M5 confirmation within 60m, VHF 14 >= .40 rising at sweep or no VHF at all. No H4 filter.",
+    "Same exits, stop, spread, complete-minute bars, same-second conservative fills, gaps, and one-position guard as October.",
+    "Primary additional all-in round-trip sensitivity 0.60 USD/oz, also 0.00/0.30/1.20. Public Bid/Ask spread is included separately.",
+    "Compare resolved trades, wins, mean and total R, PF, weeks, and unknown exits charged hypothetical -1R each. Never combine tie conventions as independent trades.",
+    "Research screen to keep a branch as candidate: positive primary total in each month and both tie conventions, with >= 50 resolved combined in each tie. No adoption or activation from this study."
+  ],
+  "reproduce": "Run next to this plan, with repo sources/PYTHONPATH and local vendor archives named XAUUSD_YYYYMM.zip. Relative entries for base sources may be resolved alongside runner.",
+  "parent_plan_sha256": "78a6c29fb071db7c128154430c2ab55e558170415e6100748e7a2c25b91c51be",
+  "addition_reason": "November public archive ends Nov 13 EST, so add January as one full calendar-month replacement for the two-full-month filter screen. Preserve November as a partial supplemental observation. No model, fees, or gate changes."
+}
