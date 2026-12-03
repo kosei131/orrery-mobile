@@ -1,0 +1,373 @@
+{
+  "study": "USDJPY_OCT_2026_HISTDATA_EXPLORATORY",
+  "audit": {
+    "ticks": 2503031,
+    "out_of_order_rows": 341,
+    "quote_seconds": 965857
+  },
+  "archive_sha": "da3b22b6eb2c5c048ba6a7dc09a286b1a17b0c0a23a343cca6829ea9a94d92aa",
+  "variants": {
+    "LOW_BID_TIE": {
+      "m5_bars": 6218,
+      "m15_bars": 2060,
+      "sweeps": 120,
+      "confirmations": 32,
+      "vhf_candidates": 7,
+      "arms": {
+        "CONFIRMATION": {
+          "entry_plans": 7,
+          "modeled": 5,
+          "resolved": 5,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 2
+          },
+          "outcomes": {
+            "STOP": 2,
+            "TIMEOUT": 3
+          },
+          "scenarios": [
+            {
+              "extra_fee_pips": 0.0,
+              "total_r": -1.6402220920968316,
+              "mean_r": -0.3280444184193663,
+              "wins": 3,
+              "pf": 0.2400805903588073
+            },
+            {
+              "extra_fee_pips": 0.2,
+              "total_r": -1.7328000138756492,
+              "mean_r": -0.3465600027751298,
+              "wins": 3,
+              "pf": 0.211013688751527
+            },
+            {
+              "extra_fee_pips": 0.5,
+              "total_r": -1.8716668965438752,
+              "mean_r": -0.374333379308775,
+              "wins": 2,
+              "pf": 0.1692431080389031
+            },
+            {
+              "extra_fee_pips": 1.0,
+              "total_r": -2.103111700990919,
+              "mean_r": -0.4206223401981838,
+              "wins": 2,
+              "pf": 0.12950998299873667
+            }
+          ],
+          "details": [
+            {
+              "signal": 1791268500,
+              "entry": 1791268500,
+              "exit": 1791271741,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 101000,
+              "gross_price_micros": -117000
+            },
+            {
+              "signal": 1793085900,
+              "entry": 1793085900,
+              "exit": 1793088632,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 111000,
+              "gross_price_micros": -111000
+            },
+            {
+              "signal": 1793091600,
+              "entry": 1793091600,
+              "exit": 1793098800,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 167000,
+              "gross_price_micros": 25000
+            },
+            {
+              "signal": 1793123400,
+              "entry": 1793123400,
+              "exit": 1793130600,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 73000,
+              "gross_price_micros": 5000
+            },
+            {
+              "signal": 1793292600,
+              "entry": 1793292600,
+              "exit": 1793299800,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 130000,
+              "gross_price_micros": 39000
+            }
+          ]
+        },
+        "RETEST": {
+          "entry_plans": 6,
+          "modeled": 3,
+          "resolved": 3,
+          "skipped": {
+            "EXPIRED": 1,
+            "STRUCTURE_INVALIDATED": 3
+          },
+          "outcomes": {
+            "STOP": 1,
+            "TIMEOUT": 2
+          },
+          "scenarios": [
+            {
+              "extra_fee_pips": 0.0,
+              "total_r": -0.4545454545454546,
+              "mean_r": -0.15151515151515152,
+              "wins": 2,
+              "pf": 0.5454545454545454
+            },
+            {
+              "extra_fee_pips": 0.2,
+              "total_r": -0.595959595959596,
+              "mean_r": -0.19865319865319866,
+              "wins": 2,
+              "pf": 0.4636363636363636
+            },
+            {
+              "extra_fee_pips": 0.5,
+              "total_r": -0.808080808080808,
+              "mean_r": -0.2693602693602693,
+              "wins": 2,
+              "pf": 0.36758893280632415
+            },
+            {
+              "extra_fee_pips": 1.0,
+              "total_r": -1.1616161616161615,
+              "mean_r": -0.38720538720538716,
+              "wins": 2,
+              "pf": 0.2532467532467532
+            }
+          ],
+          "details": [
+            {
+              "signal": 1793088000,
+              "entry": 1793088000,
+              "exit": 1793088632,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 18000,
+              "gross_price_micros": -18000
+            },
+            {
+              "signal": 1793091900,
+              "entry": 1793091900,
+              "exit": 1793099100,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 165000,
+              "gross_price_micros": 21000
+            },
+            {
+              "signal": 1793294700,
+              "entry": 1793294700,
+              "exit": 1793301900,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 110000,
+              "gross_price_micros": 46000
+            }
+          ]
+        }
+      }
+    },
+    "HIGH_BID_TIE": {
+      "m5_bars": 6218,
+      "m15_bars": 2060,
+      "sweeps": 121,
+      "confirmations": 34,
+      "vhf_candidates": 9,
+      "arms": {
+        "CONFIRMATION": {
+          "entry_plans": 9,
+          "modeled": 6,
+          "resolved": 6,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 3
+          },
+          "outcomes": {
+            "STOP": 3,
+            "TIMEOUT": 3
+          },
+          "scenarios": [
+            {
+              "extra_fee_pips": 0.0,
+              "total_r": -2.6402220920968316,
+              "mean_r": -0.4400370153494719,
+              "wins": 3,
+              "pf": 0.16406761347404386
+            },
+            {
+              "extra_fee_pips": 0.2,
+              "total_r": -2.770535862932253,
+              "mean_r": -0.4617559771553755,
+              "wins": 3,
+              "pf": 0.14330237568912374
+            },
+            {
+              "extra_fee_pips": 0.5,
+              "total_r": -2.9660065191853846,
+              "mean_r": -0.49433441986423077,
+              "wins": 2,
+              "pf": 0.11391220346142543
+            },
+            {
+              "extra_fee_pips": 1.0,
+              "total_r": -3.2917909462739376,
+              "mean_r": -0.5486318243789896,
+              "wins": 2,
+              "pf": 0.08680286962766838
+            }
+          ],
+          "details": [
+            {
+              "signal": 1791268500,
+              "entry": 1791268500,
+              "exit": 1791271741,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 101000,
+              "gross_price_micros": -117000
+            },
+            {
+              "signal": 1793085900,
+              "entry": 1793085900,
+              "exit": 1793088632,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 111000,
+              "gross_price_micros": -111000
+            },
+            {
+              "signal": 1793091600,
+              "entry": 1793091600,
+              "exit": 1793098800,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 167000,
+              "gross_price_micros": 25000
+            },
+            {
+              "signal": 1793123400,
+              "entry": 1793123400,
+              "exit": 1793130600,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 73000,
+              "gross_price_micros": 5000
+            },
+            {
+              "signal": 1793202000,
+              "entry": 1793202000,
+              "exit": 1793202531,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 53000,
+              "gross_price_micros": -53000
+            },
+            {
+              "signal": 1793292600,
+              "entry": 1793292600,
+              "exit": 1793299800,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 130000,
+              "gross_price_micros": 39000
+            }
+          ]
+        },
+        "RETEST": {
+          "entry_plans": 7,
+          "modeled": 4,
+          "resolved": 4,
+          "skipped": {
+            "EXPIRED": 2,
+            "STRUCTURE_INVALIDATED": 3
+          },
+          "outcomes": {
+            "STOP": 2,
+            "TIMEOUT": 2
+          },
+          "scenarios": [
+            {
+              "extra_fee_pips": 0.0,
+              "total_r": -1.4545454545454546,
+              "mean_r": -0.36363636363636365,
+              "wins": 2,
+              "pf": 0.2727272727272727
+            },
+            {
+              "extra_fee_pips": 0.2,
+              "total_r": -1.626591929214183,
+              "mean_r": -0.40664798230354576,
+              "wins": 2,
+              "pf": 0.24052904959589275
+            },
+            {
+              "extra_fee_pips": 0.5,
+              "total_r": -1.8846616412172756,
+              "mean_r": -0.4711654103043189,
+              "wins": 2,
+              "pf": 0.19950103077737033
+            },
+            {
+              "extra_fee_pips": 1.0,
+              "total_r": -2.3147778278890963,
+              "mean_r": -0.5786944569722741,
+              "wins": 2,
+              "pf": 0.14543393114821687
+            }
+          ],
+          "details": [
+            {
+              "signal": 1793087700,
+              "entry": 1793087700,
+              "exit": 1793088632,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 83000,
+              "gross_price_micros": -83000
+            },
+            {
+              "signal": 1793091900,
+              "entry": 1793091900,
+              "exit": 1793099100,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 165000,
+              "gross_price_micros": 21000
+            },
+            {
+              "signal": 1793202300,
+              "entry": 1793202302,
+              "exit": 1793202531,
+              "reason": "STOP",
+              "side": "SELL",
+              "risk_price_micros": 17000,
+              "gross_price_micros": -17000
+            },
+            {
+              "signal": 1793294700,
+              "entry": 1793294700,
+              "exit": 1793301900,
+              "reason": "TIMEOUT",
+              "side": "BUY",
+              "risk_price_micros": 110000,
+              "gross_price_micros": 46000
+            }
+          ]
+        }
+      }
+    }
+  },
+  "adoption_allowed": false,
+  "execution_allowed": false,
+  "account_return_pct": null,
+  "independent_holdout_verified": false
+}
