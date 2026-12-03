@@ -1,0 +1,418 @@
+{
+  "study": "USDJPY_HISTDATA_SEPTEMBER_2026_FROZEN_REPLICATION",
+  "first_quote_utc": "2026-09-01T05:00:02+00:00",
+  "last_quote_utc": "2026-10-01T04:59:56+00:00",
+  "audit": {
+    "ticks": 3482154,
+    "out_of_order_rows": 1020,
+    "quote_seconds": 1138107
+  },
+  "source_code_and_archive_verified": true,
+  "zero_delay_and_weekly_crosschecks": true,
+  "results": {
+    "0": {
+      "baseline_cost_sensitivity": [
+        {
+          "extra_fee_pips": 0.0,
+          "total_r": -2.891054652640406,
+          "mean_r": -0.08760771674667897,
+          "wins": 14,
+          "pf": 0.8186323537523603
+        },
+        {
+          "extra_fee_pips": 0.2,
+          "total_r": -3.42487166992711,
+          "mean_r": -0.1037839899977912,
+          "wins": 14,
+          "pf": 0.7892020249502213
+        },
+        {
+          "extra_fee_pips": 0.5,
+          "total_r": -4.225597195857167,
+          "mean_r": -0.12804839987445962,
+          "wins": 13,
+          "pf": 0.7471872846292325
+        },
+        {
+          "extra_fee_pips": 1.0,
+          "total_r": -5.560139739073928,
+          "mean_r": -0.16848908300224025,
+          "wins": 13,
+          "pf": 0.6825638504728155
+        }
+      ],
+      "delays": {
+        "0": {
+          "candidates": 42,
+          "resolved": 33,
+          "modeled": 35,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 4,
+            "STRUCTURE_INVALIDATED": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 14,
+            "TIMEOUT": 12,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 7
+          },
+          "entry_delay_seconds": {
+            "0": 30,
+            "1": 4,
+            "2": 1
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.1037839899977912,
+          "total_r": -3.42487166992711,
+          "wins": 14,
+          "weekly_r": {
+            "2026-W36": -1.851846170366166,
+            "2026-W37": -1.3432887139729734,
+            "2026-W38": 1.387873981807881,
+            "2026-W39": 1.7332844409584087,
+            "2026-W40": -3.35089520835426
+          }
+        },
+        "5": {
+          "candidates": 42,
+          "resolved": 32,
+          "modeled": 33,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 4,
+            "NO_FRESH_QUOTE_AT_DELAY": 2,
+            "STRUCTURE_INVALIDATED": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 14,
+            "TIMEOUT": 12,
+            "TARGET": 6,
+            "UNKNOWN_GAP": 1
+          },
+          "entry_delay_seconds": {
+            "5": 22,
+            "7": 4,
+            "6": 7
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.16904623917036832,
+          "total_r": -5.409479653451786,
+          "wins": 13,
+          "weekly_r": {
+            "2026-W36": -1.8473664250136732,
+            "2026-W37": -2.9473581256884165,
+            "2026-W38": 1.408854687621372,
+            "2026-W39": 1.2880919128578998,
+            "2026-W40": -3.3117017032289677
+          }
+        },
+        "15": {
+          "candidates": 42,
+          "resolved": 29,
+          "modeled": 31,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 4,
+            "NO_FRESH_QUOTE_AT_DELAY": 4,
+            "STRUCTURE_INVALIDATED": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 11,
+            "TIMEOUT": 11,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 7
+          },
+          "entry_delay_seconds": {
+            "15": 23,
+            "17": 5,
+            "16": 3
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": 0.012213314391878352,
+          "total_r": 0.3541861173644722,
+          "wins": 14,
+          "weekly_r": {
+            "2026-W36": -1.8028206693343583,
+            "2026-W37": -0.08458764326931799,
+            "2026-W38": 2.5815436363438975,
+            "2026-W39": 2.8663754235830337,
+            "2026-W40": -3.206324629958783
+          }
+        },
+        "30": {
+          "candidates": 42,
+          "resolved": 29,
+          "modeled": 31,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 3,
+            "NO_FRESH_QUOTE_AT_DELAY": 5,
+            "STRUCTURE_INVALIDATED": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 12,
+            "TIMEOUT": 11,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 6
+          },
+          "entry_delay_seconds": {
+            "30": 24,
+            "31": 5,
+            "32": 2
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.06581493166899242,
+          "total_r": -1.9086330184007803,
+          "wins": 12,
+          "weekly_r": {
+            "2026-W36": -1.8172071209605967,
+            "2026-W37": -0.07382165461030102,
+            "2026-W38": 2.3369920305504466,
+            "2026-W39": 0.8460327270575938,
+            "2026-W40": -3.200629000437923
+          }
+        },
+        "60": {
+          "candidates": 42,
+          "resolved": 32,
+          "modeled": 33,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 4,
+            "NO_FRESH_QUOTE_AT_DELAY": 2,
+            "STRUCTURE_INVALIDATED": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 14,
+            "TIMEOUT": 11,
+            "TARGET": 7,
+            "UNKNOWN_GAP": 1
+          },
+          "entry_delay_seconds": {
+            "60": 22,
+            "61": 6,
+            "62": 5
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.08105384342216744,
+          "total_r": -2.593722989509358,
+          "wins": 13,
+          "weekly_r": {
+            "2026-W36": -1.8878581064467468,
+            "2026-W37": -1.7609870185262275,
+            "2026-W38": 2.5491836835408535,
+            "2026-W39": 1.7386244874568773,
+            "2026-W40": -3.2326860355341145
+          }
+        }
+      },
+      "completed_bars": {
+        "M5": 6289,
+        "M15": 2077,
+        "H4": 109
+      }
+    },
+    "1": {
+      "baseline_cost_sensitivity": [
+        {
+          "extra_fee_pips": 0.0,
+          "total_r": -0.48104906661924585,
+          "mean_r": -0.014148501959389584,
+          "wins": 15,
+          "pf": 0.9679947005545045
+        },
+        {
+          "extra_fee_pips": 0.2,
+          "total_r": -1.0367647012486987,
+          "mean_r": -0.03049307944849114,
+          "wins": 15,
+          "pf": 0.9323994511237979
+        },
+        {
+          "extra_fee_pips": 0.5,
+          "total_r": -1.8703381531928795,
+          "mean_r": -0.05500994568214351,
+          "wins": 14,
+          "pf": 0.8816465388786663
+        },
+        {
+          "extra_fee_pips": 1.0,
+          "total_r": -3.2596272397665143,
+          "mean_r": -0.09587138940489748,
+          "wins": 14,
+          "pf": 0.8036732945292218
+        }
+      ],
+      "delays": {
+        "0": {
+          "candidates": 43,
+          "resolved": 34,
+          "modeled": 36,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 6,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 13,
+            "TIMEOUT": 13,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 8
+          },
+          "entry_delay_seconds": {
+            "0": 31,
+            "1": 4,
+            "2": 1
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.03049307944849114,
+          "total_r": -1.0367647012486987,
+          "wins": 15,
+          "weekly_r": {
+            "2026-W36": -2.986174528575121,
+            "2026-W37": 0.8444407546260604,
+            "2026-W38": 2.8670406484745476,
+            "2026-W39": 1.5888236325800746,
+            "2026-W40": -3.35089520835426
+          }
+        },
+        "5": {
+          "candidates": 43,
+          "resolved": 33,
+          "modeled": 34,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 6,
+            "NO_FRESH_QUOTE_AT_DELAY": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 13,
+            "TIMEOUT": 13,
+            "TARGET": 7,
+            "UNKNOWN_GAP": 1
+          },
+          "entry_delay_seconds": {
+            "5": 23,
+            "7": 5,
+            "6": 6
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.07278351476408625,
+          "total_r": -2.401855987214846,
+          "wins": 14,
+          "weekly_r": {
+            "2026-W36": -2.9797193661901438,
+            "2026-W37": -0.7643794022841609,
+            "2026-W38": 2.9679944725676086,
+            "2026-W39": 1.6859500119208182,
+            "2026-W40": -3.3117017032289677
+          }
+        },
+        "15": {
+          "candidates": 43,
+          "resolved": 30,
+          "modeled": 32,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 5,
+            "NO_FRESH_QUOTE_AT_DELAY": 5,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 11,
+            "TIMEOUT": 11,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 8
+          },
+          "entry_delay_seconds": {
+            "15": 23,
+            "17": 5,
+            "16": 4
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": 0.059606030780207785,
+          "total_r": 1.7881809234062336,
+          "wins": 15,
+          "weekly_r": {
+            "2026-W36": -2.931392097905787,
+            "2026-W37": 0.9460636977268506,
+            "2026-W38": 4.113458529960919,
+            "2026-W39": 2.8663754235830337,
+            "2026-W40": -3.206324629958783
+          }
+        },
+        "30": {
+          "candidates": 43,
+          "resolved": 32,
+          "modeled": 34,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 3,
+            "NO_FRESH_QUOTE_AT_DELAY": 5,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 13,
+            "TIMEOUT": 12,
+            "UNKNOWN_GAP": 2,
+            "TARGET": 7
+          },
+          "entry_delay_seconds": {
+            "30": 26,
+            "31": 6,
+            "32": 2
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": -0.047889095997526145,
+          "total_r": -1.5324510719208366,
+          "wins": 13,
+          "weekly_r": {
+            "2026-W36": -2.9476419035692922,
+            "2026-W37": 0.9561408922061785,
+            "2026-W38": 2.9147698083282245,
+            "2026-W39": 0.7449091315519758,
+            "2026-W40": -3.200629000437923
+          }
+        },
+        "60": {
+          "candidates": 43,
+          "resolved": 33,
+          "modeled": 34,
+          "rejected": {
+            "POSITION_OR_UNKNOWN_GAP": 6,
+            "NO_FRESH_QUOTE_AT_DELAY": 2,
+            "NO_TIMELY_QUOTE": 1
+          },
+          "outcomes": {
+            "STOP": 13,
+            "TIMEOUT": 12,
+            "TARGET": 8,
+            "UNKNOWN_GAP": 1
+          },
+          "entry_delay_seconds": {
+            "60": 24,
+            "61": 6,
+            "62": 4
+          },
+          "extra_fee_pips": 0.2,
+          "mean_r": 0.022170171563297553,
+          "total_r": 0.7316156615888193,
+          "wins": 14,
+          "weekly_r": {
+            "2026-W36": -3.022186464655702,
+            "2026-W37": 0.4618156160411131,
+            "2026-W38": 4.10832346848709,
+            "2026-W39": 2.4163490772504326,
+            "2026-W40": -3.2326860355341145
+          }
+        }
+      },
+      "completed_bars": {
+        "M5": 6289,
+        "M15": 2077,
+        "H4": 109
+      }
+    }
+  },
+  "independent_holdout_verified": false,
+  "execution_allowed": false,
+  "adoption_allowed": false
+}
