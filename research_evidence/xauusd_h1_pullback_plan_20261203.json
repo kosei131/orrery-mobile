@@ -1,0 +1,42 @@
+{
+  "months": [
+    {
+      "month": "202508",
+      "start": "2025-08-01T05:00:00+00:00",
+      "end": "2025-09-01T05:00:00+00:00",
+      "role": "new period",
+      "archive_sha": "7af090e1955c4fb249f1869d9b0ff1e02a39247bf0d5b0fa3bd2ff79fb4367f0"
+    },
+    {
+      "month": "202509",
+      "start": "2025-09-01T05:00:00+00:00",
+      "end": "2025-10-01T05:00:00+00:00",
+      "role": "new period",
+      "archive_sha": "1d0114df8abfef5d93058be7458bd03f47a0ea2e36f3765a09c80a8952d83af9"
+    },
+    {
+      "month": "202512",
+      "start": "2025-12-01T05:00:00+00:00",
+      "end": "2026-01-01T05:00:00+00:00",
+      "role": "known weak month for the old reversal, stress only",
+      "archive_sha": "97a05aede81c24541311402ed2b040fd3582a2d8dd905d68214c1cd97d0a8da7"
+    }
+  ],
+  "sources": {
+    "orrery_xauusd_h1_pullback.py": "137757168db468d228c4217a6ec5bed6f8e2f3be2dde9ad2c6625f63c1b90219",
+    "test_orrery_xauusd_h1_pullback.py": "522f881777cb7a80d4f29595c12d530d2a77aebef1bb51b987418fa1d24603a5",
+    "orrery_xauusd_delay_replay.py": "3d2adb8eaab134a1fdf7a2b6c3087f706b43d992fe7454346c0156b687cba065",
+    "orrery_xauusd_october_entry.py": "a84fafcacecdde7a85bda304885e76ff75eb6e10839225dd0482df355419f7ff",
+    "orrery_xauusd_vhf_ablation.py": "8c84f1ae1973e69b9194cd55582c45e5eb903d395bbe5a37cf13a19e502b3c9a",
+    "orrery_xauusd_vhf_signals.py": "729cbf226469cfdd72f6486852c96b4cf7cba3ac6c2c360f50992d35e5179c64",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43",
+    "orrery_real_bars_lsr_bridge.py": "5042cede47d7c5b2b9e27e98ed7dd43f79cc2cee10ea71968ca719640528af79"
+  },
+  "execution_allowed": false,
+  "model": "H1 EMA20 direction, close on same side and EMA slope across three completed H1 steps; last H1 no older than 2h (exclusive). EMA uses trading bars present in month; first 19 unavailable; H1 constructed only from four complete M15 candles.",
+  "signal": "M15 prior close on trend side of EMA20; setup wick touches EMA20 and setup closes on trend side. Confirm on first of next three contiguous M5 closes breaking setup high/low in direction; earliest setup claims same-side M5 close.",
+  "replay": "Same Bid/Ask, stop at setup extreme, one position, 1.5R target, 120 minute timeout, original bracket held fixed at 0/15/30/60s simulated operator delay, fixed four round-trip surcharge scenarios. Entire separate monthly simulations.",
+  "gate": "Primary 0.60 USD/oz extra with 30s approval. >=50 resolved combined across two new months per rounding convention; positive in both new months and December stress at both zero and 30s, also when each unknown exit counts as -1R. For research priority only; no deployment. Report results even if fails; no parameter changes after outcomes."
+}
