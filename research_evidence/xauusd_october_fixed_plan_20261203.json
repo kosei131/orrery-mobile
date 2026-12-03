@@ -1,0 +1,22 @@
+{
+  "period": "2026 October fixed EST",
+  "previous_exploration": "2026 Apr 25-Sept 25 UTC, synthetic spread, XAUUSD M15/M5 sequence",
+  "file_sha256": {
+    "XAUUSD_202610.zip": "feb3b05031db23ec7c9eea706cd050e32656b5771ba01fe734c39ce2a95285e1",
+    "orrery_xauusd_october_entry.py": "a84fafcacecdde7a85bda304885e76ff75eb6e10839225dd0482df355419f7ff",
+    "test_orrery_xauusd_october_entry.py": "53458ddd9877307ec750c12767cde6abd4c9a119978fd5f8efd96ed1130972ac",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43",
+    "orrery_real_bars_lsr_bridge.py": "5042cede47d7c5b2b9e27e98ed7dd43f79cc2cee10ea71968ca719640528af79",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba"
+  },
+  "frozen": [
+    "M15 sweep then unique M5 confirmation within 60 minutes, VHF14 >= .40 rising at sweep",
+    "one position; strict complete-minute bars; both extrema tie conventions",
+    "separate immediate and POI retest entry (within 60 minutes), next quote no later than 2s",
+    "buy Ask / sell Bid; exit opposite; structure stop; 1.5R; max hold 120m; worst stop-first in each second",
+    "additional round-trip USD/oz 0,.3,.6,1.2; primary sensitivity .6; no broker fee assumption",
+    "exclude unknown exits from resolved sample; also report -1R stress each, not a worst bound",
+    "not for adoption or execution; monthly robustness screen only; no parameter changes based on outcome"
+  ]
+}
