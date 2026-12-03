@@ -1,0 +1,27 @@
+{
+  "study": "USDJPY_HISTDATA_SEPTEMBER_2026_FROZEN_REPLICATION",
+  "reference_commit": "324f38614609efd415960e97814832e53c41e9ef",
+  "provider": "HistData Generic ASCII USDJPY Tick",
+  "archive_member": "DAT_ASCII_USDJPY_T_202609.csv",
+  "start_utc": "2026-09-01T05:00:00+00:00",
+  "end_utc_exclusive": "2026-10-01T05:00:00+00:00",
+  "base_cost_pips": 0.2,
+  "delays_seconds": [
+    0,
+    5,
+    15,
+    30,
+    60
+  ],
+  "entry": "frozen M15 EMA20 reclaim, M5 breakout, H4 not mandatory",
+  "method": "Identical signal, quote and exit methods. Change archive identity, calendar window, and weekly labels only. October estimates are not a forecast; absence of previous review is not certified.",
+  "sha256": {
+    "nextdata/USDJPY_202609_verified.zip": "4608de7f7acdc361f03b0d5e06e2bbff774a8968748d903862732ffcce9fe54b",
+    "orrery_usdjpy_october_entry.py": "41828837c59c3f0f61efe75b0fda66651754682b3f03bdc89eaf23556c8bcd7d",
+    "orrery_usdjpy_october_trend.py": "475d29e5077f99d6f83f65187d812d0565f98dbc2e08ae0f8961b7ab6fcd331b",
+    "orrery_usdjpy_october_delay.py": "7d37acf1c74bc756820534ead3dcd5fe37c70f1d3f0555f86759a5a987495c0f",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba"
+  }
+}
