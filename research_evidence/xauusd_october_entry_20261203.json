@@ -1,0 +1,379 @@
+{
+  "source": "HistData Generic ASCII Bid/Ask, fixed EST",
+  "range_utc": [
+    "2026-10-01T05:00:00Z",
+    "2026-11-01T05:00:00Z"
+  ],
+  "extra_costs_are_sensitivity_not_broker_schedule": true,
+  "study": "XAUUSD_OCT_2026_HISTDATA_EXPLORATORY",
+  "audit": {
+    "ticks": 6446239,
+    "out_of_order_rows": 15084,
+    "quote_seconds": 1451366
+  },
+  "archive_sha": "feb3b05031db23ec7c9eea706cd050e32656b5771ba01fe734c39ce2a95285e1",
+  "variants": {
+    "LOW_BID_TIE": {
+      "m5_bars": 5999,
+      "m15_bars": 1999,
+      "sweeps": 117,
+      "confirmations": 21,
+      "vhf_candidates": 2,
+      "arms": {
+        "CONFIRMATION": {
+          "entry_plans": 2,
+          "modeled": 1,
+          "resolved": 1,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 1
+          },
+          "outcomes": {
+            "TIMEOUT": 1
+          },
+          "scenarios": [
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.2242798353909465
+                }
+              },
+              "unknown_exit_stress_total_r": 0.2242798353909465,
+              "extra_cost_015r_total_r": 0.07427983539094651,
+              "extra_round_trip_usd_per_oz": 0,
+              "total_r": 0.2242798353909465,
+              "mean_r": 0.2242798353909465,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.1934156378600823
+                }
+              },
+              "unknown_exit_stress_total_r": 0.1934156378600823,
+              "extra_cost_015r_total_r": 0.04341563786008232,
+              "extra_round_trip_usd_per_oz": 0.3,
+              "total_r": 0.1934156378600823,
+              "mean_r": 0.1934156378600823,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.16255144032921812
+                }
+              },
+              "unknown_exit_stress_total_r": 0.16255144032921812,
+              "extra_cost_015r_total_r": 0.012551440329218122,
+              "extra_round_trip_usd_per_oz": 0.6,
+              "total_r": 0.16255144032921812,
+              "mean_r": 0.16255144032921812,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.10082304526748971
+                }
+              },
+              "unknown_exit_stress_total_r": 0.10082304526748971,
+              "extra_cost_015r_total_r": -0.049176954732510283,
+              "extra_round_trip_usd_per_oz": 1.2,
+              "total_r": 0.10082304526748971,
+              "mean_r": 0.10082304526748971,
+              "wins": 1,
+              "pf": null
+            }
+          ],
+          "details": [
+            {
+              "signal": 1792779000,
+              "entry": 1792779000,
+              "exit": 1792786200,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 9720000,
+              "gross_price_micros": 2180000
+            }
+          ]
+        },
+        "RETEST": {
+          "entry_plans": 2,
+          "modeled": 1,
+          "resolved": 1,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 1
+          },
+          "outcomes": {
+            "TIMEOUT": 1
+          },
+          "scenarios": [
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.09015256588072122
+                }
+              },
+              "unknown_exit_stress_total_r": -0.09015256588072122,
+              "extra_cost_015r_total_r": -0.2401525658807212,
+              "extra_round_trip_usd_per_oz": 0,
+              "total_r": -0.09015256588072122,
+              "mean_r": -0.09015256588072122,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.1317614424410541
+                }
+              },
+              "unknown_exit_stress_total_r": -0.1317614424410541,
+              "extra_cost_015r_total_r": -0.28176144244105406,
+              "extra_round_trip_usd_per_oz": 0.3,
+              "total_r": -0.1317614424410541,
+              "mean_r": -0.1317614424410541,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.17337031900138697
+                }
+              },
+              "unknown_exit_stress_total_r": -0.17337031900138697,
+              "extra_cost_015r_total_r": -0.32337031900138696,
+              "extra_round_trip_usd_per_oz": 0.6,
+              "total_r": -0.17337031900138697,
+              "mean_r": -0.17337031900138697,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.2565880721220527
+                }
+              },
+              "unknown_exit_stress_total_r": -0.2565880721220527,
+              "extra_cost_015r_total_r": -0.4065880721220527,
+              "extra_round_trip_usd_per_oz": 1.2,
+              "total_r": -0.2565880721220527,
+              "mean_r": -0.2565880721220527,
+              "wins": 0,
+              "pf": 0
+            }
+          ],
+          "details": [
+            {
+              "signal": 1792782000,
+              "entry": 1792782000,
+              "exit": 1792789200,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 7210000,
+              "gross_price_micros": -650000
+            }
+          ]
+        }
+      }
+    },
+    "HIGH_BID_TIE": {
+      "m5_bars": 5999,
+      "m15_bars": 1999,
+      "sweeps": 115,
+      "confirmations": 21,
+      "vhf_candidates": 2,
+      "arms": {
+        "CONFIRMATION": {
+          "entry_plans": 2,
+          "modeled": 1,
+          "resolved": 1,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 1
+          },
+          "outcomes": {
+            "TIMEOUT": 1
+          },
+          "scenarios": [
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.2242798353909465
+                }
+              },
+              "unknown_exit_stress_total_r": 0.2242798353909465,
+              "extra_cost_015r_total_r": 0.07427983539094651,
+              "extra_round_trip_usd_per_oz": 0,
+              "total_r": 0.2242798353909465,
+              "mean_r": 0.2242798353909465,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.1934156378600823
+                }
+              },
+              "unknown_exit_stress_total_r": 0.1934156378600823,
+              "extra_cost_015r_total_r": 0.04341563786008232,
+              "extra_round_trip_usd_per_oz": 0.3,
+              "total_r": 0.1934156378600823,
+              "mean_r": 0.1934156378600823,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.16255144032921812
+                }
+              },
+              "unknown_exit_stress_total_r": 0.16255144032921812,
+              "extra_cost_015r_total_r": 0.012551440329218122,
+              "extra_round_trip_usd_per_oz": 0.6,
+              "total_r": 0.16255144032921812,
+              "mean_r": 0.16255144032921812,
+              "wins": 1,
+              "pf": null
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": 0.10082304526748971
+                }
+              },
+              "unknown_exit_stress_total_r": 0.10082304526748971,
+              "extra_cost_015r_total_r": -0.049176954732510283,
+              "extra_round_trip_usd_per_oz": 1.2,
+              "total_r": 0.10082304526748971,
+              "mean_r": 0.10082304526748971,
+              "wins": 1,
+              "pf": null
+            }
+          ],
+          "details": [
+            {
+              "signal": 1792779000,
+              "entry": 1792779000,
+              "exit": 1792786200,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 9720000,
+              "gross_price_micros": 2180000
+            }
+          ]
+        },
+        "RETEST": {
+          "entry_plans": 2,
+          "modeled": 1,
+          "resolved": 1,
+          "skipped": {
+            "STRUCTURE_INVALIDATED": 1
+          },
+          "outcomes": {
+            "TIMEOUT": 1
+          },
+          "scenarios": [
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.09015256588072122
+                }
+              },
+              "unknown_exit_stress_total_r": -0.09015256588072122,
+              "extra_cost_015r_total_r": -0.2401525658807212,
+              "extra_round_trip_usd_per_oz": 0,
+              "total_r": -0.09015256588072122,
+              "mean_r": -0.09015256588072122,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.1317614424410541
+                }
+              },
+              "unknown_exit_stress_total_r": -0.1317614424410541,
+              "extra_cost_015r_total_r": -0.28176144244105406,
+              "extra_round_trip_usd_per_oz": 0.3,
+              "total_r": -0.1317614424410541,
+              "mean_r": -0.1317614424410541,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.17337031900138697
+                }
+              },
+              "unknown_exit_stress_total_r": -0.17337031900138697,
+              "extra_cost_015r_total_r": -0.32337031900138696,
+              "extra_round_trip_usd_per_oz": 0.6,
+              "total_r": -0.17337031900138697,
+              "mean_r": -0.17337031900138697,
+              "wins": 0,
+              "pf": 0
+            },
+            {
+              "weekly_by_entry_est": {
+                "2026-10-19": {
+                  "n": 1,
+                  "total_r": -0.2565880721220527
+                }
+              },
+              "unknown_exit_stress_total_r": -0.2565880721220527,
+              "extra_cost_015r_total_r": -0.4065880721220527,
+              "extra_round_trip_usd_per_oz": 1.2,
+              "total_r": -0.2565880721220527,
+              "mean_r": -0.2565880721220527,
+              "wins": 0,
+              "pf": 0
+            }
+          ],
+          "details": [
+            {
+              "signal": 1792782000,
+              "entry": 1792782000,
+              "exit": 1792789200,
+              "reason": "TIMEOUT",
+              "side": "SELL",
+              "risk_price_micros": 7210000,
+              "gross_price_micros": -650000
+            }
+          ]
+        }
+      }
+    }
+  },
+  "adoption_allowed": false,
+  "execution_allowed": false,
+  "account_return_pct": null,
+  "independent_holdout_verified": false,
+  "fixed_plan_sha256": "d3017c6b2293ccb4639224449ef1d526343ed31dc97f5719a067fb09049e0221",
+  "decision": "HOLD: both tie conventions gave the same single settled trade per arm on the same signal; insufficient opportunities to infer win rate, expectancy, or justify activation.",
+  "conditions": "Public HistData Bid/Ask, sensitivity surcharge not measured commission; synthetic replay not MT5 fills; no H4 filter, no broker verification, no live account P&L.",
+  "previous_study_ref": "48c6d4481c2076054e4da4481faa1611210b908d"
+}
