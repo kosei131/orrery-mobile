@@ -60,7 +60,7 @@ def signal_report(m15,m5,*,require_vhf=False):
         if at is not None and (at,side) not in seen:
             seen.add((at,side))
             candidates.append(dict(sweep_close=t,confirmation_close=at,side=side))
-    return dict(confirmation_evidence=candidates,unique_one_to_one_sweep_m5_matches=len(candidates))
+    return dict(retest_observations=[],confirmation_evidence=candidates,unique_one_to_one_sweep_m5_matches=len(candidates))
 
 def main():
     _, plan_file, ym, output=sys.argv
