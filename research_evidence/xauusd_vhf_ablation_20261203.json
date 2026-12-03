@@ -1,0 +1,1299 @@
+{
+  "method": "HistData public XAUUSD Bid/Ask with frozen same-second conservative replay",
+  "source": "https://www.histdata.com/f-a-q/data-files-detailed-specification/",
+  "partial_month_excluded_from_gate": [
+    "202611"
+  ],
+  "full_months": [
+    "202601",
+    "202602"
+  ],
+  "first_last_delivered_tick_est": {
+    "202601": [
+      "20260101 180000596",
+      "20260130 165951954"
+    ],
+    "202602": [
+      "20260201 180626655",
+      "20260227 165959799"
+    ],
+    "202611": [
+      "20261101 180000000",
+      "20261113 165959000"
+    ]
+  },
+  "plan_sha256_by_run": [
+    "1dfc6abfce5bc59da8ccbe0a852dfc3dd695ac987511149044b2a7f7cbe5e578",
+    "78a6c29fb071db7c128154430c2ab55e558170415e6100748e7a2c25b91c51be",
+    "78a6c29fb071db7c128154430c2ab55e558170415e6100748e7a2c25b91c51be"
+  ],
+  "execution_allowed": false,
+  "account_pnl": null,
+  "periods": [
+    {
+      "archive": {
+        "month": "202601",
+        "start": "2026-01-01T05:00:00+00:00",
+        "end": "2026-02-01T05:00:00+00:00",
+        "archive_sha256": "a3b3c071cfa0810dfbaaa05b990101c46019a962ba35d05ef5a8dd9c09a59b98"
+      },
+      "audit": {
+        "ticks": 9135062,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1526214
+      },
+      "bar_ties": {
+        "0": {
+          "sweeps": 103,
+          "confirmed": 23,
+          "vhf_evaluable": 22,
+          "vhf_passed": 5,
+          "m5": 5764,
+          "m15": 1920,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 5,
+              "modeled": 2,
+              "resolved": 2,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 3
+              },
+              "outcomes": {
+                "TIMEOUT": 2
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.1348314606741573
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6781193490054249
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.5432878883312676,
+                  "extra_cost_015r_total_r": 0.24328788833126763,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0.5432878883312676,
+                  "mean_r": 0.2716439441656338,
+                  "wins": 1,
+                  "pf": 5.029385171790235
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.15730337078651685
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6534604635870459
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.49615709280052905,
+                  "extra_cost_015r_total_r": 0.19615709280052906,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.49615709280052905,
+                  "mean_r": 0.24807854640026453,
+                  "wins": 1,
+                  "pf": 4.154141518517649
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.1797752808988764
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6288015781686668
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.4490262972697904,
+                  "extra_cost_015r_total_r": 0.1490262972697904,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.4490262972697904,
+                  "mean_r": 0.2245131486348952,
+                  "wins": 1,
+                  "pf": 3.497708778563209
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.2247191011235955
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.5794838073319086
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.35476470620831313,
+                  "extra_cost_015r_total_r": 0.05476470620831314,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.35476470620831313,
+                  "mean_r": 0.17738235310415656,
+                  "wins": 1,
+                  "pf": 2.5787029426269936
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 23,
+              "modeled": 11,
+              "resolved": 11,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 10,
+                "POSITION_OR_UNKNOWN_GAP": 2
+              },
+              "outcomes": {
+                "TIMEOUT": 8,
+                "TARGET": 2,
+                "STOP": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -0.8996371616376496
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.149608669476219
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.6783685805415219
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.16713086418390027
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.0954709525639919,
+                  "extra_cost_015r_total_r": -0.5545290474360081,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 1.0954709525639919,
+                  "mean_r": 0.09958826841490835,
+                  "wins": 4,
+                  "pf": 1.4241248049082653
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -0.9914174161568639
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.1224920237409668
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.6287865415134395
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.1291584607168712
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.8890196098144137,
+                  "extra_cost_015r_total_r": -0.7609803901855862,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.8890196098144137,
+                  "mean_r": 0.08081996452858307,
+                  "wins": 3,
+                  "pf": 1.3248796633913673
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -1.083197670676078
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.0953753780057145
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.5792045024853569
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.09118605724984243
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.6825682670648361,
+                  "extra_cost_015r_total_r": -0.9674317329351638,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.6825682670648361,
+                  "mean_r": 0.062051660642257825,
+                  "wins": 3,
+                  "pf": 1.2361608956104382
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -1.2667581797145062
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.0411420865352097
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.48004042442919204
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.015241250315784632
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.2696655815656801,
+                  "extra_cost_015r_total_r": -1.3803344184343198,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.2696655815656801,
+                  "mean_r": 0.02451505286960728,
+                  "wins": 3,
+                  "pf": 1.084326162714121
+                }
+              ]
+            }
+          }
+        },
+        "1": {
+          "sweeps": 103,
+          "confirmed": 23,
+          "vhf_evaluable": 22,
+          "vhf_passed": 5,
+          "m5": 5764,
+          "m15": 1920,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 5,
+              "modeled": 2,
+              "resolved": 2,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 3
+              },
+              "outcomes": {
+                "TIMEOUT": 2
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.1348314606741573
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6781193490054249
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.5432878883312676,
+                  "extra_cost_015r_total_r": 0.24328788833126763,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0.5432878883312676,
+                  "mean_r": 0.2716439441656338,
+                  "wins": 1,
+                  "pf": 5.029385171790235
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.15730337078651685
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6534604635870459
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.49615709280052905,
+                  "extra_cost_015r_total_r": 0.19615709280052906,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.49615709280052905,
+                  "mean_r": 0.24807854640026453,
+                  "wins": 1,
+                  "pf": 4.154141518517649
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.1797752808988764
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.6288015781686668
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.4490262972697904,
+                  "extra_cost_015r_total_r": 0.1490262972697904,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.4490262972697904,
+                  "mean_r": 0.2245131486348952,
+                  "wins": 1,
+                  "pf": 3.497708778563209
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 1,
+                      "total_r": -0.2247191011235955
+                    },
+                    "2026-01-19": {
+                      "n": 1,
+                      "total_r": 0.5794838073319086
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.35476470620831313,
+                  "extra_cost_015r_total_r": 0.05476470620831314,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.35476470620831313,
+                  "mean_r": 0.17738235310415656,
+                  "wins": 1,
+                  "pf": 2.5787029426269936
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 23,
+              "modeled": 11,
+              "resolved": 11,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 10,
+                "POSITION_OR_UNKNOWN_GAP": 2
+              },
+              "outcomes": {
+                "TIMEOUT": 8,
+                "TARGET": 2,
+                "STOP": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -0.8996371616376496
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.149608669476219
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.6783685805415219
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.16713086418390027
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.0954709525639919,
+                  "extra_cost_015r_total_r": -0.5545290474360081,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 1.0954709525639919,
+                  "mean_r": 0.09958826841490835,
+                  "wins": 4,
+                  "pf": 1.4241248049082653
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -0.9914174161568639
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.1224920237409668
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.6287865415134395
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.1291584607168712
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.8890196098144137,
+                  "extra_cost_015r_total_r": -0.7609803901855862,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.8890196098144137,
+                  "mean_r": 0.08081996452858307,
+                  "wins": 3,
+                  "pf": 1.3248796633913673
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -1.083197670676078
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.0953753780057145
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.5792045024853569
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.09118605724984243
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.6825682670648361,
+                  "extra_cost_015r_total_r": -0.9674317329351638,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.6825682670648361,
+                  "mean_r": 0.062051660642257825,
+                  "wins": 3,
+                  "pf": 1.2361608956104382
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-01-05": {
+                      "n": 3,
+                      "total_r": -1.2667581797145062
+                    },
+                    "2026-01-12": {
+                      "n": 2,
+                      "total_r": 1.0411420865352097
+                    },
+                    "2026-01-19": {
+                      "n": 2,
+                      "total_r": 0.48004042442919204
+                    },
+                    "2026-01-26": {
+                      "n": 4,
+                      "total_r": 0.015241250315784632
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.2696655815656801,
+                  "extra_cost_015r_total_r": -1.3803344184343198,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.2696655815656801,
+                  "mean_r": 0.02451505286960728,
+                  "wins": 3,
+                  "pf": 1.084326162714121
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "archive": {
+        "month": "202602",
+        "start": "2026-02-01T05:00:00+00:00",
+        "end": "2026-03-01T05:00:00+00:00",
+        "archive_sha256": "9b55c8c581aabec417f824507a81cffdb793f69650ee803b4961d9f1c3f149ff"
+      },
+      "audit": {
+        "ticks": 7538339,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1360472
+      },
+      "bar_ties": {
+        "0": {
+          "sweeps": 120,
+          "confirmed": 28,
+          "vhf_evaluable": 28,
+          "vhf_passed": 6,
+          "m5": 5482,
+          "m15": 1824,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 6,
+              "modeled": 0,
+              "resolved": 0,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {},
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 28,
+              "modeled": 12,
+              "resolved": 10,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 16
+              },
+              "outcomes": {
+                "TIMEOUT": 6,
+                "TARGET": 3,
+                "STOP": 1,
+                "UNKNOWN_GAP": 2
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.7091307821685515
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.47251411529632814
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.8036389357021756
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9488465396188566
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.934130372785912,
+                  "extra_cost_015r_total_r": 4.434130372785912,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 5.934130372785912,
+                  "mean_r": 0.5934130372785912,
+                  "wins": 7,
+                  "pf": 5.252691502167885
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.6775965926762122
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.4437209734672343
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.74641689612693
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9338014042126379
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.8015358664830146,
+                  "extra_cost_015r_total_r": 4.301535866483015,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 5.801535866483015,
+                  "mean_r": 0.5801535866483014,
+                  "wins": 7,
+                  "pf": 5.088760001749879
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.6460624031838729
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.4149278316381405
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.6891948565516848
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9187562688064193
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.668941360180118,
+                  "extra_cost_015r_total_r": 4.168941360180118,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 5.668941360180118,
+                  "mean_r": 0.5668941360180118,
+                  "wins": 7,
+                  "pf": 4.930173795799887
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.582994024199194
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.35734154797995293
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.5747507774011944
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.8886659979939819
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.403752347574324,
+                  "extra_cost_015r_total_r": 3.903752347574324,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 5.403752347574324,
+                  "mean_r": 0.5403752347574324,
+                  "wins": 7,
+                  "pf": 4.6280245293334845
+                }
+              ]
+            }
+          }
+        },
+        "1": {
+          "sweeps": 120,
+          "confirmed": 28,
+          "vhf_evaluable": 28,
+          "vhf_passed": 6,
+          "m5": 5482,
+          "m15": 1824,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 6,
+              "modeled": 0,
+              "resolved": 0,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 6
+              },
+              "outcomes": {},
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {},
+                  "unknown_exit_stress_total_r": 0,
+                  "extra_cost_015r_total_r": 0,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0,
+                  "mean_r": null,
+                  "wins": 0,
+                  "pf": null
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 28,
+              "modeled": 12,
+              "resolved": 10,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 16
+              },
+              "outcomes": {
+                "TIMEOUT": 6,
+                "TARGET": 3,
+                "STOP": 1,
+                "UNKNOWN_GAP": 2
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.7091307821685515
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.47251411529632814
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.8036389357021756
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9488465396188566
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.934130372785912,
+                  "extra_cost_015r_total_r": 4.434130372785912,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 5.934130372785912,
+                  "mean_r": 0.5934130372785912,
+                  "wins": 7,
+                  "pf": 5.252691502167885
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.6775965926762122
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.4437209734672343
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.74641689612693
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9338014042126379
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.8015358664830146,
+                  "extra_cost_015r_total_r": 4.301535866483015,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 5.801535866483015,
+                  "mean_r": 0.5801535866483014,
+                  "wins": 7,
+                  "pf": 5.088760001749879
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.6460624031838729
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.4149278316381405
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.6891948565516848
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.9187562688064193
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.668941360180118,
+                  "extra_cost_015r_total_r": 4.168941360180118,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 5.668941360180118,
+                  "mean_r": 0.5668941360180118,
+                  "wins": 7,
+                  "pf": 4.930173795799887
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-02-02": {
+                      "n": 4,
+                      "total_r": 1.582994024199194
+                    },
+                    "2026-02-09": {
+                      "n": 2,
+                      "total_r": 0.35734154797995293
+                    },
+                    "2026-02-16": {
+                      "n": 3,
+                      "total_r": 2.5747507774011944
+                    },
+                    "2026-02-23": {
+                      "n": 1,
+                      "total_r": 0.8886659979939819
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 3.403752347574324,
+                  "extra_cost_015r_total_r": 3.903752347574324,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 5.403752347574324,
+                  "mean_r": 0.5403752347574324,
+                  "wins": 7,
+                  "pf": 4.6280245293334845
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "archive": {
+        "month": "202611",
+        "start": "2026-11-01T05:00:00+00:00",
+        "end": "2026-12-01T05:00:00+00:00",
+        "archive_sha256": "34cfc9f2412e88ba345692077e952b4c34f17a011af0eb7b2fbac34165ec075f"
+      },
+      "audit": {
+        "ticks": 5142425,
+        "out_of_order_rows": 29326,
+        "quote_seconds": 776474
+      },
+      "bar_ties": {
+        "0": {
+          "sweeps": 44,
+          "confirmed": 8,
+          "vhf_evaluable": 8,
+          "vhf_passed": 2,
+          "m5": 2760,
+          "m15": 920,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 2,
+              "modeled": 1,
+              "resolved": 1,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 1
+              },
+              "outcomes": {
+                "TIMEOUT": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.1967509025270758
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.1967509025270758,
+                  "extra_cost_015r_total_r": 0.04675090252707581,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0.1967509025270758,
+                  "mean_r": 0.1967509025270758,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.16967509025270758
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.16967509025270758,
+                  "extra_cost_015r_total_r": 0.019675090252707583,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.16967509025270758,
+                  "mean_r": 0.16967509025270758,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.14259927797833935
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.14259927797833935,
+                  "extra_cost_015r_total_r": -0.007400722021660644,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.14259927797833935,
+                  "mean_r": 0.14259927797833935,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.08844765342960288
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.08844765342960288,
+                  "extra_cost_015r_total_r": -0.06155234657039711,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.08844765342960288,
+                  "mean_r": 0.08844765342960288,
+                  "wins": 1,
+                  "pf": null
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 8,
+              "modeled": 6,
+              "resolved": 6,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 2
+              },
+              "outcomes": {
+                "STOP": 1,
+                "TIMEOUT": 4,
+                "TARGET": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.9076569196644264
+                    },
+                    "2026-11-09": {
+                      "n": 4,
+                      "total_r": 2.434120057541321
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.5264631378768947,
+                  "extra_cost_015r_total_r": 0.6264631378768948,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 1.5264631378768947,
+                  "mean_r": 0.25441052297948247,
+                  "wins": 5,
+                  "pf": 2.5129896833888847
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.9441763919938331
+                    },
+                    "2026-11-09": {
+                      "n": 4,
+                      "total_r": 2.3348756510702233
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.39069925907639,
+                  "extra_cost_015r_total_r": 0.4906992590763901,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 1.39069925907639,
+                  "mean_r": 0.231783209846065,
+                  "wins": 5,
+                  "pf": 2.3572826613378473
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.98069586432324
+                    },
+                    "2026-11-09": {
+                      "n": 4,
+                      "total_r": 2.235631244599125
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.2549353802758851,
+                  "extra_cost_015r_total_r": 0.3549353802758852,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 1.2549353802758851,
+                  "mean_r": 0.20915589671264753,
+                  "wins": 5,
+                  "pf": 2.206279778925813
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -1.0537348089820537
+                    },
+                    "2026-11-09": {
+                      "n": 4,
+                      "total_r": 2.037142431656929
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.9834076226748755,
+                  "extra_cost_015r_total_r": 0.08340762267487556,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.9834076226748755,
+                  "mean_r": 0.16390127044581257,
+                  "wins": 5,
+                  "pf": 1.9175587251643877
+                }
+              ]
+            }
+          }
+        },
+        "1": {
+          "sweeps": 43,
+          "confirmed": 7,
+          "vhf_evaluable": 7,
+          "vhf_passed": 2,
+          "m5": 2760,
+          "m15": 920,
+          "arms": {
+            "VHF_ON": {
+              "entry_plans": 2,
+              "modeled": 1,
+              "resolved": 1,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 1
+              },
+              "outcomes": {
+                "TIMEOUT": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.1967509025270758
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.1967509025270758,
+                  "extra_cost_015r_total_r": 0.04675090252707581,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 0.1967509025270758,
+                  "mean_r": 0.1967509025270758,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.16967509025270758
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.16967509025270758,
+                  "extra_cost_015r_total_r": 0.019675090252707583,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 0.16967509025270758,
+                  "mean_r": 0.16967509025270758,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.14259927797833935
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.14259927797833935,
+                  "extra_cost_015r_total_r": -0.007400722021660644,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 0.14259927797833935,
+                  "mean_r": 0.14259927797833935,
+                  "wins": 1,
+                  "pf": null
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-09": {
+                      "n": 1,
+                      "total_r": 0.08844765342960288
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.08844765342960288,
+                  "extra_cost_015r_total_r": -0.06155234657039711,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.08844765342960288,
+                  "mean_r": 0.08844765342960288,
+                  "wins": 1,
+                  "pf": null
+                }
+              ]
+            },
+            "VHF_OFF": {
+              "entry_plans": 7,
+              "modeled": 5,
+              "resolved": 5,
+              "skipped": {
+                "STRUCTURE_INVALIDATED": 2
+              },
+              "outcomes": {
+                "STOP": 1,
+                "TIMEOUT": 3,
+                "TARGET": 1
+              },
+              "scenarios": [
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.9076569196644264
+                    },
+                    "2026-11-09": {
+                      "n": 3,
+                      "total_r": 2.150972067806505
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.2433151481420788,
+                  "extra_cost_015r_total_r": 0.4933151481420788,
+                  "extra_round_trip_usd_per_oz": 0,
+                  "total_r": 1.2433151481420788,
+                  "mean_r": 0.24866302962841574,
+                  "wins": 4,
+                  "pf": 2.2323409230546356
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.9441763919938331
+                    },
+                    "2026-11-09": {
+                      "n": 3,
+                      "total_r": 2.077390621130103
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.1332142291362703,
+                  "extra_cost_015r_total_r": 0.38321422913627035,
+                  "extra_round_trip_usd_per_oz": 0.3,
+                  "total_r": 1.1332142291362703,
+                  "mean_r": 0.22664284582725408,
+                  "wins": 4,
+                  "pf": 2.1059846438758387
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -0.98069586432324
+                    },
+                    "2026-11-09": {
+                      "n": 3,
+                      "total_r": 2.0038091744537017
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 1.0231133101304617,
+                  "extra_cost_015r_total_r": 0.2731133101304617,
+                  "extra_round_trip_usd_per_oz": 0.6,
+                  "total_r": 1.0231133101304617,
+                  "mean_r": 0.20462266202609233,
+                  "wins": 4,
+                  "pf": 1.9834457749441348
+                },
+                {
+                  "weekly_by_entry_est": {
+                    "2026-11-02": {
+                      "n": 2,
+                      "total_r": -1.0537348089820537
+                    },
+                    "2026-11-09": {
+                      "n": 3,
+                      "total_r": 1.8566462811008984
+                    }
+                  },
+                  "unknown_exit_stress_total_r": 0.8029114721188447,
+                  "extra_cost_015r_total_r": 0.05291147211884473,
+                  "extra_round_trip_usd_per_oz": 1.2,
+                  "total_r": 0.8029114721188447,
+                  "mean_r": 0.16058229442376895,
+                  "wins": 4,
+                  "pf": 1.7491485827345428
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "full_month_gate_by_tie": {
+    "0": {
+      "VHF_ON": {
+        "resolved": 2,
+        "wins": 1,
+        "by_month_total_r": [
+          0.4490262972697904,
+          0
+        ],
+        "summed_r": 0.4490262972697904,
+        "closed_trade_peak_to_trough_r": 0.1797752808988764,
+        "stress_r": 0.4490262972697904,
+        "passes_frozen_screen": false
+      },
+      "VHF_OFF": {
+        "resolved": 21,
+        "wins": 10,
+        "by_month_total_r": [
+          0.6825682670648361,
+          5.668941360180118
+        ],
+        "summed_r": 6.351509627244954,
+        "closed_trade_peak_to_trough_r": 1.6283134658078409,
+        "stress_r": 4.351509627244954,
+        "passes_frozen_screen": false
+      }
+    },
+    "1": {
+      "VHF_ON": {
+        "resolved": 2,
+        "wins": 1,
+        "by_month_total_r": [
+          0.4490262972697904,
+          0
+        ],
+        "summed_r": 0.4490262972697904,
+        "closed_trade_peak_to_trough_r": 0.1797752808988764,
+        "stress_r": 0.4490262972697904,
+        "passes_frozen_screen": false
+      },
+      "VHF_OFF": {
+        "resolved": 21,
+        "wins": 10,
+        "by_month_total_r": [
+          0.6825682670648361,
+          5.668941360180118
+        ],
+        "summed_r": 6.351509627244954,
+        "closed_trade_peak_to_trough_r": 1.6283134658078409,
+        "stress_r": 4.351509627244954,
+        "passes_frozen_screen": false
+      }
+    }
+  },
+  "validation": "Six mechanics tests passed; VHF-on agrees exactly with original signal reporter; VHF-off includes every structurally confirmed candidate; weekly totals match the trade ledger.",
+  "decision": "Neither passes the 50-resolved screening floor. VHF-off remains a research priority (both full months positive after estimated costs); no bot, sizing or production change."
+}
