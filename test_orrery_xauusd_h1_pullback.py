@@ -1,7 +1,10 @@
 import unittest
-from orrery_xauusd_h1_pullback import ema20, select_hourly, direction, confirm
+from orrery_xauusd_h1_pullback import ema20, select_hourly, direction, confirm, signal_report
 
 class PullbackTests(unittest.TestCase):
+    def test_legacy_baseline_schema(self):
+        self.assertEqual(signal_report([],[])["retest_observations"], [])
+
     def test_ema_warmup_and_causality(self):
         a=list(ema20([10]*20+[40]))
         self.assertEqual(a[:19],[None]*19)
