@@ -19,6 +19,10 @@ def paired_account_metrics(accounts):
     positions and no-trade arms cannot produce a settled return comparison.
     Sampled equity DD is kept separate from closed-trade R statistics.
     """
+    baseline, filtered = accounts['LSR02'], accounts['VHF03']
+    for key in ('symbol', 'initial_equity_usd', 'cost_source'):
+        if baseline[key] != filtered[key]:
+            raise ValueError('Paired account context mismatch: ' + key)
     arms = {}
     for name in ('LSR02', 'VHF03'):
         account = accounts[name]

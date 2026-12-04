@@ -567,3 +567,14 @@ class PairedAccountMetricTests(unittest.TestCase):
         result = paired_account_metrics(dict(LSR02=cheap, VHF03=costly))
         self.assertLess(result['vhf_minus_lsr02']['settled_net_return_fraction'], 0)
         self.assertLess(result['vhf_minus_lsr02']['expectancy_r'], 0)
+
+class PairedContextTests(unittest.TestCase):
+    account = PairedAccountMetricTests.account
+    def test_different_symbol_capital_or_fee_source_cannot_be_compared(self):
+        from orrery_aligned_account_study import paired_account_metrics
+        baseline = self.account('loss')
+        filtered = self.account('win')
+        for key, value in (('symbol', 'USDJPY'), ('initial_equity_usd', 5000),
+                           ('cost_source', 'OTHER_FEE_MODEL')):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, 'context mismatch: '+key):
+                paired_account_metrics(dict(LSR02=baseline, VHF03=dict(filtered, **{key: value})))
