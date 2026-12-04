@@ -1,0 +1,875 @@
+{
+  "plan_sha256": "2102575dfa0d2aad4919e7a45c74ca39ce4e11a0322fd26ec35f93d0b5e773a8",
+  "role": "Calibration of a different entry rule on previously viewed October 2026 price archives",
+  "primary_fee_usd": 10,
+  "known_broker_contract_sizes": false,
+  "execution_allowed": false,
+  "unit_tests_passed": 3,
+  "parts": [
+    {
+      "symbol": "XAUUSD",
+      "month": "202610",
+      "archives": {
+        "ticks": 6446239,
+        "out_of_order_rows": 15084,
+        "quote_seconds": 1451366,
+        "first_est": "2026-10-01",
+        "last_est": "2026-10-30"
+      },
+      "ties": {
+        "0": {
+          "signals": 360,
+          "skips": {
+            "no_fresh_quote": 10,
+            "position_or_unknown": 10
+          },
+          "outcomes": {
+            "TARGET": 191,
+            "STOP": 144,
+            "UNKNOWN_GAP": 5
+          },
+          "costs": {
+            "0": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -4443.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -4443.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 46,
+                  "net_usd": -6043.999999999778,
+                  "under_planned_stop": 28,
+                  "unknown": 1,
+                  "stress_net_usd": -6543.999999999778,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 48,
+                  "net_usd": -7686.899999999605,
+                  "under_planned_stop": 38,
+                  "unknown": 2,
+                  "stress_net_usd": -8686.899999999605,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 73,
+                  "wins": 39,
+                  "net_usd": -7699.900000000025,
+                  "under_planned_stop": 31,
+                  "unknown": 1,
+                  "stress_net_usd": -8199.900000000025,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 68,
+                  "wins": 45,
+                  "net_usd": -715.7999999999447,
+                  "under_planned_stop": 22,
+                  "unknown": 1,
+                  "stress_net_usd": -1215.7999999999447,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -26590.599999999038,
+              "known_closed_drawdown_usd": 27816.999999999098,
+              "longest_known_loss_streak": 4
+            },
+            "10": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -4723.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -4723.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 46,
+                  "net_usd": -6843.999999999778,
+                  "under_planned_stop": 28,
+                  "unknown": 1,
+                  "stress_net_usd": -7353.999999999778,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 48,
+                  "net_usd": -8546.899999999605,
+                  "under_planned_stop": 38,
+                  "unknown": 2,
+                  "stress_net_usd": -9566.899999999605,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 73,
+                  "wins": 39,
+                  "net_usd": -8429.900000000025,
+                  "under_planned_stop": 31,
+                  "unknown": 1,
+                  "stress_net_usd": -8939.900000000025,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 68,
+                  "wins": 45,
+                  "net_usd": -1395.7999999999447,
+                  "under_planned_stop": 22,
+                  "unknown": 1,
+                  "stress_net_usd": -1905.7999999999447,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -29940.599999999038,
+              "known_closed_drawdown_usd": 31026.999999999098,
+              "longest_known_loss_streak": 4
+            },
+            "25": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -5143.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -5143.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 46,
+                  "net_usd": -8043.999999999778,
+                  "under_planned_stop": 28,
+                  "unknown": 1,
+                  "stress_net_usd": -8568.999999999778,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 48,
+                  "net_usd": -9836.899999999605,
+                  "under_planned_stop": 38,
+                  "unknown": 2,
+                  "stress_net_usd": -10886.899999999605,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 73,
+                  "wins": 39,
+                  "net_usd": -9524.900000000025,
+                  "under_planned_stop": 31,
+                  "unknown": 1,
+                  "stress_net_usd": -10049.900000000025,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 68,
+                  "wins": 45,
+                  "net_usd": -2415.7999999999447,
+                  "under_planned_stop": 22,
+                  "unknown": 1,
+                  "stress_net_usd": -2940.7999999999447,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -34965.59999999904,
+              "known_closed_drawdown_usd": 35841.9999999991,
+              "longest_known_loss_streak": 4
+            }
+          }
+        },
+        "1": {
+          "signals": 362,
+          "skips": {
+            "no_fresh_quote": 9,
+            "position_or_unknown": 9
+          },
+          "outcomes": {
+            "TARGET": 193,
+            "STOP": 146,
+            "UNKNOWN_GAP": 5
+          },
+          "costs": {
+            "0": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -4443.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -4443.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 47,
+                  "net_usd": -5229.999999999836,
+                  "under_planned_stop": 27,
+                  "unknown": 1,
+                  "stress_net_usd": -5729.999999999836,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 49,
+                  "net_usd": -6915.799999999581,
+                  "under_planned_stop": 37,
+                  "unknown": 2,
+                  "stress_net_usd": -7915.799999999581,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 76,
+                  "wins": 39,
+                  "net_usd": -9310.100000000011,
+                  "under_planned_stop": 34,
+                  "unknown": 1,
+                  "stress_net_usd": -9810.100000000011,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 69,
+                  "wins": 45,
+                  "net_usd": -1228.7999999999556,
+                  "under_planned_stop": 23,
+                  "unknown": 1,
+                  "stress_net_usd": -1728.7999999999556,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -27128.699999999066,
+              "known_closed_drawdown_usd": 28355.099999999125,
+              "longest_known_loss_streak": 5
+            },
+            "10": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -4723.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -4723.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 47,
+                  "net_usd": -6029.999999999836,
+                  "under_planned_stop": 27,
+                  "unknown": 1,
+                  "stress_net_usd": -6539.999999999836,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 49,
+                  "net_usd": -7775.799999999581,
+                  "under_planned_stop": 37,
+                  "unknown": 2,
+                  "stress_net_usd": -8795.79999999958,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 76,
+                  "wins": 39,
+                  "net_usd": -10070.100000000011,
+                  "under_planned_stop": 34,
+                  "unknown": 1,
+                  "stress_net_usd": -10580.100000000011,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 69,
+                  "wins": 45,
+                  "net_usd": -1918.7999999999556,
+                  "under_planned_stop": 23,
+                  "unknown": 1,
+                  "stress_net_usd": -2428.7999999999556,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -30518.699999999066,
+              "known_closed_drawdown_usd": 31605.099999999125,
+              "longest_known_loss_streak": 5
+            },
+            "25": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 28,
+                  "wins": 13,
+                  "net_usd": -5143.999999999687,
+                  "under_planned_stop": 14,
+                  "unknown": 0,
+                  "stress_net_usd": -5143.999999999687,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 80,
+                  "wins": 47,
+                  "net_usd": -7229.999999999836,
+                  "under_planned_stop": 27,
+                  "unknown": 1,
+                  "stress_net_usd": -7754.999999999836,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 86,
+                  "wins": 49,
+                  "net_usd": -9065.79999999958,
+                  "under_planned_stop": 37,
+                  "unknown": 2,
+                  "stress_net_usd": -10115.79999999958,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 76,
+                  "wins": 39,
+                  "net_usd": -11210.100000000011,
+                  "under_planned_stop": 34,
+                  "unknown": 1,
+                  "stress_net_usd": -11735.100000000011,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 69,
+                  "wins": 45,
+                  "net_usd": -2953.7999999999556,
+                  "under_planned_stop": 23,
+                  "unknown": 1,
+                  "stress_net_usd": -3478.7999999999556,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -35603.69999999907,
+              "known_closed_drawdown_usd": 36480.09999999913,
+              "longest_known_loss_streak": 5
+            }
+          }
+        }
+      },
+      "assumed_lot_units": 100,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "2102575dfa0d2aad4919e7a45c74ca39ce4e11a0322fd26ec35f93d0b5e773a8"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202610",
+      "archives": {
+        "ticks": 2503031,
+        "out_of_order_rows": 341,
+        "quote_seconds": 965857,
+        "first_est": "2026-10-01",
+        "last_est": "2026-10-30"
+      },
+      "ties": {
+        "0": {
+          "signals": 364,
+          "skips": {
+            "position_or_unknown": 171,
+            "no_fresh_quote": 29
+          },
+          "outcomes": {
+            "TIMEOUT": 143,
+            "STOP": 1,
+            "UNKNOWN_GAP": 15,
+            "TARGET": 4,
+            "UNKNOWN_END": 1
+          },
+          "costs": {
+            "0": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 11,
+                  "wins": 6,
+                  "net_usd": -275.49292477351975,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1275.4929247735197,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 17,
+                  "net_usd": 257.62141843308086,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -2242.378581566919,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 14,
+                  "net_usd": 96.12810914994881,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -1403.8718908500512,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 18,
+                  "net_usd": 292.9651103939304,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -1707.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 37,
+                  "wins": 15,
+                  "net_usd": -1007.8272679883256,
+                  "under_planned_stop": 0,
+                  "unknown": 2,
+                  "stress_net_usd": -2007.8272679883257,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -636.6055547848854,
+              "known_closed_drawdown_usd": 1683.7093722528039,
+              "longest_known_loss_streak": 5
+            },
+            "10": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 11,
+                  "wins": 6,
+                  "net_usd": -385.49292477351975,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1405.4929247735197,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 16,
+                  "net_usd": -82.37858156691915,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -2632.3785815669194,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 13,
+                  "net_usd": -213.8718908500512,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -1743.8718908500512,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 17,
+                  "net_usd": -57.03488960606959,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -2097.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 37,
+                  "wins": 15,
+                  "net_usd": -1377.8272679883257,
+                  "under_planned_stop": 0,
+                  "unknown": 2,
+                  "stress_net_usd": -2397.8272679883257,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -2116.605554784886,
+              "known_closed_drawdown_usd": 2390.318605349075,
+              "longest_known_loss_streak": 5
+            },
+            "25": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 11,
+                  "wins": 6,
+                  "net_usd": -550.4929247735197,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1600.4929247735197,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 15,
+                  "net_usd": -592.3785815669191,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -3217.378581566919,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 12,
+                  "net_usd": -678.8718908500512,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -2253.8718908500514,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 15,
+                  "net_usd": -582.0348896060696,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -2682.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 37,
+                  "wins": 13,
+                  "net_usd": -1932.8272679883257,
+                  "under_planned_stop": 0,
+                  "unknown": 2,
+                  "stress_net_usd": -2982.8272679883257,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -4336.605554784885,
+              "known_closed_drawdown_usd": 4472.184162988297,
+              "longest_known_loss_streak": 5
+            }
+          }
+        },
+        "1": {
+          "signals": 364,
+          "skips": {
+            "position_or_unknown": 169,
+            "no_fresh_quote": 31
+          },
+          "outcomes": {
+            "TIMEOUT": 142,
+            "STOP": 1,
+            "UNKNOWN_GAP": 16,
+            "TARGET": 4,
+            "UNKNOWN_END": 1
+          },
+          "costs": {
+            "0": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 12,
+                  "wins": 6,
+                  "net_usd": -276.35474208117967,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1276.3547420811797,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 17,
+                  "net_usd": 301.91682266298926,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -2198.083177337011,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 14,
+                  "net_usd": 96.12810914994881,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -1403.8718908500512,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 18,
+                  "net_usd": 292.9651103939304,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -1707.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 35,
+                  "wins": 14,
+                  "net_usd": -808.1282578089844,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -2308.1282578089845,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -393.4729576832954,
+              "known_closed_drawdown_usd": 1484.0103620734624,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 12,
+                  "wins": 6,
+                  "net_usd": -396.35474208117967,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1416.3547420811797,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 16,
+                  "net_usd": -38.08317733701077,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -2588.083177337011,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 13,
+                  "net_usd": -213.8718908500512,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -1743.8718908500512,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 17,
+                  "net_usd": -57.03488960606959,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -2097.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 35,
+                  "wins": 13,
+                  "net_usd": -1158.1282578089842,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -2688.128257808984,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -1863.4729576832958,
+              "known_closed_drawdown_usd": 2148.4809256779913,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "exit_weeks": {
+                "2026-09-28": {
+                  "resolved": 12,
+                  "wins": 6,
+                  "net_usd": -576.3547420811797,
+                  "under_planned_stop": 1,
+                  "unknown": 2,
+                  "stress_net_usd": -1626.3547420811797,
+                  "full_week": false
+                },
+                "2026-10-05": {
+                  "resolved": 34,
+                  "wins": 15,
+                  "net_usd": -548.0831773370107,
+                  "under_planned_stop": 0,
+                  "unknown": 5,
+                  "stress_net_usd": -3173.083177337011,
+                  "full_week": true
+                },
+                "2026-10-12": {
+                  "resolved": 31,
+                  "wins": 12,
+                  "net_usd": -678.8718908500512,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -2253.8718908500514,
+                  "full_week": true
+                },
+                "2026-10-19": {
+                  "resolved": 35,
+                  "wins": 15,
+                  "net_usd": -582.0348896060696,
+                  "under_planned_stop": 0,
+                  "unknown": 4,
+                  "stress_net_usd": -2682.0348896060696,
+                  "full_week": true
+                },
+                "2026-10-26": {
+                  "resolved": 35,
+                  "wins": 11,
+                  "net_usd": -1683.1282578089842,
+                  "under_planned_stop": 0,
+                  "unknown": 3,
+                  "stress_net_usd": -3258.128257808984,
+                  "full_week": true
+                }
+              },
+              "known_net_usd": -4068.472957683295,
+              "known_closed_drawdown_usd": 4204.051565886708,
+              "longest_known_loss_streak": 6
+            }
+          }
+        }
+      },
+      "assumed_lot_units": 100000,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "2102575dfa0d2aad4919e7a45c74ca39ce4e11a0322fd26ec35f93d0b5e773a8"
+    }
+  ],
+  "summary": {
+    "XAUUSD": {
+      "0": {
+        "known_month_net": -29940.599999999038,
+        "known_drawdown": 31026.999999999098,
+        "max_losing_run": 4,
+        "resolved_month": 335,
+        "month_wins": 191,
+        "unknown": 5,
+        "beyond_planned_stop": 133,
+        "full_weeks": {
+          "2026-10-05": [
+            80,
+            -6843.999999999778,
+            1
+          ],
+          "2026-10-12": [
+            86,
+            -8546.899999999605,
+            2
+          ],
+          "2026-10-19": [
+            73,
+            -8429.900000000025,
+            1
+          ],
+          "2026-10-26": [
+            68,
+            -1395.7999999999447,
+            1
+          ]
+        },
+        "full_week_max_trades": 86,
+        "full_week_best_net": -1395.7999999999447,
+        "full_weeks_at_5k": 0,
+        "zero_extra_month_net": -26590.599999999038
+      },
+      "1": {
+        "known_month_net": -30518.699999999066,
+        "known_drawdown": 31605.099999999125,
+        "max_losing_run": 5,
+        "resolved_month": 339,
+        "month_wins": 193,
+        "unknown": 5,
+        "beyond_planned_stop": 135,
+        "full_weeks": {
+          "2026-10-05": [
+            80,
+            -6029.999999999836,
+            1
+          ],
+          "2026-10-12": [
+            86,
+            -7775.799999999581,
+            2
+          ],
+          "2026-10-19": [
+            76,
+            -10070.100000000011,
+            1
+          ],
+          "2026-10-26": [
+            69,
+            -1918.7999999999556,
+            1
+          ]
+        },
+        "full_week_max_trades": 86,
+        "full_week_best_net": -1918.7999999999556,
+        "full_weeks_at_5k": 0,
+        "zero_extra_month_net": -27128.699999999066
+      }
+    },
+    "USDJPY": {
+      "0": {
+        "known_month_net": -2116.605554784886,
+        "known_drawdown": 2390.318605349075,
+        "max_losing_run": 5,
+        "resolved_month": 148,
+        "month_wins": 67,
+        "unknown": 16,
+        "beyond_planned_stop": 1,
+        "full_weeks": {
+          "2026-10-05": [
+            34,
+            -82.37858156691915,
+            5
+          ],
+          "2026-10-12": [
+            31,
+            -213.8718908500512,
+            3
+          ],
+          "2026-10-19": [
+            35,
+            -57.03488960606959,
+            4
+          ],
+          "2026-10-26": [
+            37,
+            -1377.8272679883257,
+            2
+          ]
+        },
+        "full_week_max_trades": 37,
+        "full_week_best_net": -57.03488960606959,
+        "full_weeks_at_5k": 0,
+        "zero_extra_month_net": -636.6055547848854
+      },
+      "1": {
+        "known_month_net": -1863.4729576832958,
+        "known_drawdown": 2148.4809256779913,
+        "max_losing_run": 6,
+        "resolved_month": 147,
+        "month_wins": 65,
+        "unknown": 17,
+        "beyond_planned_stop": 1,
+        "full_weeks": {
+          "2026-10-05": [
+            34,
+            -38.08317733701077,
+            5
+          ],
+          "2026-10-12": [
+            31,
+            -213.8718908500512,
+            3
+          ],
+          "2026-10-19": [
+            35,
+            -57.03488960606959,
+            4
+          ],
+          "2026-10-26": [
+            35,
+            -1158.1282578089842,
+            3
+          ]
+        },
+        "full_week_max_trades": 35,
+        "full_week_best_net": -38.08317733701077,
+        "full_weeks_at_5k": 0,
+        "zero_extra_month_net": -393.4729576832954
+      }
+    }
+  },
+  "decision": "Neither instrument positive in any full week after illustrative $10 beyond spread. Independent trade-stream counts exceed 100 in each full week when added; not a shared portfolio or risk-limited account. Reject this benchmark as a trading candidate."
+}
