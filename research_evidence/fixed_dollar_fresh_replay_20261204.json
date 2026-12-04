@@ -1,0 +1,1051 @@
+{
+  "plan_sha256": "44ac7c62761586dc8434ebe1f884d6c2938ea17a259c80ed2cd81b91b576b88f",
+  "months": [
+    "202506",
+    "202507"
+  ],
+  "primary_extra_fee_usd": 10,
+  "contract_specs_verified": false,
+  "execution_allowed": false,
+  "summary": {
+    "0": {
+      "0": {
+        "XAUUSD": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -37075.20000000013,
+          "stress_usd": -44075.20000000013,
+          "best_week_usd": -1986.4999999999782,
+          "resolved": 458,
+          "wins": 253,
+          "unknown": 14,
+          "trades_min": 54,
+          "trades_max": 73,
+          "beyond_gross_stop": 179,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 73,
+              "wins": 40,
+              "net_usd": -6494.200000000092,
+              "under_planned_stop": 28,
+              "unknown": 2,
+              "stress_net_usd": -7494.200000000092,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 73,
+              "wins": 45,
+              "net_usd": -2567.0000000000073,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -3567.0000000000073,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 64,
+              "wins": 40,
+              "net_usd": -1986.4999999999782,
+              "under_planned_stop": 22,
+              "unknown": 1,
+              "stress_net_usd": -2486.499999999978,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 64,
+              "wins": 38,
+              "net_usd": -3559.2000000001008,
+              "under_planned_stop": 23,
+              "unknown": 1,
+              "stress_net_usd": -4059.2000000001008,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 64,
+              "wins": 32,
+              "net_usd": -8247.599999999966,
+              "under_planned_stop": 31,
+              "unknown": 2,
+              "stress_net_usd": -9247.599999999966,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 54,
+              "wins": 25,
+              "net_usd": -7327.80000000007,
+              "under_planned_stop": 25,
+              "unknown": 4,
+              "stress_net_usd": -9327.80000000007,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 66,
+              "wins": 33,
+              "net_usd": -6892.899999999918,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -7892.899999999918,
+              "full_week": true
+            }
+          }
+        },
+        "USDJPY": {
+          "full_weeks": 7,
+          "positive_weeks": 4,
+          "target_weeks": 0,
+          "stress_positive_weeks": 1,
+          "net_usd": 211.3955266583628,
+          "stress_usd": -9288.604473341637,
+          "best_week_usd": 1347.2390956106026,
+          "resolved": 235,
+          "wins": 119,
+          "unknown": 19,
+          "trades_min": 31,
+          "trades_max": 36,
+          "beyond_gross_stop": 3,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 34,
+              "wins": 19,
+              "net_usd": 1347.2390956106026,
+              "under_planned_stop": 0,
+              "unknown": 3,
+              "stress_net_usd": -152.7609043893974,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 31,
+              "wins": 15,
+              "net_usd": -1467.838954997601,
+              "under_planned_stop": 1,
+              "unknown": 2,
+              "stress_net_usd": -2467.838954997601,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 35,
+              "wins": 16,
+              "net_usd": -592.1141498098691,
+              "under_planned_stop": 0,
+              "unknown": 2,
+              "stress_net_usd": -1592.114149809869,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 36,
+              "wins": 18,
+              "net_usd": -271.6463027532495,
+              "under_planned_stop": 1,
+              "unknown": 4,
+              "stress_net_usd": -2271.6463027532495,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 31,
+              "wins": 18,
+              "net_usd": 55.702900024972195,
+              "under_planned_stop": 0,
+              "unknown": 4,
+              "stress_net_usd": -1944.2970999750278,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 34,
+              "wins": 15,
+              "net_usd": 626.061040434832,
+              "under_planned_stop": 0,
+              "unknown": 1,
+              "stress_net_usd": 126.06104043483197,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 34,
+              "wins": 18,
+              "net_usd": 513.9918981486755,
+              "under_planned_stop": 1,
+              "unknown": 3,
+              "stress_net_usd": -986.0081018513245,
+              "full_week": true
+            }
+          }
+        },
+        "independent_stream_sum_not_portfolio": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -36863.80447334177,
+          "stress_usd": -53363.80447334177,
+          "best_week_usd": -2578.6141498098473,
+          "resolved": 693,
+          "wins": 372,
+          "unknown": 33,
+          "trades_min": 88,
+          "trades_max": 107,
+          "beyond_gross_stop": 182,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 107,
+              "wins": 59,
+              "net_usd": -5146.960904389489,
+              "under_planned_stop": 28,
+              "unknown": 5,
+              "stress_net_usd": -7646.960904389489
+            },
+            "2025-06-09": {
+              "resolved": 104,
+              "wins": 60,
+              "net_usd": -4034.838954997608,
+              "under_planned_stop": 26,
+              "unknown": 4,
+              "stress_net_usd": -6034.838954997608
+            },
+            "2025-06-16": {
+              "resolved": 99,
+              "wins": 56,
+              "net_usd": -2578.6141498098473,
+              "under_planned_stop": 22,
+              "unknown": 3,
+              "stress_net_usd": -4078.6141498098473
+            },
+            "2025-06-23": {
+              "resolved": 100,
+              "wins": 56,
+              "net_usd": -3830.8463027533503,
+              "under_planned_stop": 24,
+              "unknown": 5,
+              "stress_net_usd": -6330.846302753351
+            },
+            "2025-07-07": {
+              "resolved": 95,
+              "wins": 50,
+              "net_usd": -8191.897099974994,
+              "under_planned_stop": 31,
+              "unknown": 6,
+              "stress_net_usd": -11191.897099974994
+            },
+            "2025-07-14": {
+              "resolved": 88,
+              "wins": 40,
+              "net_usd": -6701.7389595652385,
+              "under_planned_stop": 25,
+              "unknown": 5,
+              "stress_net_usd": -9201.738959565238
+            },
+            "2025-07-21": {
+              "resolved": 100,
+              "wins": 51,
+              "net_usd": -6378.9081018512425,
+              "under_planned_stop": 26,
+              "unknown": 5,
+              "stress_net_usd": -8878.908101851242
+            }
+          }
+        }
+      },
+      "10": {
+        "XAUUSD": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -41655.20000000013,
+          "stress_usd": -48795.20000000013,
+          "best_week_usd": -2626.499999999978,
+          "resolved": 458,
+          "wins": 253,
+          "unknown": 14,
+          "trades_min": 54,
+          "trades_max": 73,
+          "beyond_gross_stop": 179,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 73,
+              "wins": 40,
+              "net_usd": -7224.200000000092,
+              "under_planned_stop": 28,
+              "unknown": 2,
+              "stress_net_usd": -8244.200000000092,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 73,
+              "wins": 45,
+              "net_usd": -3297.0000000000073,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -4317.000000000007,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 64,
+              "wins": 40,
+              "net_usd": -2626.499999999978,
+              "under_planned_stop": 22,
+              "unknown": 1,
+              "stress_net_usd": -3136.499999999978,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 64,
+              "wins": 38,
+              "net_usd": -4199.200000000101,
+              "under_planned_stop": 23,
+              "unknown": 1,
+              "stress_net_usd": -4709.200000000101,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 64,
+              "wins": 32,
+              "net_usd": -8887.599999999966,
+              "under_planned_stop": 31,
+              "unknown": 2,
+              "stress_net_usd": -9907.599999999966,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 54,
+              "wins": 25,
+              "net_usd": -7867.80000000007,
+              "under_planned_stop": 25,
+              "unknown": 4,
+              "stress_net_usd": -9907.80000000007,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 66,
+              "wins": 33,
+              "net_usd": -7552.899999999918,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -8572.899999999918,
+              "full_week": true
+            }
+          }
+        },
+        "USDJPY": {
+          "full_weeks": 7,
+          "positive_weeks": 3,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -2138.6044733416375,
+          "stress_usd": -11828.604473341637,
+          "best_week_usd": 1007.2390956106026,
+          "resolved": 235,
+          "wins": 113,
+          "unknown": 19,
+          "trades_min": 31,
+          "trades_max": 36,
+          "beyond_gross_stop": 3,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 34,
+              "wins": 18,
+              "net_usd": 1007.2390956106026,
+              "under_planned_stop": 0,
+              "unknown": 3,
+              "stress_net_usd": -522.7609043893974,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 31,
+              "wins": 15,
+              "net_usd": -1777.838954997601,
+              "under_planned_stop": 1,
+              "unknown": 2,
+              "stress_net_usd": -2797.838954997601,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 35,
+              "wins": 15,
+              "net_usd": -942.1141498098691,
+              "under_planned_stop": 0,
+              "unknown": 2,
+              "stress_net_usd": -1962.114149809869,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 36,
+              "wins": 18,
+              "net_usd": -631.6463027532494,
+              "under_planned_stop": 1,
+              "unknown": 4,
+              "stress_net_usd": -2671.6463027532495,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 31,
+              "wins": 16,
+              "net_usd": -254.29709997502783,
+              "under_planned_stop": 0,
+              "unknown": 4,
+              "stress_net_usd": -2294.297099975028,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 34,
+              "wins": 15,
+              "net_usd": 286.06104043483197,
+              "under_planned_stop": 0,
+              "unknown": 1,
+              "stress_net_usd": -223.93895956516803,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 34,
+              "wins": 16,
+              "net_usd": 173.9918981486755,
+              "under_planned_stop": 1,
+              "unknown": 3,
+              "stress_net_usd": -1356.0081018513245,
+              "full_week": true
+            }
+          }
+        },
+        "independent_stream_sum_not_portfolio": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -43793.80447334177,
+          "stress_usd": -60623.80447334177,
+          "best_week_usd": -3568.6141498098473,
+          "resolved": 693,
+          "wins": 366,
+          "unknown": 33,
+          "trades_min": 88,
+          "trades_max": 107,
+          "beyond_gross_stop": 182,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 107,
+              "wins": 58,
+              "net_usd": -6216.960904389489,
+              "under_planned_stop": 28,
+              "unknown": 5,
+              "stress_net_usd": -8766.960904389489
+            },
+            "2025-06-09": {
+              "resolved": 104,
+              "wins": 60,
+              "net_usd": -5074.838954997608,
+              "under_planned_stop": 26,
+              "unknown": 4,
+              "stress_net_usd": -7114.838954997608
+            },
+            "2025-06-16": {
+              "resolved": 99,
+              "wins": 55,
+              "net_usd": -3568.6141498098473,
+              "under_planned_stop": 22,
+              "unknown": 3,
+              "stress_net_usd": -5098.614149809848
+            },
+            "2025-06-23": {
+              "resolved": 100,
+              "wins": 56,
+              "net_usd": -4830.84630275335,
+              "under_planned_stop": 24,
+              "unknown": 5,
+              "stress_net_usd": -7380.846302753351
+            },
+            "2025-07-07": {
+              "resolved": 95,
+              "wins": 48,
+              "net_usd": -9141.897099974994,
+              "under_planned_stop": 31,
+              "unknown": 6,
+              "stress_net_usd": -12201.897099974994
+            },
+            "2025-07-14": {
+              "resolved": 88,
+              "wins": 40,
+              "net_usd": -7581.7389595652385,
+              "under_planned_stop": 25,
+              "unknown": 5,
+              "stress_net_usd": -10131.738959565238
+            },
+            "2025-07-21": {
+              "resolved": 100,
+              "wins": 49,
+              "net_usd": -7378.9081018512425,
+              "under_planned_stop": 26,
+              "unknown": 5,
+              "stress_net_usd": -9928.908101851242
+            }
+          }
+        }
+      },
+      "25": {
+        "XAUUSD": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -48525.20000000013,
+          "stress_usd": -55875.20000000013,
+          "best_week_usd": -3586.499999999978,
+          "resolved": 458,
+          "wins": 253,
+          "unknown": 14,
+          "trades_min": 54,
+          "trades_max": 73,
+          "beyond_gross_stop": 179,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 73,
+              "wins": 40,
+              "net_usd": -8319.200000000092,
+              "under_planned_stop": 28,
+              "unknown": 2,
+              "stress_net_usd": -9369.200000000092,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 73,
+              "wins": 45,
+              "net_usd": -4392.000000000007,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -5442.000000000007,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 64,
+              "wins": 40,
+              "net_usd": -3586.499999999978,
+              "under_planned_stop": 22,
+              "unknown": 1,
+              "stress_net_usd": -4111.499999999978,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 64,
+              "wins": 38,
+              "net_usd": -5159.200000000101,
+              "under_planned_stop": 23,
+              "unknown": 1,
+              "stress_net_usd": -5684.200000000101,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 64,
+              "wins": 32,
+              "net_usd": -9847.599999999966,
+              "under_planned_stop": 31,
+              "unknown": 2,
+              "stress_net_usd": -10897.599999999966,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 54,
+              "wins": 25,
+              "net_usd": -8677.80000000007,
+              "under_planned_stop": 25,
+              "unknown": 4,
+              "stress_net_usd": -10777.80000000007,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 66,
+              "wins": 33,
+              "net_usd": -8542.899999999918,
+              "under_planned_stop": 25,
+              "unknown": 2,
+              "stress_net_usd": -9592.899999999918,
+              "full_week": true
+            }
+          }
+        },
+        "USDJPY": {
+          "full_weeks": 7,
+          "positive_weeks": 1,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -5663.6044733416375,
+          "stress_usd": -15638.604473341637,
+          "best_week_usd": 497.2390956106026,
+          "resolved": 235,
+          "wins": 103,
+          "unknown": 19,
+          "trades_min": 31,
+          "trades_max": 36,
+          "beyond_gross_stop": 3,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 34,
+              "wins": 17,
+              "net_usd": 497.2390956106026,
+              "under_planned_stop": 0,
+              "unknown": 3,
+              "stress_net_usd": -1077.7609043893974,
+              "full_week": true
+            },
+            "2025-06-09": {
+              "resolved": 31,
+              "wins": 13,
+              "net_usd": -2242.838954997601,
+              "under_planned_stop": 1,
+              "unknown": 2,
+              "stress_net_usd": -3292.838954997601,
+              "full_week": true
+            },
+            "2025-06-16": {
+              "resolved": 35,
+              "wins": 14,
+              "net_usd": -1467.114149809869,
+              "under_planned_stop": 0,
+              "unknown": 2,
+              "stress_net_usd": -2517.114149809869,
+              "full_week": true
+            },
+            "2025-06-23": {
+              "resolved": 36,
+              "wins": 16,
+              "net_usd": -1171.6463027532495,
+              "under_planned_stop": 1,
+              "unknown": 4,
+              "stress_net_usd": -3271.6463027532495,
+              "full_week": true
+            },
+            "2025-07-07": {
+              "resolved": 31,
+              "wins": 15,
+              "net_usd": -719.2970999750278,
+              "under_planned_stop": 0,
+              "unknown": 4,
+              "stress_net_usd": -2819.297099975028,
+              "full_week": true
+            },
+            "2025-07-14": {
+              "resolved": 34,
+              "wins": 15,
+              "net_usd": -223.93895956516803,
+              "under_planned_stop": 0,
+              "unknown": 1,
+              "stress_net_usd": -748.938959565168,
+              "full_week": true
+            },
+            "2025-07-21": {
+              "resolved": 34,
+              "wins": 13,
+              "net_usd": -336.0081018513245,
+              "under_planned_stop": 1,
+              "unknown": 3,
+              "stress_net_usd": -1911.0081018513245,
+              "full_week": true
+            }
+          }
+        },
+        "independent_stream_sum_not_portfolio": {
+          "full_weeks": 7,
+          "positive_weeks": 0,
+          "target_weeks": 0,
+          "stress_positive_weeks": 0,
+          "net_usd": -54188.80447334177,
+          "stress_usd": -71513.80447334178,
+          "best_week_usd": -5053.614149809848,
+          "resolved": 693,
+          "wins": 356,
+          "unknown": 33,
+          "trades_min": 88,
+          "trades_max": 107,
+          "beyond_gross_stop": 182,
+          "weeks": {
+            "2025-06-02": {
+              "resolved": 107,
+              "wins": 57,
+              "net_usd": -7821.960904389489,
+              "under_planned_stop": 28,
+              "unknown": 5,
+              "stress_net_usd": -10446.960904389489
+            },
+            "2025-06-09": {
+              "resolved": 104,
+              "wins": 58,
+              "net_usd": -6634.838954997608,
+              "under_planned_stop": 26,
+              "unknown": 4,
+              "stress_net_usd": -8734.83895499761
+            },
+            "2025-06-16": {
+              "resolved": 99,
+              "wins": 54,
+              "net_usd": -5053.614149809848,
+              "under_planned_stop": 22,
+              "unknown": 3,
+              "stress_net_usd": -6628.614149809848
+            },
+            "2025-06-23": {
+              "resolved": 100,
+              "wins": 54,
+              "net_usd": -6330.846302753351,
+              "under_planned_stop": 24,
+              "unknown": 5,
+              "stress_net_usd": -8955.84630275335
+            },
+            "2025-07-07": {
+              "resolved": 95,
+              "wins": 47,
+              "net_usd": -10566.897099974994,
+              "under_planned_stop": 31,
+              "unknown": 6,
+              "stress_net_usd": -13716.897099974994
+            },
+            "2025-07-14": {
+              "resolved": 88,
+              "wins": 40,
+              "net_usd": -8901.738959565238,
+              "under_planned_stop": 25,
+              "unknown": 5,
+              "stress_net_usd": -11526.738959565238
+            },
+            "2025-07-21": {
+              "resolved": 100,
+              "wins": 46,
+              "net_usd": -8878.908101851242,
+              "under_planned_stop": 26,
+              "unknown": 5,
+              "stress_net_usd": -11503.908101851242
+            }
+          }
+        }
+      }
+    }
+  },
+  "inputs": [
+    {
+      "symbol": "XAUUSD",
+      "month": "202506",
+      "archives": {
+        "ticks": 4777986,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1264902,
+        "first_est": "2025-06-01",
+        "last_est": "2025-06-30"
+      },
+      "assumed_lot_units": 100,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "44ac7c62761586dc8434ebe1f884d6c2938ea17a259c80ed2cd81b91b576b88f"
+    },
+    {
+      "symbol": "XAUUSD",
+      "month": "202507",
+      "archives": {
+        "ticks": 4194911,
+        "out_of_order_rows": 0,
+        "quote_seconds": 1245903,
+        "first_est": "2025-07-01",
+        "last_est": "2025-07-31"
+      },
+      "assumed_lot_units": 100,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "44ac7c62761586dc8434ebe1f884d6c2938ea17a259c80ed2cd81b91b576b88f"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202506",
+      "archives": {
+        "ticks": 2433957,
+        "out_of_order_rows": 0,
+        "quote_seconds": 948326,
+        "first_est": "2025-06-01",
+        "last_est": "2025-06-30"
+      },
+      "assumed_lot_units": 100000,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "44ac7c62761586dc8434ebe1f884d6c2938ea17a259c80ed2cd81b91b576b88f"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202507",
+      "archives": {
+        "ticks": 2171870,
+        "out_of_order_rows": 0,
+        "quote_seconds": 910907,
+        "first_est": "2025-07-01",
+        "last_est": "2025-07-31"
+      },
+      "assumed_lot_units": 100000,
+      "execution_allowed": false,
+      "broker_contract_verified": false,
+      "plan_sha256": "44ac7c62761586dc8434ebe1f884d6c2938ea17a259c80ed2cd81b91b576b88f"
+    }
+  ],
+  "monthly_costs": [
+    {
+      "symbol": "XAUUSD",
+      "month": "202506",
+      "ties": {
+        "0": {
+          "signals": 341,
+          "skips": {
+            "position_or_unknown": 33,
+            "no_fresh_quote": 15
+          },
+          "outcomes": {
+            "STOP": 111,
+            "TARGET": 170,
+            "UNKNOWN_GAP": 6,
+            "TIMEOUT": 5,
+            "UNKNOWN_END": 1
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -15282.000000000244,
+              "known_closed_drawdown_usd": 16987.900000000172,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": -18142.00000000024,
+              "known_closed_drawdown_usd": 19687.90000000017,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -22432.00000000024,
+              "known_closed_drawdown_usd": 23737.90000000017,
+              "longest_known_loss_streak": 6
+            }
+          }
+        },
+        "1": {
+          "signals": 341,
+          "skips": {
+            "position_or_unknown": 33,
+            "no_fresh_quote": 15
+          },
+          "outcomes": {
+            "STOP": 111,
+            "TARGET": 170,
+            "UNKNOWN_GAP": 6,
+            "TIMEOUT": 5,
+            "UNKNOWN_END": 1
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -15282.000000000244,
+              "known_closed_drawdown_usd": 16987.900000000172,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": -18142.00000000024,
+              "known_closed_drawdown_usd": 19687.90000000017,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -22432.00000000024,
+              "known_closed_drawdown_usd": 23737.90000000017,
+              "longest_known_loss_streak": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "symbol": "XAUUSD",
+      "month": "202507",
+      "ties": {
+        "0": {
+          "signals": 371,
+          "skips": {
+            "position_or_unknown": 53,
+            "no_fresh_quote": 23
+          },
+          "outcomes": {
+            "TARGET": 142,
+            "STOP": 129,
+            "TIMEOUT": 13,
+            "UNKNOWN_GAP": 11
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -32739.900000000103,
+              "known_closed_drawdown_usd": 34231.200000000055,
+              "longest_known_loss_streak": 7
+            },
+            "10": {
+              "known_net_usd": -35579.900000000125,
+              "known_closed_drawdown_usd": 36951.200000000084,
+              "longest_known_loss_streak": 7
+            },
+            "25": {
+              "known_net_usd": -39839.900000000125,
+              "known_closed_drawdown_usd": 41031.200000000084,
+              "longest_known_loss_streak": 7
+            }
+          }
+        },
+        "1": {
+          "signals": 371,
+          "skips": {
+            "position_or_unknown": 53,
+            "no_fresh_quote": 23
+          },
+          "outcomes": {
+            "TARGET": 142,
+            "STOP": 129,
+            "TIMEOUT": 13,
+            "UNKNOWN_GAP": 11
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -32739.900000000103,
+              "known_closed_drawdown_usd": 34231.200000000055,
+              "longest_known_loss_streak": 7
+            },
+            "10": {
+              "known_net_usd": -35579.900000000125,
+              "known_closed_drawdown_usd": 36951.200000000084,
+              "longest_known_loss_streak": 7
+            },
+            "25": {
+              "known_net_usd": -39839.900000000125,
+              "known_closed_drawdown_usd": 41031.200000000084,
+              "longest_known_loss_streak": 7
+            }
+          }
+        }
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202506",
+      "ties": {
+        "0": {
+          "signals": 344,
+          "skips": {
+            "position_or_unknown": 162,
+            "no_fresh_quote": 28
+          },
+          "outcomes": {
+            "TARGET": 20,
+            "TIMEOUT": 120,
+            "UNKNOWN_GAP": 12,
+            "STOP": 2
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -754.3300009848828,
+              "known_closed_drawdown_usd": 2983.4608971024127,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": -2174.330000984883,
+              "known_closed_drawdown_usd": 3757.7989343682148,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -4304.330000984882,
+              "known_closed_drawdown_usd": 5392.798934368214,
+              "longest_known_loss_streak": 6
+            }
+          }
+        },
+        "1": {
+          "signals": 344,
+          "skips": {
+            "position_or_unknown": 162,
+            "no_fresh_quote": 28
+          },
+          "outcomes": {
+            "TARGET": 20,
+            "TIMEOUT": 120,
+            "UNKNOWN_GAP": 12,
+            "STOP": 2
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": -754.3300009848828,
+              "known_closed_drawdown_usd": 2983.4608971024127,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": -2174.330000984883,
+              "known_closed_drawdown_usd": 3757.7989343682148,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -4304.330000984882,
+              "known_closed_drawdown_usd": 5392.798934368214,
+              "longest_known_loss_streak": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202507",
+      "ties": {
+        "0": {
+          "signals": 370,
+          "skips": {
+            "position_or_unknown": 171,
+            "no_fresh_quote": 32
+          },
+          "outcomes": {
+            "TIMEOUT": 137,
+            "TARGET": 15,
+            "UNKNOWN_GAP": 14,
+            "STOP": 1
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": 1757.0731046245141,
+              "known_closed_drawdown_usd": 1465.456992883034,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": 227.0731046245143,
+              "known_closed_drawdown_usd": 1643.2718596580876,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -2067.926895375485,
+              "known_closed_drawdown_usd": 2990.215788608419,
+              "longest_known_loss_streak": 6
+            }
+          }
+        },
+        "1": {
+          "signals": 370,
+          "skips": {
+            "position_or_unknown": 171,
+            "no_fresh_quote": 32
+          },
+          "outcomes": {
+            "TIMEOUT": 137,
+            "TARGET": 15,
+            "UNKNOWN_GAP": 14,
+            "STOP": 1
+          },
+          "monthly_cost_statistics": {
+            "0": {
+              "known_net_usd": 1757.0731046245141,
+              "known_closed_drawdown_usd": 1465.456992883034,
+              "longest_known_loss_streak": 6
+            },
+            "10": {
+              "known_net_usd": 227.0731046245143,
+              "known_closed_drawdown_usd": 1643.2718596580876,
+              "longest_known_loss_streak": 6
+            },
+            "25": {
+              "known_net_usd": -2067.926895375485,
+              "known_closed_drawdown_usd": 2990.215788608419,
+              "longest_known_loss_streak": 6
+            }
+          }
+        }
+      }
+    }
+  ],
+  "identical_summary_for_both_quote_tie_conventions": true,
+  "decision": "Reject preceding-H1 range breakout with illustrative fixed-dollar exits. No $5,000 weeks at any tested extra fee, Gold negative every full week, USDJPY marginal before extra fees and negative after fees; report unknowns, no real or demo trades."
+}
