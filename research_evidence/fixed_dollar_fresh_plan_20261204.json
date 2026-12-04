@@ -1,0 +1,55 @@
+{
+  "study": "October 2026 calibration only; previously viewed months, no verified broker specification or account P&L",
+  "inputs": [
+    {
+      "symbol": "XAUUSD",
+      "month": "202506",
+      "start": "2025-06-01T05:00:00+00:00",
+      "end": "2025-07-01T05:00:00+00:00",
+      "archive_sha": "4c8b2fcf2d2cd68d38b788f659c83766c83a469ab61c12873e7af3f70868b5e4"
+    },
+    {
+      "symbol": "XAUUSD",
+      "month": "202507",
+      "start": "2025-07-01T05:00:00+00:00",
+      "end": "2025-08-01T05:00:00+00:00",
+      "archive_sha": "5d6a73d78711effcd58b19e5273a15c5122116d29111c160319814d9cbe9f56f"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202506",
+      "start": "2025-06-01T05:00:00+00:00",
+      "end": "2025-07-01T05:00:00+00:00",
+      "archive_sha": "bca2e8828ff4ef0623b9b6247a0a2edca97a5bcb3e520b979211b69f3b1c90e1"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202507",
+      "start": "2025-07-01T05:00:00+00:00",
+      "end": "2025-08-01T05:00:00+00:00",
+      "archive_sha": "d2f3eca4d565e702c54809700bcda7a43206f1e869ee1978f6d6cf03ffc60217"
+    }
+  ],
+  "sources": {
+    "orrery_fixed_dollar_replay.py": "0d53db3f1233c85898225567081c0d0969f0bedca3d0db34ee1ebc7b88d5b040",
+    "test_orrery_fixed_dollar_replay.py": "bea7eff937708a9da09a2718e04b9f43692ffcff0c4840cd5cc083c608263818",
+    "orrery_xauusd_october_entry.py": "a84fafcacecdde7a85bda304885e76ff75eb6e10839225dd0482df355419f7ff",
+    "orrery_xauusd_vhf_ablation.py": "8c84f1ae1973e69b9194cd55582c45e5eb903d395bbe5a37cf13a19e502b3c9a",
+    "orrery_xauusd_vhf_signals.py": "729cbf226469cfdd72f6486852c96b4cf7cba3ac6c2c360f50992d35e5179c64",
+    "orrery_public_xau_sequence_study.py": "a3b97fe9490f25759cf8ce14f37d7a7708e375f4e727742550fcaec9937fce43",
+    "orrery_real_bars_lsr_bridge.py": "5042cede47d7c5b2b9e27e98ed7dd43f79cc2cee10ea71968ca719640528af79",
+    "lsr02_structure.py": "873fe9d8951d80dc2e79082f5bee9c3ba162a3b0c77ba7c212a4cc94d0c04a1b",
+    "lsr03_vhf.py": "20d7b8486434af192078cdeba8349900a407c9e9197183a0c4c8b1698c90b0ba",
+    "orrery_fixed_dollar_replicate.py": "4d3f9c883767943fc364e4180e7730f93cad26a018be67009fd978c2f75d34ae"
+  },
+  "fixed": [
+    "Fully closed H1 formed by 12 complete Bid M5 bars. First M5 close beyond its range in the next hour. No gap bridging before first break.",
+    "Approval proxy 30s, quote no more than two seconds after that; brackets anchored at modeled fill; only one open position per symbol, no daily halt, margin or shared capital accounting.",
+    "Illustrative 100oz per Gold lot and 100,000 USD per USDJPY lot. USDJPY converts realized JPY at executable exit price as approximation. Gross $250 target or planned $500 stop, timeout 120min, stop adverse-second fill (not guaranteed capped), target theoretical limit, unknown stays separate.",
+    "Fees in addition to spread: 0,10,25 USD per resolved trade; $10 primary. EST Monday exit weeks; exclude first partial week from goal check. No live or demo orders.",
+    "Ignore partial Monday-through-Friday weeks at both month edges; no merging June/July boundary. Report individual streams and a labeled sum without joint capital, concurrency/margin assumptions or portfolio sizing. Keep all full weeks and unknown fills. Freeze both quote tie arms."
+  ],
+  "calibration_plan_sha256": "2102575dfa0d2aad4919e7a45c74ca39ce4e11a0322fd26ec35f93d0b5e773a8",
+  "role": "Chronological replication on June and July 2025 price archives not used in this setup. No verified broker spec and no account P/L.",
+  "primary_fee_usd": 10
+}
