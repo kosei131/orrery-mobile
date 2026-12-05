@@ -1,0 +1,661 @@
+{
+  "role": "Same-original-entry order sensitivity, no new independent period or account results",
+  "totals": {
+    "XAUUSD": {
+      "entered": 472,
+      "paired": 458,
+      "old_unknown": 14,
+      "raw_unknown": 14,
+      "same_timestamp_ambiguity": 0,
+      "old_resolved_new_unknown": 0,
+      "old_unknown_new_resolved": 0,
+      "paired_original_gross": -37075.20000000013,
+      "paired_raw_gross_low": -36230.70000000025,
+      "paired_raw_gross_high": -36230.70000000025,
+      "paired_original_exceeds_stop": 179,
+      "paired_raw_exceeds_stop_in_both": 172,
+      "paired_raw_exceeds_stop_in_any": 172,
+      "stable_paired_timeouts": 13,
+      "timeout_change_low": 17.99999999998363,
+      "timeout_change_high": 17.99999999998363,
+      "paired_net_at_fee_10": [
+        -41655.20000000013,
+        -40810.70000000025,
+        -40810.70000000025
+      ],
+      "positive_weeks_at_fee_10": [
+        0,
+        0,
+        0
+      ]
+    },
+    "USDJPY": {
+      "entered": 254,
+      "paired": 235,
+      "old_unknown": 19,
+      "raw_unknown": 19,
+      "same_timestamp_ambiguity": 0,
+      "old_resolved_new_unknown": 0,
+      "old_unknown_new_resolved": 0,
+      "paired_original_gross": 211.3955266583628,
+      "paired_raw_gross_low": 339.1410148429678,
+      "paired_raw_gross_high": 339.1410148429678,
+      "paired_original_exceeds_stop": 3,
+      "paired_raw_exceeds_stop_in_both": 3,
+      "paired_raw_exceeds_stop_in_any": 3,
+      "stable_paired_timeouts": 205,
+      "timeout_change_low": 127.07258924917862,
+      "timeout_change_high": 127.07258924917862,
+      "paired_net_at_fee_10": [
+        -2138.6044733416375,
+        -2010.8589851570323,
+        -2010.8589851570323
+      ],
+      "positive_weeks_at_fee_10": [
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "audit_plan_sha256": "9bc1c59af0fe922e7129f8bb49b225ee4d45a5987585b3c78f70d94e1383dbeb",
+  "inputs": [
+    {
+      "symbol": "XAUUSD",
+      "month": "202506",
+      "precision": {
+        "rows": 4777986,
+        "unique_timestamps": 4777986,
+        "rows_sharing_previous_timestamp": 0,
+        "quote_seconds_with_multiple_distinct_milliseconds": 1031949,
+        "retained_rows": 4194682
+      },
+      "weekly_same_original_entries": {
+        "2025-05-26": {
+          "full_week": false,
+          "entered": 2,
+          "paired": 2,
+          "old_unknown": 0,
+          "raw_unknown": 0,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -1043.1000000000495,
+          "paired_raw_gross_low": -1017.1000000000731,
+          "paired_raw_gross_high": -1017.1000000000731,
+          "paired_original_exceeds_stop": 2,
+          "paired_raw_exceeds_stop_in_both": 2,
+          "paired_raw_exceeds_stop_in_any": 2,
+          "stable_paired_timeouts": 0,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -1063.1000000000495,
+            -1037.1000000000731,
+            -1037.1000000000731
+          ]
+        },
+        "2025-06-02": {
+          "full_week": true,
+          "entered": 75,
+          "paired": 73,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -6494.200000000092,
+          "paired_raw_gross_low": -6317.80000000017,
+          "paired_raw_gross_high": -6317.80000000017,
+          "paired_original_exceeds_stop": 28,
+          "paired_raw_exceeds_stop_in_both": 27,
+          "paired_raw_exceeds_stop_in_any": 27,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -7224.200000000092,
+            -7047.80000000017,
+            -7047.80000000017
+          ]
+        },
+        "2025-06-09": {
+          "full_week": true,
+          "entered": 75,
+          "paired": 73,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -2567.0000000000073,
+          "paired_raw_gross_low": -2431.49999999996,
+          "paired_raw_gross_high": -2431.49999999996,
+          "paired_original_exceeds_stop": 25,
+          "paired_raw_exceeds_stop_in_both": 22,
+          "paired_raw_exceeds_stop_in_any": 22,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 5.00000000001819,
+          "timeout_change_high": 5.00000000001819,
+          "paired_net_at_fee_10": [
+            -3297.0000000000073,
+            -3161.49999999996,
+            -3161.49999999996
+          ]
+        },
+        "2025-06-16": {
+          "full_week": true,
+          "entered": 65,
+          "paired": 64,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -1986.4999999999782,
+          "paired_raw_gross_low": -1864.7999999999683,
+          "paired_raw_gross_high": -1864.7999999999683,
+          "paired_original_exceeds_stop": 22,
+          "paired_raw_exceeds_stop_in_both": 21,
+          "paired_raw_exceeds_stop_in_any": 21,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -2626.499999999978,
+            -2504.7999999999683,
+            -2504.7999999999683
+          ]
+        },
+        "2025-06-23": {
+          "full_week": true,
+          "entered": 65,
+          "paired": 64,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -3559.2000000001008,
+          "paired_raw_gross_low": -3450.500000000102,
+          "paired_raw_gross_high": -3450.500000000102,
+          "paired_original_exceeds_stop": 23,
+          "paired_raw_exceeds_stop_in_both": 23,
+          "paired_raw_exceeds_stop_in_any": 23,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -4199.200000000101,
+            -4090.500000000102,
+            -4090.500000000102
+          ]
+        },
+        "2025-06-30": {
+          "full_week": false,
+          "entered": 11,
+          "paired": 10,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 367.99999999998363,
+          "paired_raw_gross_low": 369.9999999999818,
+          "paired_raw_gross_high": 369.9999999999818,
+          "paired_original_exceeds_stop": 2,
+          "paired_raw_exceeds_stop_in_both": 2,
+          "paired_raw_exceeds_stop_in_any": 2,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            267.99999999998363,
+            269.9999999999818,
+            269.9999999999818
+          ]
+        }
+      },
+      "originals_match_prior_evidence": true,
+      "execution_allowed": false,
+      "audit_plan_sha256": "9bc1c59af0fe922e7129f8bb49b225ee4d45a5987585b3c78f70d94e1383dbeb"
+    },
+    {
+      "symbol": "XAUUSD",
+      "month": "202507",
+      "precision": {
+        "rows": 4194911,
+        "unique_timestamps": 4194911,
+        "rows_sharing_previous_timestamp": 0,
+        "quote_seconds_with_multiple_distinct_milliseconds": 945678,
+        "retained_rows": 3683152
+      },
+      "weekly_same_original_entries": {
+        "2025-06-30": {
+          "full_week": false,
+          "entered": 46,
+          "paired": 46,
+          "old_unknown": 0,
+          "raw_unknown": 0,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -3596.900000000096,
+          "paired_raw_gross_low": -3524.5000000001255,
+          "paired_raw_gross_high": -3524.5000000001255,
+          "paired_original_exceeds_stop": 18,
+          "paired_raw_exceeds_stop_in_both": 16,
+          "paired_raw_exceeds_stop_in_any": 16,
+          "stable_paired_timeouts": 3,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -4056.900000000096,
+            -3984.5000000001255,
+            -3984.5000000001255
+          ]
+        },
+        "2025-07-07": {
+          "full_week": true,
+          "entered": 66,
+          "paired": 64,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -8247.599999999966,
+          "paired_raw_gross_low": -8174.000000000024,
+          "paired_raw_gross_high": -8174.000000000024,
+          "paired_original_exceeds_stop": 31,
+          "paired_raw_exceeds_stop_in_both": 31,
+          "paired_raw_exceeds_stop_in_any": 31,
+          "stable_paired_timeouts": 0,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -8887.599999999966,
+            -8814.000000000024,
+            -8814.000000000024
+          ]
+        },
+        "2025-07-14": {
+          "full_week": true,
+          "entered": 58,
+          "paired": 54,
+          "old_unknown": 4,
+          "raw_unknown": 4,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -7327.80000000007,
+          "paired_raw_gross_low": -7238.000000000102,
+          "paired_raw_gross_high": -7238.000000000102,
+          "paired_original_exceeds_stop": 25,
+          "paired_raw_exceeds_stop_in_both": 23,
+          "paired_raw_exceeds_stop_in_any": 23,
+          "stable_paired_timeouts": 4,
+          "timeout_change_low": 8.999999999969077,
+          "timeout_change_high": 8.999999999969077,
+          "paired_net_at_fee_10": [
+            -7867.80000000007,
+            -7778.000000000102,
+            -7778.000000000102
+          ]
+        },
+        "2025-07-21": {
+          "full_week": true,
+          "entered": 68,
+          "paired": 66,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -6892.899999999918,
+          "paired_raw_gross_low": -6754.099999999926,
+          "paired_raw_gross_high": -6754.099999999926,
+          "paired_original_exceeds_stop": 25,
+          "paired_raw_exceeds_stop_in_both": 25,
+          "paired_raw_exceeds_stop_in_any": 25,
+          "stable_paired_timeouts": 5,
+          "timeout_change_low": 3.999999999996362,
+          "timeout_change_high": 3.999999999996362,
+          "paired_net_at_fee_10": [
+            -7552.899999999918,
+            -7414.099999999926,
+            -7414.099999999926
+          ]
+        },
+        "2025-07-28": {
+          "full_week": false,
+          "entered": 57,
+          "paired": 54,
+          "old_unknown": 3,
+          "raw_unknown": 3,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -6674.700000000075,
+          "paired_raw_gross_low": -6571.000000000095,
+          "paired_raw_gross_high": -6571.000000000095,
+          "paired_original_exceeds_stop": 24,
+          "paired_raw_exceeds_stop_in_both": 23,
+          "paired_raw_exceeds_stop_in_any": 23,
+          "stable_paired_timeouts": 1,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -7214.700000000075,
+            -7111.000000000095,
+            -7111.000000000095
+          ]
+        }
+      },
+      "originals_match_prior_evidence": true,
+      "execution_allowed": false,
+      "audit_plan_sha256": "9bc1c59af0fe922e7129f8bb49b225ee4d45a5987585b3c78f70d94e1383dbeb"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202506",
+      "precision": {
+        "rows": 2433957,
+        "unique_timestamps": 2433957,
+        "rows_sharing_previous_timestamp": 0,
+        "quote_seconds_with_multiple_distinct_milliseconds": 603279,
+        "retained_rows": 1579085
+      },
+      "weekly_same_original_entries": {
+        "2025-05-26": {
+          "full_week": false,
+          "entered": 1,
+          "paired": 1,
+          "old_unknown": 0,
+          "raw_unknown": 0,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 250,
+          "paired_raw_gross_low": 250,
+          "paired_raw_gross_high": 250,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 0,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            240,
+            240,
+            240
+          ]
+        },
+        "2025-06-02": {
+          "full_week": true,
+          "entered": 37,
+          "paired": 34,
+          "old_unknown": 3,
+          "raw_unknown": 3,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 1347.2390956106026,
+          "paired_raw_gross_low": 1375.0908635954065,
+          "paired_raw_gross_high": 1375.0908635954065,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 26,
+          "timeout_change_low": 27.851767984803914,
+          "timeout_change_high": 27.851767984803914,
+          "paired_net_at_fee_10": [
+            1007.2390956106026,
+            1035.0908635954065,
+            1035.0908635954065
+          ]
+        },
+        "2025-06-09": {
+          "full_week": true,
+          "entered": 33,
+          "paired": 31,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -1467.838954997601,
+          "paired_raw_gross_low": -1451.2284208283768,
+          "paired_raw_gross_high": -1451.2284208283768,
+          "paired_original_exceeds_stop": 1,
+          "paired_raw_exceeds_stop_in_both": 1,
+          "paired_raw_exceeds_stop_in_any": 1,
+          "stable_paired_timeouts": 28,
+          "timeout_change_low": 16.61053416922423,
+          "timeout_change_high": 16.61053416922423,
+          "paired_net_at_fee_10": [
+            -1777.838954997601,
+            -1761.2284208283768,
+            -1761.2284208283768
+          ]
+        },
+        "2025-06-16": {
+          "full_week": true,
+          "entered": 37,
+          "paired": 35,
+          "old_unknown": 2,
+          "raw_unknown": 2,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -592.1141498098691,
+          "paired_raw_gross_low": -571.481431030699,
+          "paired_raw_gross_high": -571.481431030699,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 33,
+          "timeout_change_low": 20.632718779170112,
+          "timeout_change_high": 20.632718779170112,
+          "paired_net_at_fee_10": [
+            -942.1141498098691,
+            -921.481431030699,
+            -921.481431030699
+          ]
+        },
+        "2025-06-23": {
+          "full_week": true,
+          "entered": 40,
+          "paired": 36,
+          "old_unknown": 4,
+          "raw_unknown": 4,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -271.6463027532495,
+          "paired_raw_gross_low": -251.6913361492127,
+          "paired_raw_gross_high": -251.6913361492127,
+          "paired_original_exceeds_stop": 1,
+          "paired_raw_exceeds_stop_in_both": 1,
+          "paired_raw_exceeds_stop_in_any": 1,
+          "stable_paired_timeouts": 29,
+          "timeout_change_low": 19.282067668610278,
+          "timeout_change_high": 19.282067668610278,
+          "paired_net_at_fee_10": [
+            -631.6463027532495,
+            -611.6913361492127,
+            -611.6913361492127
+          ]
+        },
+        "2025-06-30": {
+          "full_week": false,
+          "entered": 6,
+          "paired": 5,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": -19.969689034765523,
+          "paired_raw_gross_low": -19.969689034765523,
+          "paired_raw_gross_high": -19.969689034765523,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 4,
+          "timeout_change_low": 0,
+          "timeout_change_high": 0,
+          "paired_net_at_fee_10": [
+            -69.96968903476552,
+            -69.96968903476552,
+            -69.96968903476552
+          ]
+        }
+      },
+      "originals_match_prior_evidence": true,
+      "execution_allowed": false,
+      "audit_plan_sha256": "9bc1c59af0fe922e7129f8bb49b225ee4d45a5987585b3c78f70d94e1383dbeb"
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202507",
+      "precision": {
+        "rows": 2171870,
+        "unique_timestamps": 2171870,
+        "rows_sharing_previous_timestamp": 0,
+        "quote_seconds_with_multiple_distinct_milliseconds": 540614,
+        "retained_rows": 1464652
+      },
+      "weekly_same_original_entries": {
+        "2025-06-30": {
+          "full_week": false,
+          "entered": 29,
+          "paired": 24,
+          "old_unknown": 5,
+          "raw_unknown": 5,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 441.6878909817331,
+          "paired_raw_gross_low": 455.6098142353454,
+          "paired_raw_gross_high": 455.6098142353454,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 21,
+          "timeout_change_low": 13.921923253612285,
+          "timeout_change_high": 13.921923253612285,
+          "paired_net_at_fee_10": [
+            201.68789098173312,
+            215.60981423534543,
+            215.60981423534543
+          ]
+        },
+        "2025-07-07": {
+          "full_week": true,
+          "entered": 35,
+          "paired": 31,
+          "old_unknown": 4,
+          "raw_unknown": 4,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 55.702900024972195,
+          "paired_raw_gross_low": 60.474535338171115,
+          "paired_raw_gross_high": 60.474535338171115,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 31,
+          "timeout_change_low": 4.771635313198924,
+          "timeout_change_high": 4.771635313198924,
+          "paired_net_at_fee_10": [
+            -254.2970999750278,
+            -249.5254646618289,
+            -249.5254646618289
+          ]
+        },
+        "2025-07-14": {
+          "full_week": true,
+          "entered": 35,
+          "paired": 34,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 626.061040434832,
+          "paired_raw_gross_low": 647.6839671479521,
+          "paired_raw_gross_high": 647.6839671479521,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 31,
+          "timeout_change_low": 21.6229267131201,
+          "timeout_change_high": 21.6229267131201,
+          "paired_net_at_fee_10": [
+            286.06104043483197,
+            307.6839671479521,
+            307.6839671479521
+          ]
+        },
+        "2025-07-21": {
+          "full_week": true,
+          "entered": 37,
+          "paired": 34,
+          "old_unknown": 3,
+          "raw_unknown": 3,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 513.9918981486755,
+          "paired_raw_gross_low": 530.2928367697266,
+          "paired_raw_gross_high": 530.2928367697266,
+          "paired_original_exceeds_stop": 1,
+          "paired_raw_exceeds_stop_in_both": 1,
+          "paired_raw_exceeds_stop_in_any": 1,
+          "stable_paired_timeouts": 27,
+          "timeout_change_low": 16.300938621051063,
+          "timeout_change_high": 16.300938621051063,
+          "paired_net_at_fee_10": [
+            173.99189814867555,
+            190.2928367697266,
+            190.2928367697266
+          ]
+        },
+        "2025-07-28": {
+          "full_week": false,
+          "entered": 31,
+          "paired": 30,
+          "old_unknown": 1,
+          "raw_unknown": 1,
+          "same_timestamp_ambiguity": 0,
+          "old_resolved_new_unknown": 0,
+          "old_unknown_new_resolved": 0,
+          "paired_original_gross": 119.62937503430129,
+          "paired_raw_gross_low": 139.80566939469162,
+          "paired_raw_gross_high": 139.80566939469162,
+          "paired_original_exceeds_stop": 0,
+          "paired_raw_exceeds_stop_in_both": 0,
+          "paired_raw_exceeds_stop_in_any": 0,
+          "stable_paired_timeouts": 27,
+          "timeout_change_low": 20.176294360390344,
+          "timeout_change_high": 20.176294360390344,
+          "paired_net_at_fee_10": [
+            -180.3706249656987,
+            -160.19433060530838,
+            -160.19433060530838
+          ]
+        }
+      },
+      "originals_match_prior_evidence": true,
+      "execution_allowed": false,
+      "audit_plan_sha256": "9bc1c59af0fe922e7129f8bb49b225ee4d45a5987585b3c78f70d94e1383dbeb"
+    }
+  ],
+  "tests_passed": 8,
+  "execution_allowed": false,
+  "alternative_entry_selection_replayed": false,
+  "unknown_exits_imputed": false,
+  "decision": "No change to strategy rejection. Chronological stops/expiry improve paired P&L modestly. Stop overshoots remain frequent on Gold; USDJPY timeout conservatism does not explain negative net."
+}
