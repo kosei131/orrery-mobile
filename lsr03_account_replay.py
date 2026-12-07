@@ -12,10 +12,6 @@ from lsr04_tick_fills import replay_exit, market_exit_price
 from lsr02_risk_plan import performance
 
 
-class MissingCarryEvidence(ValueError):
-    """The replay crossed a day with an unvalued open position."""
-
-
 def _num(value, positive=False):
     if type(value) not in (int,float) or not isfinite(value) or (positive and value<=0):
         raise ValueError('Finite account replay input required')
@@ -125,7 +121,7 @@ def replay_account(quotes, candidates, *, symbol, volume_min, volume_max, volume
             boundary=session*86400000+daily_boundary_utc_hour*3600000
             method='FLAT_CASH_BASELINE';price_clock=None
             if active is not None:
-                if carry_quote is None:raise MissingCarryEvidence('Overnight carry callback/source required')
+                if carry_quote is None:raise ValueError('Overnight carry callback/source required')
                 if session!=day+1:raise ValueError('Missing intervening daily boundary evidence')
                 baseline_quote=q if at==boundary else prior_quote
                 if baseline_quote is None or not 0<=boundary-baseline_quote['time_msc']<=boundary_quote_max_age_msc:

@@ -241,9 +241,8 @@ HalfTrend/Reversalは口座比較対象外。リスク条件・注文経路・�
 
 
 ## 持越し費用不足の区間保留（2026-12-07 HST）
-事前検査課題: 日跨ぎ建玉のcarry未評価でバッチ全体を失敗させず、該当区間の両口座を保留できるか。
-既存のcarry未指定拒否をMissingCarryEvidence(ValueError)として区別し、連続区間入口で
-BLOCKED_MISSING_CARRY_EVIDENCE/account=null/gap=nullへ変換する。既存compare_sessionsは後続を継続。
-carryを0へ補完せず、部分口座を公開せず、その他のValueErrorは伝播する。
-実エンジンの型付き停止と入口の保留・無関係例外の伝播を追加検査。ローカル92件成功。
-実履歴・損益の追加評価なし、HalfTrend/Reversal未統合。戦略採用・発注・リスク変更なし。
+既存エンジンの正確な拒否理由Overnight carry callback/source requiredだけを外側で
+BLOCKED_MISSING_CARRY_EVIDENCE/account=null/gap=nullへ変換する。その他のValueErrorは伝播。
+エンジンは固定計画対象のため原版を保持。費用0補完・部分成績公開なし。
+ローカル92件成功、実履歴追加評価なし。HalfTrend/Reversal未統合、採用保留。
+初回CIで固定コード照合が失敗し、エンジン変更を撤回してアダプターだけに限定した。
