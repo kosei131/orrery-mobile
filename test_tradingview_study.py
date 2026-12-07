@@ -578,3 +578,24 @@ class PairedContextTests(unittest.TestCase):
                            ('cost_source', 'OTHER_FEE_MODEL')):
             with self.subTest(key=key), self.assertRaisesRegex(ValueError, 'context mismatch: '+key):
                 paired_account_metrics(dict(LSR02=baseline, VHF03=dict(filtered, **{key: value})))
+
+class MissingCarryBatchTests(unittest.TestCase):
+    def test_unvalued_overnight_is_blocked_without_hiding_other_value_errors(self):
+        from unittest.mock import patch
+        from lsr03_account_replay import MissingCarryEvidence
+        from orrery_account_coverage_study import replay_continuous_window
+        args = dict(start_msc=0, end_msc=1000, max_gap_msc=1000)
+        with patch('orrery_account_coverage_study.replay_account', side_effect=MissingCarryEvidence('synthetic')):
+            result = replay_continuous_window([], [], **args)
+        self.assertEqual(result['status'], 'BLOCKED_MISSING_CARRY_EVIDENCE')
+        self.assertIsNone(result['account'])
+        self.assertIsNone(result['gap'])
+        with patch('orrery_account_coverage_study.replay_account', side_effect=ValueError('unrelated')):
+            with self.assertRaisesRegex(ValueError, 'unrelated'):
+                replay_continuous_window([], [], **args)
+
+    def test_actual_account_engine_raises_typed_missing_evidence(self):
+        from lsr03_account_replay import MissingCarryEvidence
+        with self.assertRaises(MissingCarryEvidence):
+            account_fixture.AccountTests().run_account([
+                account_fixture.q(1), account_fixture.q(86400000)])

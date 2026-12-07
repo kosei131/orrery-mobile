@@ -238,3 +238,12 @@ paired_account_metricsは銘柄・初期資金・費用出典が両群で異な�
 ラベル一致は費用真正性や期間一致の証明ではない。通常compare経路は同じ入力を両群へ渡す。
 実CSV/BidAsk新規取得なし、純損益・未使用期間評価未実施、戦略採用保留。
 HalfTrend/Reversalは口座比較対象外。リスク条件・注文経路・元将来固定計画を変更しない。
+
+
+## 持越し費用不足の区間保留（2026-12-07 HST）
+事前検査課題: 日跨ぎ建玉のcarry未評価でバッチ全体を失敗させず、該当区間の両口座を保留できるか。
+既存のcarry未指定拒否をMissingCarryEvidence(ValueError)として区別し、連続区間入口で
+BLOCKED_MISSING_CARRY_EVIDENCE/account=null/gap=nullへ変換する。既存compare_sessionsは後続を継続。
+carryを0へ補完せず、部分口座を公開せず、その他のValueErrorは伝播する。
+実エンジンの型付き停止と入口の保留・無関係例外の伝播を追加検査。ローカル92件成功。
+実履歴・損益の追加評価なし、HalfTrend/Reversal未統合。戦略採用・発注・リスク変更なし。

@@ -1,5 +1,5 @@
 """Continuous-window quote coverage guard for the offline USD replay."""
-from lsr03_account_replay import replay_account
+from lsr03_account_replay import replay_account, MissingCarryEvidence
 
 
 class CoverageGap(Exception):
@@ -49,6 +49,9 @@ def replay_continuous_window(quotes, candidates, *, start_msc, end_msc,
     try:
         account = replay_account(checked_quotes(), candidates,
                                  daily_boundary_utc_hour=10, **account_inputs)
+    except MissingCarryEvidence:
+        return dict(status='BLOCKED_MISSING_CARRY_EVIDENCE', coverage=coverage,
+                    account=None, gap=None, execution_allowed=False)
     except CoverageGap as gap:
         return dict(status='BLOCKED_OBSERVATION_GAP', coverage=coverage, account=None,
                     gap=dict(start_msc=gap.start_msc, end_msc=gap.end_msc, edge=gap.edge),
