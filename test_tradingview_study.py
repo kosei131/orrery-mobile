@@ -597,3 +597,31 @@ class MissingCarryBatchTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Overnight carry callback/source required'):
             account_fixture.AccountTests().run_account([
                 account_fixture.q(1), account_fixture.q(86400000)])
+
+class CarryBlockedSessionContinuationTests(unittest.TestCase):
+    def test_carry_block_keeps_window_and_checks_the_next_session(self):
+        from unittest.mock import patch
+        from orrery_aligned_account_study import compare_sessions
+        from orrery_account_coverage_study import replay_continuous_window
+        with patch('orrery_account_coverage_study.replay_account', side_effect=
+                   ValueError('Overnight carry callback/source required')):
+            blocked = replay_continuous_window([], [], start_msc=0,
+                                               end_msc=1000, max_gap_msc=1000)
+        # Preserve the real coverage status through the compare boundary.
+        first = dict(status=blocked['status'], accounts=blocked['account'], gap=blocked['gap'])
+        second = dict(status='BLOCKED_BAR_QUOTE_ALIGNMENT', accounts=None)
+        sessions = [dict(start_s=start, end_s=start+14400,
+                         raw_csvs=dict.fromkeys(('H4','M15','M5'), b'synthetic'),
+                         path='synthetic', catalog_sha256='synthetic')
+                    for start in (14400, 28800)]
+        with patch('orrery_aligned_account_study.compare', side_effect=[first, second]) as replay:
+            result = compare_sessions(sessions, {})
+        self.assertEqual(replay.call_count, 2)
+        self.assertEqual(result['completed_sessions'], 0)
+        self.assertEqual(result['blocked_sessions'], 2)
+        self.assertEqual(result['blocked_by_status'], {
+            'BLOCKED_MISSING_CARRY_EVIDENCE': 1, 'BLOCKED_BAR_QUOTE_ALIGNMENT': 1})
+        self.assertEqual(result['blocked_session_seconds'], 28800)
+        self.assertEqual(result['sessions_without_candidates'], 0)
+        self.assertIsNone(result['combined_accounts'])
+        self.assertEqual([row['start_s'] for row in result['sessions']], [14400,28800])
