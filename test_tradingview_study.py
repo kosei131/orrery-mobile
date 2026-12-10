@@ -625,3 +625,26 @@ class CarryBlockedSessionContinuationTests(unittest.TestCase):
         self.assertEqual(result['sessions_without_candidates'], 0)
         self.assertIsNone(result['combined_accounts'])
         self.assertEqual([row['start_s'] for row in result['sessions']], [14400,28800])
+
+class MixedCarryBatchTests(unittest.TestCase):
+    def test_successful_window_after_carry_block_preserves_coverage_denominator(self):
+        from unittest.mock import patch
+        from orrery_aligned_account_study import compare_sessions
+        fixture_case = AlignedAccountTests()
+        self.addCleanup(fixture_case.doCleanups)
+        successful = fixture_case.run_comparison()
+        sessions=[dict(start_s=start,end_s=start+14400,
+                       raw_csvs=dict.fromkeys(('H4','M15','M5'),b'synthetic'),
+                       path='synthetic',catalog_sha256='synthetic')
+                  for start in (14400,28800)]
+        blocked=dict(status='BLOCKED_MISSING_CARRY_EVIDENCE',accounts=None,gap=None)
+        with patch('orrery_aligned_account_study.compare',side_effect=[blocked,successful]) as replay:
+            result=compare_sessions(sessions,{})
+        self.assertEqual(replay.call_count,2)
+        self.assertEqual(result['completed_sessions'],1)
+        self.assertEqual(result['blocked_sessions'],1)
+        self.assertEqual(result['replayed_session_fraction'],.5)
+        self.assertEqual(result['blocked_session_seconds'],14400)
+        self.assertEqual(result['sessions_without_candidates'],1)
+        self.assertIsNone(result['sessions'][0]['result']['accounts'])
+        self.assertIsNone(result['combined_accounts'])
