@@ -1,0 +1,1703 @@
+{
+  "study": "gold_h1_q1_fixed_validation_v1",
+  "start_utc": 1735689600,
+  "end_utc_exclusive": 1743465600,
+  "complete_h1": 1439,
+  "passing_signals": 51,
+  "arms": {
+    "TP_05R": {
+      "candidates": 37,
+      "resolved": 37,
+      "statuses": {
+        "RESOLVED_REFERENCE": 37
+      },
+      "exit_reasons": {
+        "TP_TOUCH": 14,
+        "SESSION_CLOSE": 9,
+        "TIMEOUT_CLOSE": 4,
+        "SL_TOUCH": 10
+      },
+      "scenarios": [
+        {
+          "additional_cost_price": 0,
+          "mean_resolved_r": -0.13083895941738324,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.609997101913909,
+          "resolved_sequence_drawdown_r": 7.818841080203155
+        },
+        {
+          "additional_cost_price": 0.3,
+          "mean_resolved_r": -0.15196776446849727,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.5619718132352555,
+          "resolved_sequence_drawdown_r": 8.384973779503067
+        },
+        {
+          "additional_cost_price": 0.6,
+          "mean_resolved_r": -0.1730965695196113,
+          "positive_rate_pct": 45.945945945945944,
+          "pf": 0.5170162675476826,
+          "resolved_sequence_drawdown_r": 8.951106478802979
+        }
+      ],
+      "gross_total_resolved_r": -4.84104149844318,
+      "extra_cost_total_resolved_r": 0.7817657868912189,
+      "net_total_resolved_r": -5.622807285334399,
+      "net_mean_all_candidates_r": -0.15196776446849727,
+      "descriptive_win_fraction_wilson95": [
+        0.3103856980437303,
+        0.6161595310782052
+      ],
+      "by_exit_reason": {
+        "SESSION_CLOSE": {
+          "count": 9,
+          "net_total_r": -0.634334527013579
+        },
+        "SL_TOUCH": {
+          "count": 10,
+          "net_total_r": -10.23099621601146
+        },
+        "TIMEOUT_CLOSE": {
+          "count": 4,
+          "net_total_r": -1.4496922447407967
+        },
+        "TP_TOUCH": {
+          "count": 14,
+          "net_total_r": 6.692215702431437
+        }
+      },
+      "skipped": {
+        "OCCUPIED_OR_UNKNOWN_OUTCOME": 9,
+        "CLOSED_OR_PERIOD_END": 5
+      },
+      "resolved_per_calendar_week": 2.8777777777777778,
+      "by_utc_month": {
+        "2025-01": {
+          "candidates": 9,
+          "resolved": 9,
+          "statuses": {
+            "RESOLVED_REFERENCE": 9
+          },
+          "exit_reasons": {
+            "TP_TOUCH": 2,
+            "SESSION_CLOSE": 2,
+            "TIMEOUT_CLOSE": 3,
+            "SL_TOUCH": 2
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.2506247254944524,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.3071609165233748,
+              "resolved_sequence_drawdown_r": 3.189328450318141
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.27403556441038224,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.2758946405040462,
+              "resolved_sequence_drawdown_r": 3.3151763465468482
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.29744640332631206,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.24727286687748118,
+              "resolved_sequence_drawdown_r": 3.4410242427755557
+            }
+          ],
+          "gross_total_resolved_r": -2.2556225294500716,
+          "extra_cost_total_resolved_r": 0.21069755024336856,
+          "net_total_resolved_r": -2.46632007969344,
+          "net_mean_all_candidates_r": -0.27403556441038224,
+          "descriptive_win_fraction_wilson95": [
+            0.06322510711784671,
+            0.5474110308930111
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.12073750712630292
+            },
+            "SL_TOUCH": {
+              "count": 2,
+              "net_total_r": -2.046630800606275
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 3,
+              "net_total_r": -1.2386554805877203
+            },
+            "TP_TOUCH": {
+              "count": 2,
+              "net_total_r": 0.9397037086268584
+            }
+          }
+        },
+        "2025-02": {
+          "candidates": 8,
+          "resolved": 8,
+          "statuses": {
+            "RESOLVED_REFERENCE": 8
+          },
+          "exit_reasons": {
+            "TP_TOUCH": 2,
+            "TIMEOUT_CLOSE": 1,
+            "SESSION_CLOSE": 4,
+            "SL_TOUCH": 1
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.07532332952818054,
+              "positive_rate_pct": 50.0,
+              "pf": 0.7169379921576632,
+              "resolved_sequence_drawdown_r": 1.649311757364631
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.09319318860696828,
+              "positive_rate_pct": 50.0,
+              "pf": 0.660581621741359,
+              "resolved_sequence_drawdown_r": 1.7330364405364094
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.11106304768575605,
+              "positive_rate_pct": 50.0,
+              "pf": 0.60759645908947,
+              "resolved_sequence_drawdown_r": 1.8167611237081878
+            }
+          ],
+          "gross_total_resolved_r": -0.6025866362254443,
+          "extra_cost_total_resolved_r": 0.14295887263030202,
+          "net_total_resolved_r": -0.7455455088557463,
+          "net_mean_all_candidates_r": -0.09319318860696829,
+          "descriptive_win_fraction_wilson95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.4744855986811303
+            },
+            "SL_TOUCH": {
+              "count": 1,
+              "net_total_r": -1.0180945569849298
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 1,
+              "net_total_r": -0.21103676415307637
+            },
+            "TP_TOUCH": {
+              "count": 2,
+              "net_total_r": 0.9580714109633902
+            }
+          }
+        },
+        "2025-03": {
+          "candidates": 20,
+          "resolved": 20,
+          "statuses": {
+            "RESOLVED_REFERENCE": 20
+          },
+          "exit_reasons": {
+            "SL_TOUCH": 7,
+            "TP_TOUCH": 10,
+            "SESSION_CLOSE": 3
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.09914161663838321,
+              "positive_rate_pct": 55.0,
+              "pf": 0.7178827151489952,
+              "resolved_sequence_drawdown_r": 4.4606319145276325
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.12054708483926062,
+              "positive_rate_pct": 55.0,
+              "pf": 0.666724088225688,
+              "resolved_sequence_drawdown_r": 4.700709989013848
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.14195255304013804,
+              "positive_rate_pct": 55.0,
+              "pf": 0.6183940535959167,
+              "resolved_sequence_drawdown_r": 4.9407880635000785
+            }
+          ],
+          "gross_total_resolved_r": -1.9828323327676642,
+          "extra_cost_total_resolved_r": 0.42810936401754834,
+          "net_total_resolved_r": -2.4109416967852124,
+          "net_mean_all_candidates_r": -0.12054708483926062,
+          "descriptive_win_fraction_wilson95": [
+            0.34208534245034233,
+            0.7418021417443759
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 3,
+              "net_total_r": -0.03911142120614575
+            },
+            "SL_TOUCH": {
+              "count": 7,
+              "net_total_r": -7.166270858420255
+            },
+            "TP_TOUCH": {
+              "count": 10,
+              "net_total_r": 4.794440582841188
+            }
+          }
+        }
+      }
+    },
+    "TP_2R": {
+      "candidates": 35,
+      "resolved": 35,
+      "statuses": {
+        "RESOLVED_REFERENCE": 35
+      },
+      "exit_reasons": {
+        "TIMEOUT_CLOSE": 14,
+        "SESSION_CLOSE": 10,
+        "SL_TOUCH": 10,
+        "TP_TOUCH": 1
+      },
+      "scenarios": [
+        {
+          "additional_cost_price": 0,
+          "mean_resolved_r": -0.10544267196570321,
+          "positive_rate_pct": 40.0,
+          "pf": 0.7034008441690807,
+          "resolved_sequence_drawdown_r": 6.9046764772283264
+        },
+        {
+          "additional_cost_price": 0.3,
+          "mean_resolved_r": -0.12638377709595863,
+          "positive_rate_pct": 40.0,
+          "pf": 0.6567571677111206,
+          "resolved_sequence_drawdown_r": 7.442249405006413
+        },
+        {
+          "additional_cost_price": 0.6,
+          "mean_resolved_r": -0.147324882226214,
+          "positive_rate_pct": 40.0,
+          "pf": 0.6132237276336336,
+          "resolved_sequence_drawdown_r": 8.028560268072004
+        }
+      ],
+      "gross_total_resolved_r": -3.6904935187996126,
+      "extra_cost_total_resolved_r": 0.732938679558939,
+      "net_total_resolved_r": -4.423432198358552,
+      "net_mean_all_candidates_r": -0.12638377709595863,
+      "descriptive_win_fraction_wilson95": [
+        0.2555072885938059,
+        0.5642729098710749
+      ],
+      "by_exit_reason": {
+        "SESSION_CLOSE": {
+          "count": 10,
+          "net_total_r": -0.6841055801690518
+        },
+        "SL_TOUCH": {
+          "count": 10,
+          "net_total_r": -10.231771789389473
+        },
+        "TIMEOUT_CLOSE": {
+          "count": 14,
+          "net_total_r": 4.517027563183771
+        },
+        "TP_TOUCH": {
+          "count": 1,
+          "net_total_r": 1.9754176080162016
+        }
+      },
+      "skipped": {
+        "OCCUPIED_OR_UNKNOWN_OUTCOME": 11,
+        "CLOSED_OR_PERIOD_END": 5
+      },
+      "resolved_per_calendar_week": 2.7222222222222223,
+      "by_utc_month": {
+        "2025-01": {
+          "candidates": 9,
+          "resolved": 9,
+          "statuses": {
+            "RESOLVED_REFERENCE": 9
+          },
+          "exit_reasons": {
+            "TIMEOUT_CLOSE": 5,
+            "SESSION_CLOSE": 2,
+            "SL_TOUCH": 2
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.1868202306926812,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.4835451404379732,
+              "resolved_sequence_drawdown_r": 3.1893284503181416
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.21023106960861104,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.4444901903017565,
+              "resolved_sequence_drawdown_r": 3.3151763465468487
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.23364190852454086,
+              "positive_rate_pct": 22.22222222222222,
+              "pf": 0.40873850880618756,
+              "resolved_sequence_drawdown_r": 3.4410242427755557
+            }
+          ],
+          "gross_total_resolved_r": -1.6813820762341307,
+          "extra_cost_total_resolved_r": 0.21069755024336856,
+          "net_total_resolved_r": -1.8920796264774993,
+          "net_mean_all_candidates_r": -0.21023106960861104,
+          "descriptive_win_fraction_wilson95": [
+            0.06322510711784671,
+            0.5474110308930111
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.12073750712630292
+            },
+            "SL_TOUCH": {
+              "count": 2,
+              "net_total_r": -2.046630800606275
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 5,
+              "net_total_r": 0.27528868125507894
+            }
+          }
+        },
+        "2025-02": {
+          "candidates": 8,
+          "resolved": 8,
+          "statuses": {
+            "RESOLVED_REFERENCE": 8
+          },
+          "exit_reasons": {
+            "TIMEOUT_CLOSE": 2,
+            "TP_TOUCH": 1,
+            "SESSION_CLOSE": 4,
+            "SL_TOUCH": 1
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": 0.07403362216679452,
+              "positive_rate_pct": 50.0,
+              "pf": 1.278215340049905,
+              "resolved_sequence_drawdown_r": 1.649311757364631
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": 0.056163763088006774,
+              "positive_rate_pct": 50.0,
+              "pf": 1.2045537197426508,
+              "resolved_sequence_drawdown_r": 1.7330364405364092
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": 0.03829390400921901,
+              "positive_rate_pct": 50.0,
+              "pf": 1.1352984979398568,
+              "resolved_sequence_drawdown_r": 1.816761123708188
+            }
+          ],
+          "gross_total_resolved_r": 0.5922689773343561,
+          "extra_cost_total_resolved_r": 0.14295887263030202,
+          "net_total_resolved_r": 0.4493101047040541,
+          "net_mean_all_candidates_r": 0.05616376308800676,
+          "descriptive_win_fraction_wilson95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.4744855986811303
+            },
+            "SL_TOUCH": {
+              "count": 1,
+              "net_total_r": -1.0180945569849298
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 2,
+              "net_total_r": -0.03352734764608731
+            },
+            "TP_TOUCH": {
+              "count": 1,
+              "net_total_r": 1.9754176080162016
+            }
+          }
+        },
+        "2025-03": {
+          "candidates": 18,
+          "resolved": 18,
+          "statuses": {
+            "RESOLVED_REFERENCE": 18
+          },
+          "exit_reasons": {
+            "SL_TOUCH": 7,
+            "TIMEOUT_CLOSE": 7,
+            "SESSION_CLOSE": 4
+          },
+          "scenarios": [
+            {
+              "additional_cost_price": 0,
+              "mean_resolved_r": -0.1445211344388799,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.6314416747659197,
+              "resolved_sequence_drawdown_r": 4.960631914527632
+            },
+            {
+              "additional_cost_price": 0.3,
+              "mean_resolved_r": -0.1655923709213948,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.5908278621004739,
+              "resolved_sequence_drawdown_r": 5.120778181428905
+            },
+            {
+              "additional_cost_price": 0.6,
+              "mean_resolved_r": -0.18666360740390975,
+              "positive_rate_pct": 44.44444444444444,
+              "pf": 0.5526620040553794,
+              "resolved_sequence_drawdown_r": 5.377122625519982
+            }
+          ],
+          "gross_total_resolved_r": -2.6013804198998383,
+          "extra_cost_total_resolved_r": 0.3792822566852684,
+          "net_total_resolved_r": -2.9806626765851068,
+          "net_mean_all_candidates_r": -0.1655923709213948,
+          "descriptive_win_fraction_wilson95": [
+            0.24559518127005633,
+            0.6628358435795723
+          ],
+          "by_exit_reason": {
+            "SESSION_CLOSE": {
+              "count": 4,
+              "net_total_r": -0.08888247436161859
+            },
+            "SL_TOUCH": {
+              "count": 7,
+              "net_total_r": -7.167046431798268
+            },
+            "TIMEOUT_CLOSE": {
+              "count": 7,
+              "net_total_r": 4.27526622957478
+            }
+          }
+        }
+      }
+    }
+  },
+  "records": {
+    "TP_05R": [
+      {
+        "at_utc": 1735891200,
+        "side": "SELL",
+        "stop_distance": 10.471857142857127,
+        "horizon_minutes": 480,
+        "entry_at": 1735891200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5000000000000209,
+        "exit_at": 1735910580,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2654.045,
+        "stop": 2664.913857142857,
+        "target": 2648.6105714285713,
+        "initial_risk_price": 10.868857142856996
+      },
+      {
+        "at_utc": 1736186400,
+        "side": "SELL",
+        "stop_distance": 19.36900000000001,
+        "horizon_minutes": 240,
+        "entry_at": 1736186400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.014691727037841995,
+        "exit_at": 1736200800,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2636.625,
+        "stop": 2656.364,
+        "target": 2626.7555,
+        "initial_risk_price": 19.739000000000033
+      },
+      {
+        "at_utc": 1736208000,
+        "side": "SELL",
+        "stop_distance": 17.66842857142865,
+        "horizon_minutes": 480,
+        "entry_at": 1736208000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.3448632679821125,
+        "exit_at": 1736236800,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2634.548,
+        "stop": 2652.633428571429,
+        "target": 2625.5052857142855,
+        "initial_risk_price": 18.08542857142902
+      },
+      {
+        "at_utc": 1736308800,
+        "side": "SELL",
+        "stop_distance": 12.504285714285743,
+        "horizon_minutes": 480,
+        "entry_at": 1736308800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.35578797503012327,
+        "exit_at": 1736337600,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2646.575,
+        "stop": 2659.6192857142855,
+        "target": 2640.0528571428567,
+        "initial_risk_price": 13.044285714285706
+      },
+      {
+        "at_utc": 1736748000,
+        "side": "BUY",
+        "stop_distance": 15.452857142857024,
+        "horizon_minutes": 480,
+        "entry_at": 1736748000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1736770200,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2687.375,
+        "stop": 2671.362142857143,
+        "target": 2695.3814285714284,
+        "initial_risk_price": 16.012857142856774
+      },
+      {
+        "at_utc": 1736830800,
+        "side": "BUY",
+        "stop_distance": 11.74885714285717,
+        "horizon_minutes": 480,
+        "entry_at": 1736830800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.47398548026806364,
+        "exit_at": 1736859600,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2673.985,
+        "stop": 2661.706142857143,
+        "target": 2680.124428571429,
+        "initial_risk_price": 12.278857142857305
+      },
+      {
+        "at_utc": 1736863200,
+        "side": "SELL",
+        "stop_distance": 10.18828571428581,
+        "horizon_minutes": 480,
+        "entry_at": 1736863200,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1736871540,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2662.649,
+        "stop": 2673.403285714286,
+        "target": 2657.271857142857,
+        "initial_risk_price": 10.754285714286198
+      },
+      {
+        "at_utc": 1737093600,
+        "side": "SELL",
+        "stop_distance": 8.618857142857125,
+        "horizon_minutes": 480,
+        "entry_at": 1737093600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5000000000000248,
+        "exit_at": 1737105960,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2711.378,
+        "stop": 2720.553857142857,
+        "target": 2706.7900714285715,
+        "initial_risk_price": 9.175857142856785
+      },
+      {
+        "at_utc": 1737752400,
+        "side": "SELL",
+        "stop_distance": 11.71828571428575,
+        "horizon_minutes": 60,
+        "entry_at": 1737752400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.06629407913197587,
+        "exit_at": 1737756000,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2770.875,
+        "stop": 2783.0932857142857,
+        "target": 2764.7658571428574,
+        "initial_risk_price": 12.218285714285685
+      },
+      {
+        "at_utc": 1738818000,
+        "side": "SELL",
+        "stop_distance": 16.63485714285733,
+        "horizon_minutes": 480,
+        "entry_at": 1738818000,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.49999999999998684,
+        "exit_at": 1738824600,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2868.135,
+        "stop": 2885.4298571428576,
+        "target": 2859.4875714285718,
+        "initial_risk_price": 17.29485714285738
+      },
+      {
+        "at_utc": 1739541600,
+        "side": "SELL",
+        "stop_distance": 11.74385714285732,
+        "horizon_minutes": 480,
+        "entry_at": 1739541600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1739546100,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2920.445,
+        "stop": 2932.6488571428577,
+        "target": 2914.3430714285714,
+        "initial_risk_price": 12.203857142857487
+      },
+      {
+        "at_utc": 1739779200,
+        "side": "BUY",
+        "stop_distance": 18.59142857142862,
+        "horizon_minutes": 480,
+        "entry_at": 1739779200,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.19524847755808328,
+        "exit_at": 1739808000,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2902.815,
+        "stop": 2883.813571428572,
+        "target": 2912.3157142857144,
+        "initial_risk_price": 19.001428571428278
+      },
+      {
+        "at_utc": 1739980800,
+        "side": "SELL",
+        "stop_distance": 15.634571428571494,
+        "horizon_minutes": 360,
+        "entry_at": 1739980800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.5283509715782362,
+        "exit_at": 1740002400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2925.555,
+        "stop": 2941.6995714285717,
+        "target": 2917.482714285714,
+        "initial_risk_price": 16.144571428571908
+      },
+      {
+        "at_utc": 1740153600,
+        "side": "SELL",
+        "stop_distance": 19.171142857142904,
+        "horizon_minutes": 360,
+        "entry_at": 1740153600,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.40521550847212046,
+        "exit_at": 1740175200,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2928.485,
+        "stop": 2948.146142857143,
+        "target": 2918.654428571429,
+        "initial_risk_price": 19.66114285714275
+      },
+      {
+        "at_utc": 1740416400,
+        "side": "BUY",
+        "stop_distance": 18.23857142857144,
+        "horizon_minutes": 300,
+        "entry_at": 1740416400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.47950320024380894,
+        "exit_at": 1740434400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2943.735,
+        "stop": 2924.9864285714284,
+        "target": 2953.1092857142858,
+        "initial_risk_price": 18.748571428571722
+      },
+      {
+        "at_utc": 1740560400,
+        "side": "BUY",
+        "stop_distance": 16.09957142857138,
+        "horizon_minutes": 480,
+        "entry_at": 1740560400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1740578580,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2918.275,
+        "stop": 2901.6954285714287,
+        "target": 2926.564785714286,
+        "initial_risk_price": 16.5795714285714
+      },
+      {
+        "at_utc": 1740596400,
+        "side": "BUY",
+        "stop_distance": 16.845428571428524,
+        "horizon_minutes": 180,
+        "entry_at": 1740596400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.04672512113919982,
+        "exit_at": 1740607200,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2915.215,
+        "stop": 2897.8795714285716,
+        "target": 2923.8827142857144,
+        "initial_risk_price": 17.335428571428565
+      },
+      {
+        "at_utc": 1741154400,
+        "side": "BUY",
+        "stop_distance": 17.27942857142859,
+        "horizon_minutes": 480,
+        "entry_at": 1741154400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741182240,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2919.165,
+        "stop": 2901.2455714285716,
+        "target": 2928.124714285714,
+        "initial_risk_price": 17.919428571428398
+      },
+      {
+        "at_utc": 1741327200,
+        "side": "BUY",
+        "stop_distance": 15.416428571428566,
+        "horizon_minutes": 480,
+        "entry_at": 1741327200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5000000000000143,
+        "exit_at": 1741334400,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2909.795,
+        "stop": 2893.8585714285714,
+        "target": 2917.7632142857146,
+        "initial_risk_price": 15.936428571428678
+      },
+      {
+        "at_utc": 1741568400,
+        "side": "SELL",
+        "stop_distance": 18.610571428571284,
+        "horizon_minutes": 480,
+        "entry_at": 1741568400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1741595220,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2913.715,
+        "stop": 2932.6955714285714,
+        "target": 2904.2247142857145,
+        "initial_risk_price": 18.98057142857124
+      },
+      {
+        "at_utc": 1741665600,
+        "side": "SELL",
+        "stop_distance": 17.411428571428587,
+        "horizon_minutes": 480,
+        "entry_at": 1741665600,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741690080,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2896.688,
+        "stop": 2914.7264285714286,
+        "target": 2887.668785714286,
+        "initial_risk_price": 18.03842857142854
+      },
+      {
+        "at_utc": 1741759200,
+        "side": "BUY",
+        "stop_distance": 9.68657142857137,
+        "horizon_minutes": 480,
+        "entry_at": 1741759200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1741769880,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2916.335,
+        "stop": 2906.1084285714287,
+        "target": 2921.4482857142857,
+        "initial_risk_price": 10.226571428571333
+      },
+      {
+        "at_utc": 1741770000,
+        "side": "BUY",
+        "stop_distance": 10.104285714285652,
+        "horizon_minutes": 480,
+        "entry_at": 1741770000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741781280,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2922.465,
+        "stop": 2911.9607142857144,
+        "target": 2927.717142857143,
+        "initial_risk_price": 10.504285714285743
+      },
+      {
+        "at_utc": 1741788000,
+        "side": "SELL",
+        "stop_distance": 12.516714285714247,
+        "horizon_minutes": 420,
+        "entry_at": 1741788000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741794660,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2915.465,
+        "stop": 2928.4017142857147,
+        "target": 2908.996642857143,
+        "initial_risk_price": 12.936714285714515
+      },
+      {
+        "at_utc": 1741975200,
+        "side": "SELL",
+        "stop_distance": 17.240857142857163,
+        "horizon_minutes": 180,
+        "entry_at": 1741975200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.04556485960879756,
+        "exit_at": 1741986000,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2986.455,
+        "stop": 3004.2318571428573,
+        "target": 2977.5665714285715,
+        "initial_risk_price": 17.776857142857352
+      },
+      {
+        "at_utc": 1742198400,
+        "side": "SELL",
+        "stop_distance": 10.245714285714323,
+        "horizon_minutes": 480,
+        "entry_at": 1742198400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742204820,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2985.319,
+        "stop": 2996.0407142857143,
+        "target": 2979.958142857143,
+        "initial_risk_price": 10.72171428571437
+      },
+      {
+        "at_utc": 1742374800,
+        "side": "SELL",
+        "stop_distance": 10.314999999999989,
+        "horizon_minutes": 480,
+        "entry_at": 1742374800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742379840,
+        "exit_reason": "SL_TOUCH",
+        "entry": 3024.848,
+        "stop": 3035.7400000000002,
+        "target": 3019.402,
+        "initial_risk_price": 10.89200000000028
+      },
+      {
+        "at_utc": 1742500800,
+        "side": "BUY",
+        "stop_distance": 15.787428571428595,
+        "horizon_minutes": 60,
+        "entry_at": 1742500800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.006196774136429576,
+        "exit_at": 1742504400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 3044.825,
+        "stop": 3028.687571428571,
+        "target": 3052.893714285714,
+        "initial_risk_price": 16.1374285714287
+      },
+      {
+        "at_utc": 1742522400,
+        "side": "SELL",
+        "stop_distance": 13.166000000000102,
+        "horizon_minutes": 480,
+        "entry_at": 1742522400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1742532720,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3035.745,
+        "stop": 3049.371,
+        "target": 3028.932,
+        "initial_risk_price": 13.626000000000204
+      },
+      {
+        "at_utc": 1742774400,
+        "side": "SELL",
+        "stop_distance": 17.833000000000148,
+        "horizon_minutes": 480,
+        "entry_at": 1742774400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1742784360,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3024.448,
+        "stop": 3042.658,
+        "target": 3015.343,
+        "initial_risk_price": 18.210000000000036
+      },
+      {
+        "at_utc": 1742796000,
+        "side": "BUY",
+        "stop_distance": 14.202142857142983,
+        "horizon_minutes": 480,
+        "entry_at": 1742796000,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1742807100,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3022.455,
+        "stop": 3007.652857142857,
+        "target": 3029.8560714285713,
+        "initial_risk_price": 14.802142857142826
+      },
+      {
+        "at_utc": 1742828400,
+        "side": "SELL",
+        "stop_distance": 14.462000000000055,
+        "horizon_minutes": 360,
+        "entry_at": 1742828400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.4999999999999849,
+        "exit_at": 1742839680,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3011.835,
+        "stop": 3026.904,
+        "target": 3004.3005000000003,
+        "initial_risk_price": 15.06899999999996
+      },
+      {
+        "at_utc": 1742882400,
+        "side": "BUY",
+        "stop_distance": 12.173428571428563,
+        "horizon_minutes": 480,
+        "entry_at": 1742882400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.49999999999998207,
+        "exit_at": 1742901600,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3018.635,
+        "stop": 3005.9345714285714,
+        "target": 3024.9852142857144,
+        "initial_risk_price": 12.700428571428802
+      },
+      {
+        "at_utc": 1742932800,
+        "side": "BUY",
+        "stop_distance": 13.964142857142892,
+        "horizon_minutes": 60,
+        "entry_at": 1742932800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.022200418240001935,
+        "exit_at": 1742936400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 3019.995,
+        "stop": 3005.580857142857,
+        "target": 3027.2020714285713,
+        "initial_risk_price": 14.414142857142906
+      },
+      {
+        "at_utc": 1742950800,
+        "side": "SELL",
+        "stop_distance": 11.1074285714285,
+        "horizon_minutes": 480,
+        "entry_at": 1742950800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742975100,
+        "exit_reason": "SL_TOUCH",
+        "entry": 3017.845,
+        "stop": 3029.5524285714287,
+        "target": 3011.9912857142854,
+        "initial_risk_price": 11.707428571428864
+      },
+      {
+        "at_utc": 1743033600,
+        "side": "BUY",
+        "stop_distance": 11.839428571428666,
+        "horizon_minutes": 480,
+        "entry_at": 1743033600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.5,
+        "exit_at": 1743042720,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3022.002,
+        "stop": 3009.5285714285715,
+        "target": 3028.238714285714,
+        "initial_risk_price": 12.473428571428485
+      },
+      {
+        "at_utc": 1743386400,
+        "side": "BUY",
+        "stop_distance": 19.019571428571453,
+        "horizon_minutes": 480,
+        "entry_at": 1743386400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.49999999999998845,
+        "exit_at": 1743387720,
+        "exit_reason": "TP_TOUCH",
+        "entry": 3095.252,
+        "stop": 3075.5854285714286,
+        "target": 3105.0852857142854,
+        "initial_risk_price": 19.666571428571388
+      }
+    ],
+    "TP_2R": [
+      {
+        "at_utc": 1735891200,
+        "side": "SELL",
+        "stop_distance": 10.471857142857127,
+        "horizon_minutes": 480,
+        "entry_at": 1735891200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.9102152940248829,
+        "exit_at": 1735920000,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2654.045,
+        "stop": 2664.913857142857,
+        "target": 2632.307285714286,
+        "initial_risk_price": 10.868857142856996
+      },
+      {
+        "at_utc": 1736186400,
+        "side": "SELL",
+        "stop_distance": 19.36900000000001,
+        "horizon_minutes": 240,
+        "entry_at": 1736186400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.014691727037841995,
+        "exit_at": 1736200800,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2636.625,
+        "stop": 2656.364,
+        "target": 2597.147,
+        "initial_risk_price": 19.739000000000033
+      },
+      {
+        "at_utc": 1736208000,
+        "side": "SELL",
+        "stop_distance": 17.66842857142865,
+        "horizon_minutes": 480,
+        "entry_at": 1736208000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.3448632679821125,
+        "exit_at": 1736236800,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2634.548,
+        "stop": 2652.633428571429,
+        "target": 2598.3771428571417,
+        "initial_risk_price": 18.08542857142902
+      },
+      {
+        "at_utc": 1736308800,
+        "side": "SELL",
+        "stop_distance": 12.504285714285743,
+        "horizon_minutes": 480,
+        "entry_at": 1736308800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.35578797503012327,
+        "exit_at": 1736337600,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2646.575,
+        "stop": 2659.6192857142855,
+        "target": 2620.4864285714284,
+        "initial_risk_price": 13.044285714285706
+      },
+      {
+        "at_utc": 1736748000,
+        "side": "BUY",
+        "stop_distance": 15.452857142857024,
+        "horizon_minutes": 480,
+        "entry_at": 1736748000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1736770200,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2687.375,
+        "stop": 2671.362142857143,
+        "target": 2719.4007142857135,
+        "initial_risk_price": 16.012857142856774
+      },
+      {
+        "at_utc": 1736830800,
+        "side": "BUY",
+        "stop_distance": 11.74885714285717,
+        "horizon_minutes": 480,
+        "entry_at": 1736830800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.47398548026806364,
+        "exit_at": 1736859600,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2673.985,
+        "stop": 2661.706142857143,
+        "target": 2698.5427142857147,
+        "initial_risk_price": 12.278857142857305
+      },
+      {
+        "at_utc": 1736863200,
+        "side": "SELL",
+        "stop_distance": 10.18828571428581,
+        "horizon_minutes": 480,
+        "entry_at": 1736863200,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1736871540,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2662.649,
+        "stop": 2673.403285714286,
+        "target": 2641.1404285714275,
+        "initial_risk_price": 10.754285714286198
+      },
+      {
+        "at_utc": 1737093600,
+        "side": "SELL",
+        "stop_distance": 8.618857142857125,
+        "horizon_minutes": 480,
+        "entry_at": 1737093600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.6640251591911036,
+        "exit_at": 1737122400,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2711.378,
+        "stop": 2720.553857142857,
+        "target": 2693.0262857142866,
+        "initial_risk_price": 9.175857142856785
+      },
+      {
+        "at_utc": 1737752400,
+        "side": "SELL",
+        "stop_distance": 11.71828571428575,
+        "horizon_minutes": 60,
+        "entry_at": 1737752400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.06629407913197587,
+        "exit_at": 1737756000,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2770.875,
+        "stop": 2783.0932857142857,
+        "target": 2746.4384285714286,
+        "initial_risk_price": 12.218285714285685
+      },
+      {
+        "at_utc": 1738818000,
+        "side": "SELL",
+        "stop_distance": 16.63485714285733,
+        "horizon_minutes": 480,
+        "entry_at": 1738818000,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.19485561355978734,
+        "exit_at": 1738846800,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2868.135,
+        "stop": 2885.4298571428576,
+        "target": 2833.5452857142855,
+        "initial_risk_price": 17.29485714285738
+      },
+      {
+        "at_utc": 1739541600,
+        "side": "SELL",
+        "stop_distance": 11.74385714285732,
+        "horizon_minutes": 480,
+        "entry_at": 1739541600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 2.0,
+        "exit_at": 1739547060,
+        "exit_reason": "TP_TOUCH",
+        "entry": 2920.445,
+        "stop": 2932.6488571428577,
+        "target": 2896.037285714285,
+        "initial_risk_price": 12.203857142857487
+      },
+      {
+        "at_utc": 1739779200,
+        "side": "BUY",
+        "stop_distance": 18.59142857142862,
+        "horizon_minutes": 480,
+        "entry_at": 1739779200,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.19524847755808328,
+        "exit_at": 1739808000,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2902.815,
+        "stop": 2883.813571428572,
+        "target": 2940.8178571428566,
+        "initial_risk_price": 19.001428571428278
+      },
+      {
+        "at_utc": 1739980800,
+        "side": "SELL",
+        "stop_distance": 15.634571428571494,
+        "horizon_minutes": 360,
+        "entry_at": 1739980800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.5283509715782362,
+        "exit_at": 1740002400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2925.555,
+        "stop": 2941.6995714285717,
+        "target": 2893.265857142856,
+        "initial_risk_price": 16.144571428571908
+      },
+      {
+        "at_utc": 1740153600,
+        "side": "SELL",
+        "stop_distance": 19.171142857142904,
+        "horizon_minutes": 360,
+        "entry_at": 1740153600,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.40521550847212046,
+        "exit_at": 1740175200,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2928.485,
+        "stop": 2948.146142857143,
+        "target": 2889.1627142857146,
+        "initial_risk_price": 19.66114285714275
+      },
+      {
+        "at_utc": 1740416400,
+        "side": "BUY",
+        "stop_distance": 18.23857142857144,
+        "horizon_minutes": 300,
+        "entry_at": 1740416400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.47950320024380894,
+        "exit_at": 1740434400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2943.735,
+        "stop": 2924.9864285714284,
+        "target": 2981.2321428571436,
+        "initial_risk_price": 18.748571428571722
+      },
+      {
+        "at_utc": 1740560400,
+        "side": "BUY",
+        "stop_distance": 16.09957142857138,
+        "horizon_minutes": 480,
+        "entry_at": 1740560400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1740578580,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2918.275,
+        "stop": 2901.6954285714287,
+        "target": 2951.434142857143,
+        "initial_risk_price": 16.5795714285714
+      },
+      {
+        "at_utc": 1740596400,
+        "side": "BUY",
+        "stop_distance": 16.845428571428524,
+        "horizon_minutes": 180,
+        "entry_at": 1740596400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.04672512113919982,
+        "exit_at": 1740607200,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2915.215,
+        "stop": 2897.8795714285716,
+        "target": 2949.8858571428573,
+        "initial_risk_price": 17.335428571428565
+      },
+      {
+        "at_utc": 1741154400,
+        "side": "BUY",
+        "stop_distance": 17.27942857142859,
+        "horizon_minutes": 480,
+        "entry_at": 1741154400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741182240,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2919.165,
+        "stop": 2901.2455714285716,
+        "target": 2955.0038571428568,
+        "initial_risk_price": 17.919428571428398
+      },
+      {
+        "at_utc": 1741327200,
+        "side": "BUY",
+        "stop_distance": 15.416428571428566,
+        "horizon_minutes": 480,
+        "entry_at": 1741327200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.2354981847518958,
+        "exit_at": 1741356000,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2909.795,
+        "stop": 2893.8585714285714,
+        "target": 2941.6678571428574,
+        "initial_risk_price": 15.936428571428678
+      },
+      {
+        "at_utc": 1741568400,
+        "side": "SELL",
+        "stop_distance": 18.610571428571284,
+        "horizon_minutes": 480,
+        "entry_at": 1741568400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.819785645472067,
+        "exit_at": 1741597200,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 2913.715,
+        "stop": 2932.6955714285714,
+        "target": 2875.7538571428577,
+        "initial_risk_price": 18.98057142857124
+      },
+      {
+        "at_utc": 1741665600,
+        "side": "SELL",
+        "stop_distance": 17.411428571428587,
+        "horizon_minutes": 480,
+        "entry_at": 1741665600,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741690080,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2896.688,
+        "stop": 2914.7264285714286,
+        "target": 2860.611142857143,
+        "initial_risk_price": 18.03842857142854
+      },
+      {
+        "at_utc": 1741759200,
+        "side": "BUY",
+        "stop_distance": 9.68657142857137,
+        "horizon_minutes": 480,
+        "entry_at": 1741759200,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741785900,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2916.335,
+        "stop": 2906.1084285714287,
+        "target": 2936.7881428571427,
+        "initial_risk_price": 10.226571428571333
+      },
+      {
+        "at_utc": 1741788000,
+        "side": "SELL",
+        "stop_distance": 12.516714285714247,
+        "horizon_minutes": 420,
+        "entry_at": 1741788000,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1741794660,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2915.465,
+        "stop": 2928.4017142857147,
+        "target": 2889.591571428571,
+        "initial_risk_price": 12.936714285714515
+      },
+      {
+        "at_utc": 1741975200,
+        "side": "SELL",
+        "stop_distance": 17.240857142857163,
+        "horizon_minutes": 180,
+        "entry_at": 1741975200,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.04556485960879756,
+        "exit_at": 1741986000,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 2986.455,
+        "stop": 3004.2318571428573,
+        "target": 2950.901285714285,
+        "initial_risk_price": 17.776857142857352
+      },
+      {
+        "at_utc": 1742198400,
+        "side": "SELL",
+        "stop_distance": 10.245714285714323,
+        "horizon_minutes": 480,
+        "entry_at": 1742198400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742204820,
+        "exit_reason": "SL_TOUCH",
+        "entry": 2985.319,
+        "stop": 2996.0407142857143,
+        "target": 2963.875571428571,
+        "initial_risk_price": 10.72171428571437
+      },
+      {
+        "at_utc": 1742374800,
+        "side": "SELL",
+        "stop_distance": 10.314999999999989,
+        "horizon_minutes": 480,
+        "entry_at": 1742374800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742379840,
+        "exit_reason": "SL_TOUCH",
+        "entry": 3024.848,
+        "stop": 3035.7400000000002,
+        "target": 3003.0639999999994,
+        "initial_risk_price": 10.89200000000028
+      },
+      {
+        "at_utc": 1742500800,
+        "side": "BUY",
+        "stop_distance": 15.787428571428595,
+        "horizon_minutes": 60,
+        "entry_at": 1742500800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.006196774136429576,
+        "exit_at": 1742504400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 3044.825,
+        "stop": 3028.687571428571,
+        "target": 3077.099857142857,
+        "initial_risk_price": 16.1374285714287
+      },
+      {
+        "at_utc": 1742522400,
+        "side": "SELL",
+        "stop_distance": 13.166000000000102,
+        "horizon_minutes": 480,
+        "entry_at": 1742522400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.42565683252602676,
+        "exit_at": 1742551200,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 3035.745,
+        "stop": 3049.371,
+        "target": 3008.4929999999995,
+        "initial_risk_price": 13.626000000000204
+      },
+      {
+        "at_utc": 1742774400,
+        "side": "SELL",
+        "stop_distance": 17.833000000000148,
+        "horizon_minutes": 480,
+        "entry_at": 1742774400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.09681493684788119,
+        "exit_at": 1742803200,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 3024.448,
+        "stop": 3042.658,
+        "target": 2988.028,
+        "initial_risk_price": 18.210000000000036
+      },
+      {
+        "at_utc": 1742828400,
+        "side": "SELL",
+        "stop_distance": 14.462000000000055,
+        "horizon_minutes": 360,
+        "entry_at": 1742828400,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.02986263189327887,
+        "exit_at": 1742850000,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 3011.835,
+        "stop": 3026.904,
+        "target": 2981.697,
+        "initial_risk_price": 15.06899999999996
+      },
+      {
+        "at_utc": 1742882400,
+        "side": "BUY",
+        "stop_distance": 12.173428571428563,
+        "horizon_minutes": 480,
+        "entry_at": 1742882400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.7377703789523193,
+        "exit_at": 1742911200,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 3018.635,
+        "stop": 3005.9345714285714,
+        "target": 3044.035857142858,
+        "initial_risk_price": 12.700428571428802
+      },
+      {
+        "at_utc": 1742932800,
+        "side": "BUY",
+        "stop_distance": 13.964142857142892,
+        "horizon_minutes": 60,
+        "entry_at": 1742932800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -0.022200418240001935,
+        "exit_at": 1742936400,
+        "exit_reason": "SESSION_CLOSE",
+        "entry": 3019.995,
+        "stop": 3005.580857142857,
+        "target": 3048.8232857142857,
+        "initial_risk_price": 14.414142857142906
+      },
+      {
+        "at_utc": 1742950800,
+        "side": "SELL",
+        "stop_distance": 11.1074285714285,
+        "horizon_minutes": 480,
+        "entry_at": 1742950800,
+        "status": "RESOLVED_REFERENCE",
+        "r": -1.0,
+        "exit_at": 1742975100,
+        "exit_reason": "SL_TOUCH",
+        "entry": 3017.845,
+        "stop": 3029.5524285714287,
+        "target": 2994.430142857142,
+        "initial_risk_price": 11.707428571428864
+      },
+      {
+        "at_utc": 1743033600,
+        "side": "BUY",
+        "stop_distance": 11.839428571428666,
+        "horizon_minutes": 480,
+        "entry_at": 1743033600,
+        "status": "RESOLVED_REFERENCE",
+        "r": 1.0993769613120692,
+        "exit_at": 1743062400,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 3022.002,
+        "stop": 3009.5285714285715,
+        "target": 3046.948857142857,
+        "initial_risk_price": 12.473428571428485
+      },
+      {
+        "at_utc": 1743386400,
+        "side": "BUY",
+        "stop_distance": 19.019571428571453,
+        "horizon_minutes": 480,
+        "entry_at": 1743386400,
+        "status": "RESOLVED_REFERENCE",
+        "r": 0.9964116048988153,
+        "exit_at": 1743415200,
+        "exit_reason": "TIMEOUT_CLOSE",
+        "entry": 3095.252,
+        "stop": 3075.5854285714286,
+        "target": 3134.5851428571427,
+        "initial_risk_price": 19.666571428571388
+      }
+    ]
+  },
+  "audit": {
+    "source_files": {
+      "bid_2025_01.csv": {
+        "sha256": "4596e50b3fb203e12a9eee24942e0d22db8a2e409b71f9546a1e6ee6f80233a0",
+        "rows": 44640,
+        "first_open_utc": "2025-01-01T00:00:00+00:00",
+        "last_open_utc": "2025-01-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2945
+      },
+      "bid_2025_02.csv": {
+        "sha256": "59c6380fcccc11883f74d09bbc3fc7cddf093d0e8c00e8d6826cf19fe7350e58",
+        "rows": 40320,
+        "first_open_utc": "2025-02-01T00:00:00+00:00",
+        "last_open_utc": "2025-02-28T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "bid_2025_03.csv": {
+        "sha256": "24b0bfbf3baa5d2bd314cb081a78835b182e1bb410d916e47479a780618874cb",
+        "rows": 44640,
+        "first_open_utc": "2025-03-01T00:00:00+00:00",
+        "last_open_utc": "2025-03-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "ask_2025_01.csv": {
+        "sha256": "b8c99a0e1b2f40c0eb8348364ca22b4c81ae395baf43547bec16e7ca41163617",
+        "rows": 44640,
+        "first_open_utc": "2025-01-01T00:00:00+00:00",
+        "last_open_utc": "2025-01-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2945
+      },
+      "ask_2025_02.csv": {
+        "sha256": "7f6c9348a43b99fadd6e8304d9c15108d14a328451b028353d52a7fa6ba0e355",
+        "rows": 40320,
+        "first_open_utc": "2025-02-01T00:00:00+00:00",
+        "last_open_utc": "2025-02-28T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      },
+      "ask_2025_03.csv": {
+        "sha256": "4351c24c8855c0d644cf26d2060befda3d48aaccb3aa5cb51351852ad4a5f455",
+        "rows": 44640,
+        "first_open_utc": "2025-03-01T00:00:00+00:00",
+        "last_open_utc": "2025-03-31T23:59:00+00:00",
+        "gaps": 0,
+        "unobserved_minutes": 0,
+        "gap_examples": [],
+        "longest_identical_flat_minutes": 2940
+      }
+    },
+    "paired_minutes": 86744,
+    "unpaired_minutes": {
+      "bid": 0,
+      "ask": 0
+    },
+    "removed_flat_paired_minutes": 42856
+  },
+  "source_repository": "kevingtlin/Market-Data-Lab",
+  "source_revision": "b60bd71d0e34a42cb962daf688ff252e73f409ca",
+  "clock_audit": {
+    "minutes": {
+      "missing_open": 1636,
+      "missing_closed": 41220,
+      "present_open": 86744
+    },
+    "utc_h4_classes": {
+      "missing_scheduled_open_minutes": 16,
+      "complete_standard_h4": 313,
+      "complete_partial_session_h4": 68,
+      "no_scheduled_open_minutes": 143
+    },
+    "continuity": {
+      "H1": {
+        "strict_longest": 23,
+        "session_hypothesis": {
+          "longest_chain": 415,
+          "closed_gap_carries": 55,
+          "open_gap_resets": 8
+        }
+      },
+      "H4": {
+        "strict_longest": 5,
+        "session_hypothesis": {
+          "longest_chain": 5,
+          "closed_gap_carries": 0,
+          "open_gap_resets": 62
+        }
+      }
+    }
+  },
+  "plan_sha256": "2dc74958e66213c7519db67f54550d20c32d585ee78c91f94f46a855e036ead0",
+  "first_evaluation_in_saved_h1_workflow": true,
+  "historical_period_selected_before_outcomes": true,
+  "independent_holdout_verified": false,
+  "prospective_calendar_period": false,
+  "forecast_calibrated": false,
+  "execution_allowed": false,
+  "adoption_allowed": false,
+  "account_return_pct": null,
+  "account_max_dd_pct": null
+}

@@ -17,5 +17,6 @@ const flush=()=>new Promise(r=>setImmediate(r));
  interval();assert.equal(calls.length,2);assert.equal([...timers.values()][0].ms,5000);
  [...timers.values()][0].fn();await flush();assert.match(get('state').textContent,/ERROR/);assert.equal(get('summary').textContent,'');assert.equal(get('refresh').disabled,false);
  interval();assert.equal(calls.length,3,'Polling recovers after timeout');calls[2].resolve({ok:false,json:async()=>({error:'DEMO unavailable'})});await flush();assert.match(get('state').textContent,/ERROR/);
+ assert.match(get('dataFreshness').textContent,/取得失敗/);
  console.log('PASS: 1s request interval, serialized polling, timeout recovery, failure clearing and simulation label');
 })().catch(e=>{console.error(e.message);process.exit(1)});

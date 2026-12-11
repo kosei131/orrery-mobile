@@ -191,6 +191,11 @@ def _account_summary(account):
     _same(account['initial_equity_usd'], 3000)
     _same(account['balance_change_usd'], _number(account['ending_balance_usd'])-3000)
     _same(account['equity_change_usd'], _number(account['ending_equity_usd'])-3000)
+    returns = {f'{basis}_return_pct': account[f'{basis}_change_usd']/3000*100
+               for basis in ('balance', 'equity')}
+    for key, value in returns.items():
+        if key in account:
+            _same(account[key], value)
     dd = _number(account['max_sampled_equity_drawdown_usd'])
     if dd < 0: raise ValueError('Negative drawdown')
     for key in ('daily_stop_held', 'streak_stop_held'):
@@ -201,7 +206,7 @@ def _account_summary(account):
         decisions[value['status']] += 1
     if account['open_position'] is not None and not isinstance(account['open_position'], dict):
         raise ValueError('Open position representation')
-    return dict(initial_equity_usd=3000, ending_balance_usd=account['ending_balance_usd'],
+    return dict(**returns, initial_equity_usd=3000, ending_balance_usd=account['ending_balance_usd'],
         ending_equity_usd=account['ending_equity_usd'], equity_change_usd=account['equity_change_usd'],
         closed_trade_net_usd=stats['net_pnl_usd'], max_sampled_equity_drawdown_usd=dd,
         closed_trades=stats['trades'], wins=stats['wins'], losses=stats['losses'], breakeven=stats['breakeven'],
