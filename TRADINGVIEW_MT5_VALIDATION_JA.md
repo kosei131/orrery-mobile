@@ -262,3 +262,11 @@ BLOCKED_MISSING_CARRY_EVIDENCE/account=null/gap=nullへ変換する。その他�
 成功1/保留1・再生割合0.5・候補0区間は成功側1件だけ・combined_accounts=nullを検査。
 94件成功。バッチの組合せは模擬で、実履歴や連続口座損益の証明ではない。
 本体・戦略・固定計画変更なし、実データ追加なし、採用保留、HalfTrend/Reversal口座比較未統合。
+
+
+## 片群だけ再生成功した場合の非公開検査（2026-12-12 HST）
+事前課題: LSR02完了後にVHF03がcarry不足で保留となった際、先に完了した片群だけの成績を返さないか。
+実カタログ/足照合と最初の口座再生は既存合成fixtureを使用し、第2群の再生結果だけ費用不足へ模擬。
+accounts=null、paired_metrics/account_activity/candidate_counts未出力、execution_allowed=falseを検査。
+ローカル95件成功。実quoteのcarry不足発生や実損益を証明するものではない。
+本体・固定計画・リスク変更なし。実データ追加なし、HalfTrend/Reversal口座比較未統合、採用保留。

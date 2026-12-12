@@ -648,3 +648,26 @@ class MixedCarryBatchTests(unittest.TestCase):
         self.assertEqual(result['sessions_without_candidates'],1)
         self.assertIsNone(result['sessions'][0]['result']['accounts'])
         self.assertIsNone(result['combined_accounts'])
+
+class PartialArmCarryBlockTests(unittest.TestCase):
+    def test_second_arm_failure_discards_first_arm_account_and_metrics(self):
+        from unittest.mock import patch
+        from orrery_account_coverage_study import replay_continuous_window
+        fixture_case = AlignedAccountTests()
+        self.addCleanup(fixture_case.doCleanups)
+        calls = []
+        def replay(*args, **kwargs):
+            calls.append(True)
+            if len(calls) == 2:
+                return dict(status='BLOCKED_MISSING_CARRY_EVIDENCE', account=None, gap=None)
+            return replay_continuous_window(*args, **kwargs)
+        with patch('orrery_aligned_account_study.replay_continuous_window', side_effect=replay):
+            result = fixture_case.run_comparison()
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(result['status'], 'BLOCKED_MISSING_CARRY_EVIDENCE')
+        self.assertTrue(result['alignment']['aligned'])
+        self.assertIsNone(result['accounts'])
+        self.assertNotIn('paired_metrics', result)
+        self.assertNotIn('account_activity', result)
+        self.assertNotIn('candidate_counts', result)
+        self.assertFalse(result['execution_allowed'])
