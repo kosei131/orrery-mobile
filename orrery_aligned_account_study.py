@@ -121,7 +121,7 @@ def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
             cost_source=cost_source, slippage=slippage,
             cancellations=[e for e in compiled['cancellations'] if e['id'] in ids])
         if replay['account'] is None:
-            return dict(result, status=replay['status'], gap=replay['gap'])
+            return dict(result, status=replay['status'], gap=replay['gap'], blocked_arm=name)
         decisions = replay['account']['decisions']
         decision_ids = [d['id'] for d in decisions]
         if (len(decision_ids) != len(ids) or set(decision_ids) != ids

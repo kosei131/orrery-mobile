@@ -665,6 +665,7 @@ class PartialArmCarryBlockTests(unittest.TestCase):
             result = fixture_case.run_comparison()
         self.assertEqual(len(calls), 2)
         self.assertEqual(result['status'], 'BLOCKED_MISSING_CARRY_EVIDENCE')
+        self.assertEqual(result['blocked_arm'], 'VHF03')
         self.assertTrue(result['alignment']['aligned'])
         self.assertIsNone(result['accounts'])
         self.assertNotIn('paired_metrics', result)
