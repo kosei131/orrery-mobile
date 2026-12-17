@@ -270,3 +270,6 @@ BLOCKED_MISSING_CARRY_EVIDENCE/account=null/gap=nullへ変換する。その他�
 accounts=null、paired_metrics/account_activity/candidate_counts未出力、execution_allowed=falseを検査。
 ローカル95件成功。実quoteのcarry不足発生や実損益を証明するものではない。
 本体・固定計画・リスク変更なし。実データ追加なし、HalfTrend/Reversal口座比較未統合、採用保留。
+
+理由別の保留時間は `blocked_seconds_by_status` に秒単位で記録する。
+区間の長さが異なる場合も、データ欠損や費用資料不足で評価できない時間を把握できる。

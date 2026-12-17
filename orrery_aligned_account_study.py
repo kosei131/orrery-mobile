@@ -212,7 +212,12 @@ def compare_sessions(sessions, settings, **account_inputs):
     declared_seconds = sum(row['end_s'] - row['start_s'] for row in rows)
     replayed_seconds = sum(row['end_s'] - row['start_s'] for row in rows
                            if row['result']['accounts'] is not None)
+    blocked_seconds_by_status = Counter()
+    for row in rows:
+        if row['result']['accounts'] is None:
+            blocked_seconds_by_status[row['result']['status']] += row['end_s'] - row['start_s']
     return dict(sessions=rows, completed_sessions=completed,
+                blocked_seconds_by_status=dict(blocked_seconds_by_status),
                 declared_session_seconds=declared_seconds,
                 replayed_session_seconds=replayed_seconds,
                 blocked_session_seconds=declared_seconds - replayed_seconds,

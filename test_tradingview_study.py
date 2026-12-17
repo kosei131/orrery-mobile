@@ -621,6 +621,8 @@ class CarryBlockedSessionContinuationTests(unittest.TestCase):
         self.assertEqual(result['blocked_sessions'], 2)
         self.assertEqual(result['blocked_by_status'], {
             'BLOCKED_MISSING_CARRY_EVIDENCE': 1, 'BLOCKED_BAR_QUOTE_ALIGNMENT': 1})
+        self.assertEqual(result['blocked_seconds_by_status'], {
+            'BLOCKED_MISSING_CARRY_EVIDENCE': 14400, 'BLOCKED_BAR_QUOTE_ALIGNMENT': 14400})
         self.assertEqual(result['blocked_session_seconds'], 28800)
         self.assertEqual(result['sessions_without_candidates'], 0)
         self.assertIsNone(result['combined_accounts'])
