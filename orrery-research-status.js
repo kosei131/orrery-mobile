@@ -26,6 +26,12 @@
       const section = document.createElement('section'), title = document.createElement('h2'), list = document.createElement('dl');
       title.textContent = mode === 'CONFIRMATION' ? '確認直後の候補 · 独立$3,000口座' : 'リテスト待ち · 独立$3,000口座';
       row(list, '確定取引の純損益', money(a.closed_trade_net_usd));
+      for (const [label, value] of [
+        ['確定残高の収益率', a.balance_return_pct],
+        ['評価額の収益率（未決済を含む）', a.equity_return_pct],
+      ]) {
+        row(list, label, Number.isFinite(value) ? value.toFixed(2) + '%' : '未取得');
+      }
       row(list, '評価額の変化（未決済を含む）', money(a.equity_change_usd));
       row(list, '最大DD（観測時点）', money(a.max_sampled_equity_drawdown_usd));
       row(list, '確定取引数', a.closed_trades);
