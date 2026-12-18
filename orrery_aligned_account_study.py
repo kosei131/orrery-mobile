@@ -279,11 +279,16 @@ def holdout_data_sha256(sessions):
 
 
 def account_pipeline_sha256():
-    """Fingerprint account pipeline and execution risk files, not all dependencies."""
+    """Fingerprint repository modules used by the aligned account replay."""
     root = Path(__file__).resolve().parent
     names = ('orrery_aligned_account_study.py', 'orrery_tradingview_study.py',
              'orrery_bar_quote_alignment.py', 'orrery_account_coverage_study.py',
-             'lsr03_account_replay.py', 'lsr04_broker_sizing.py', 'lsr04_account_gate.py')
+             'lsr02.py', 'lsr02_regime.py', 'lsr02_replay.py', 'lsr02_risk_plan.py',
+             'lsr02_sequence.py', 'lsr02_structure.py',
+             'lsr03_account_replay.py', 'lsr03_account_study.py', 'lsr03_adapter.py',
+             'lsr03_tick_study.py', 'lsr03_vhf.py',
+             'lsr04_account_gate.py', 'lsr04_broker_sizing.py', 'lsr04_tick_archive.py',
+             'lsr04_tick_catalog.py', 'lsr04_tick_fills.py', 'lsr04_tick_quality.py')
     return sha256(_encode({name: sha256((root / name).read_bytes()).hexdigest()
                            for name in names})).hexdigest()
 

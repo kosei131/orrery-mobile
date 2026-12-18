@@ -472,12 +472,14 @@ class XauPipelinePinTests(unittest.TestCase):
             compare_xauusd_holdout(sessions, settings, expected_pipeline_sha256='changed', **inputs)
 
 class AccountEnginePinTests(unittest.TestCase):
-    def test_execution_and_risk_file_changes_alter_pipeline_pin(self):
+    def test_research_dependency_changes_alter_pipeline_pin(self):
         from unittest.mock import patch
         from orrery_aligned_account_study import account_pipeline_sha256
         original = Path.read_bytes
         baseline = account_pipeline_sha256()
-        for name in ('lsr03_account_replay.py', 'lsr04_broker_sizing.py', 'lsr04_account_gate.py'):
+        for name in ('lsr03_account_replay.py', 'lsr04_broker_sizing.py', 'lsr04_account_gate.py',
+                     'lsr02_replay.py', 'lsr02_structure.py', 'lsr03_vhf.py',
+                     'lsr04_tick_catalog.py', 'lsr04_tick_quality.py', 'lsr04_tick_fills.py'):
             def changed(path):
                 raw = original(path)
                 return raw + b'\n# synthetic mutation\n' if path.name == name else raw
