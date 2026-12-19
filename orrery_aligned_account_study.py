@@ -82,7 +82,8 @@ def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
         return dict(result, status='BLOCKED_CATALOG_CONTRACT_MISMATCH')
     start, end = loaded['start_msc'], loaded['end_msc']
     if start % 1000 or end % 1000:
-        raise ValueError('Whole-second catalog boundaries required')
+        return dict(result, status='BLOCKED_CATALOG_SUBSECOND_BOUNDARY',
+                    actual_start_msc=start, actual_end_msc=end)
     if expected_start_s is not None and start != expected_start_s * 1000:
         return dict(result, status='BLOCKED_CATALOG_START_MISMATCH',
                     actual_start_s=start // 1000)

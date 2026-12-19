@@ -187,6 +187,21 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['actual_start_s'], 14400)
         self.assertIsNone(result['accounts'])
 
+    def test_fractional_catalog_start_blocks_without_rounding(self):
+        from unittest.mock import patch
+        from lsr03_tick_study import load_catalog_ticks
+
+        def load_fractional_start(*args, **kwargs):
+            loaded = load_catalog_ticks(*args, **kwargs)
+            return dict(loaded, start_msc=loaded['start_msc'] + 1)
+
+        with patch('orrery_aligned_account_study.load_catalog_ticks',
+                   side_effect=load_fractional_start):
+            result = self.run_comparison(expected_start=14400)
+        self.assertEqual(result['status'], 'BLOCKED_CATALOG_SUBSECOND_BOUNDARY')
+        self.assertEqual(result['actual_start_msc'], 14400001)
+        self.assertIsNone(result['accounts'])
+
     def test_session_batch_retains_missing_and_does_not_combine_accounts(self):
         from unittest.mock import patch
         from orrery_aligned_account_study import compare_sessions
