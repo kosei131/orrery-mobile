@@ -22,7 +22,7 @@ def _number(cell):
     if not isinstance(cell,str) or not 0<len(cell)<=100 or cell!=cell.strip():raise ValueError('Bounded decimal cell required')
     try:v=Decimal(cell)
     except InvalidOperation:raise ValueError('Invalid decimal') from None
-    if not v.is_finite() or abs(v)>Decimal('1e12'):raise ValueError('Invalid numeric range')
+    if not v.is_finite() or v.copy_abs()>Decimal('1e12'):raise ValueError('Invalid numeric range')
     return v
 
 
