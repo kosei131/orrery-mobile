@@ -181,6 +181,20 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['crossing_frames'], ['H4', 'M15', 'M5'])
         self.assertIsNone(result['accounts'])
 
+    def test_other_symbol_catalog_is_blocked_before_alignment(self):
+        from unittest.mock import patch
+        from lsr03_tick_study import load_catalog_ticks
+
+        def load_other_symbol(*args, **kwargs):
+            return dict(load_catalog_ticks(*args, **kwargs), symbol='USDJPY')
+
+        with patch('orrery_aligned_account_study.load_catalog_ticks',
+                   side_effect=load_other_symbol):
+            result = self.run_comparison()
+        self.assertEqual(result['status'], 'BLOCKED_CATALOG_SYMBOL_MISMATCH')
+        self.assertEqual(result['catalog_symbol'], 'USDJPY')
+        self.assertIsNone(result['accounts'])
+
     def test_catalog_start_must_match_declared_session(self):
         result = self.run_comparison(expected_start=0)
         self.assertEqual(result['status'], 'BLOCKED_CATALOG_START_MISMATCH')

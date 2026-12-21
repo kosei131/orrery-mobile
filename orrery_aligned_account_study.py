@@ -77,6 +77,9 @@ def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
                     catalog_error=type(error).__name__)
     if loaded['blocked']:
         return dict(result, status='BLOCKED_GLOBAL_TICK_QUALITY', tick_audit=loaded['audit'])
+    if loaded['symbol'] != settings['symbol']:
+        return dict(result, status='BLOCKED_CATALOG_SYMBOL_MISMATCH',
+                    catalog_symbol=loaded['symbol'])
     if (expected_contract_size is not None
             and loaded['audit']['broker_spec']['trade_contract_size'] != expected_contract_size):
         return dict(result, status='BLOCKED_CATALOG_CONTRACT_MISMATCH')
