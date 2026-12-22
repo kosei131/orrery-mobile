@@ -125,7 +125,7 @@ class StudyTests(unittest.TestCase):
 
 
 class AlignedAccountTests(unittest.TestCase):
-    def run_comparison(self, *, h4_high=100, quote_start=14400, expected_start=None, expected_size=None, bad_pin=False):
+    def run_comparison(self, *, h4_high=100, quote_start=14400, expected_start=None, expected_size=None, bad_pin=False, price_basis="BID"):
         from orrery_aligned_account_study import compare
 
         catalog = fixture.fixtures.StudyTests()
@@ -135,7 +135,7 @@ class AlignedAccountTests(unittest.TestCase):
         catalog.build([catalog.q(at * 1000, 100, 100.1)
                        for at in range(catalog.start, catalog.end, 60)])
         settings = dict(symbol='XAUUSD', data_source='SYNTHETIC_STUDY',
-                        chart_type='STANDARD', price_basis='BID',
+                        chart_type='STANDARD', price_basis=price_basis,
                         time_format='UNIX_SECONDS', as_of_s=catalog.end,
                         column_map={key: key for key in ('time','open','high','low','close')},
                         strategy=dict(buffer=.1,target_r=2,period=2,min_vhf=0,
@@ -180,6 +180,18 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['status'], 'BLOCKED_BAR_CROSSES_SESSION_START')
         self.assertEqual(result['crossing_frames'], ['H4', 'M15', 'M5'])
         self.assertIsNone(result['accounts'])
+
+    def test_unsupported_price_basis_blocks_before_catalog_load(self):
+        from unittest.mock import patch
+
+        for basis in ('LAST', 'UNKNOWN'):
+            with self.subTest(basis=basis), patch(
+                    'orrery_aligned_account_study.load_catalog_ticks') as loader:
+                result = self.run_comparison(price_basis=basis)
+                loader.assert_not_called()
+                self.assertEqual(result['status'], 'BLOCKED_UNSUPPORTED_PRICE_BASIS')
+                self.assertEqual(result['price_basis'], basis)
+                self.assertIsNone(result['accounts'])
 
     def test_other_symbol_catalog_is_blocked_before_alignment(self):
         from unittest.mock import patch

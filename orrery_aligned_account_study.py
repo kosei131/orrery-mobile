@@ -68,6 +68,10 @@ def compare(raw_csvs, settings, *, path, expected_catalog_sha256, max_gap_msc,
     if compiled is None:
         return dict(result, status=report['status'])
 
+    if settings['price_basis'] not in ('BID', 'ASK', 'MID'):
+        return dict(result, status='BLOCKED_UNSUPPORTED_PRICE_BASIS',
+                    price_basis=settings['price_basis'])
+
     try:
         loaded = load_catalog_ticks(path, expected_catalog_sha256=expected_catalog_sha256,
                                     bar_source=settings['data_source'], as_of=settings['as_of_s'],
