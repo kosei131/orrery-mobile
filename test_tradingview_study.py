@@ -22,6 +22,13 @@ class StudyTests(unittest.TestCase):
         self.settings=dict(symbol='XAUUSD',data_source='SYNTHETIC_STUDY',chart_type='STANDARD',price_basis='UNKNOWN',
             time_format='UNIX_SECONDS',column_map={k:k for k in ('time','open','high','low','close')},as_of_s=f.end,
             strategy=dict(buffer=.1,target_r=2,period=2,min_vhf=0,left=1,right=1,lifetime=6000))
+    def test_invalid_ohlc_is_rejected_before_float_rounding(self):
+        from orrery_tradingview_study import normalize
+
+        raw = b'time,open,high,low,close\n0,100.00000000000000001,100,99,100\n'
+        with self.assertRaisesRegex(ValueError, 'Invalid OHLC'):
+            normalize(raw, timeframe='M5', settings=self.settings)
+
     def test_out_of_range_csv_blocks_only_its_session_before_catalog_access(self):
         from unittest.mock import patch
         from orrery_aligned_account_study import compare_sessions

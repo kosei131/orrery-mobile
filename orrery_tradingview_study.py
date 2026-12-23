@@ -55,8 +55,10 @@ def normalize(raw, *, timeframe, settings):
             at=int(stamp)
         if at<0 or at>asof or (previous is not None and (at<=previous or (at-previous)%interval)):
             raise ValueError('Future, unordered or inconsistent timeframe clocks')
-        prices={k:float(_number(row[k])) for k in ('open','high','low','close')}
+        prices = {key: _number(row[key]) for key in ('open', 'high', 'low', 'close')}
         if not 0<prices['low']<=min(prices['open'],prices['close'])<=max(prices['open'],prices['close'])<=prices['high']:
+            raise ValueError('Invalid OHLC')
+        if float(prices['low']) == 0:
             raise ValueError('Invalid OHLC')
         prior=previous
         previous=at
@@ -65,7 +67,9 @@ def normalize(raw, *, timeframe, settings):
             gaps.append(dict(after_open=prior,before_open=at,missing_grid_bars=(at-prior)//interval-1))
             segments.append(segment_rows);segment_rows=0
         segment_rows+=1
-        bars.append(dict(close_time=at+interval,**prices))
+        # Retain the float interface for the strategy engine after validating source precision.
+        bars.append(dict(close_time=at + interval,
+                         **{key: float(value) for key, value in prices.items()}))
     if not bars:raise ValueError('Confirmed history required')
     segments.append(segment_rows)
     return bars,dict(raw_sha256=sha256(raw).hexdigest(),confirmed_rows=len(bars),
