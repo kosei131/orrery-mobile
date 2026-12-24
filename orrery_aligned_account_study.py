@@ -42,7 +42,9 @@ def paired_account_metrics(accounts):
     delta = {key: (arms['VHF03'][key] - arms['LSR02'][key]
                    if comparable and all(arms[name][key] is not None for name in arms) else None)
              for key in keys}
+    closed_trade_count_delta = arms['VHF03']['closed_trades'] - arms['LSR02']['closed_trades']
     return dict(arms=arms, vhf_minus_lsr02=delta,
+                closed_trade_count_delta=closed_trade_count_delta,
                 settled_comparison_available=comparable,
                 selection_effect_causal=False, market_edge_verified=False,
                 strategy_adopted=False, execution_allowed=False)

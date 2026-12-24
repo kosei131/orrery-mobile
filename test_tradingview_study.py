@@ -607,6 +607,7 @@ class PairedAccountMetricTests(unittest.TestCase):
         for state in ('empty', 'open'):
             with self.subTest(state=state):
                 result = paired_account_metrics(dict(LSR02=self.account('loss'), VHF03=self.account(state)))
+                self.assertEqual(result['closed_trade_count_delta'], -1)
                 self.assertFalse(result['settled_comparison_available'])
                 self.assertIsNone(result['arms']['VHF03']['settled_net_return_fraction'])
                 self.assertTrue(all(value is None for value in result['vhf_minus_lsr02'].values()))
