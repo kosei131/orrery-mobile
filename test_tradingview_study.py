@@ -266,6 +266,19 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['sessions'][0]['result']['status'], 'BLOCKED_MISSING_SESSION_INPUT')
         self.assertIsNone(result['combined_accounts'])
 
+    def test_missing_inputs_report_duration_per_input(self):
+        from orrery_aligned_account_study import compare_sessions
+
+        first = dict(start_s=0, end_s=14400, raw_csvs=dict(M5=b'available'),
+                     path=None, catalog_sha256=None)
+        second = dict(start_s=14400, end_s=43200,
+                      raw_csvs=dict(H4=b'available', M5=b'available'),
+                      path='catalog', catalog_sha256='digest')
+        result = compare_sessions([first, second], {})
+        self.assertEqual(result['missing_session_seconds_by_input'], {
+            'H4': 14400, 'M15': 43200, 'path': 14400, 'catalog_sha256': 14400})
+        self.assertEqual(result['blocked_session_seconds'], 43200)
+
     def test_session_batch_rejects_overlap(self):
         from orrery_aligned_account_study import compare_sessions
 

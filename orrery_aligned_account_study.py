@@ -223,11 +223,16 @@ def compare_sessions(sessions, settings, **account_inputs):
     replayed_seconds = sum(row['end_s'] - row['start_s'] for row in rows
                            if row['result']['accounts'] is not None)
     blocked_seconds_by_status = Counter()
+    missing_seconds_by_input = Counter()
     for row in rows:
         if row['result']['accounts'] is None:
-            blocked_seconds_by_status[row['result']['status']] += row['end_s'] - row['start_s']
+            duration = row['end_s'] - row['start_s']
+            blocked_seconds_by_status[row['result']['status']] += duration
+            for input_name in row['result'].get('missing_inputs', ()):
+                missing_seconds_by_input[input_name] += duration
     return dict(sessions=rows, completed_sessions=completed,
                 blocked_seconds_by_status=dict(blocked_seconds_by_status),
+                missing_session_seconds_by_input=dict(missing_seconds_by_input),
                 declared_session_seconds=declared_seconds,
                 replayed_session_seconds=replayed_seconds,
                 blocked_session_seconds=declared_seconds - replayed_seconds,
