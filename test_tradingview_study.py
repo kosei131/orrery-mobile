@@ -279,6 +279,17 @@ class AlignedAccountTests(unittest.TestCase):
             'H4': 14400, 'M15': 43200, 'path': 14400, 'catalog_sha256': 14400})
         self.assertEqual(result['blocked_session_seconds'], 43200)
 
+    def test_undeclared_gap_is_distinct_from_blocked_session_time(self):
+        from orrery_aligned_account_study import compare_sessions
+
+        first = dict(start_s=0, end_s=14400, raw_csvs=None,
+                     path=None, catalog_sha256=None)
+        second = dict(first, start_s=28800, end_s=57600)
+        result = compare_sessions([first, second], {})
+        self.assertEqual(result['session_calendar_span_seconds'], 57600)
+        self.assertEqual(result['undeclared_between_sessions_seconds'], 14400)
+        self.assertEqual(result['blocked_session_seconds'], 43200)
+
     def test_session_batch_rejects_overlap(self):
         from orrery_aligned_account_study import compare_sessions
 

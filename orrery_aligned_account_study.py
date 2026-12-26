@@ -220,6 +220,7 @@ def compare_sessions(sessions, settings, **account_inputs):
         sessions_without_candidates += all(count == 0 for count in counts.values())
         zero_candidate_arms.update(empty)
     declared_seconds = sum(row['end_s'] - row['start_s'] for row in rows)
+    calendar_span_seconds = rows[-1]['end_s'] - rows[0]['start_s']
     replayed_seconds = sum(row['end_s'] - row['start_s'] for row in rows
                            if row['result']['accounts'] is not None)
     blocked_seconds_by_status = Counter()
@@ -234,6 +235,8 @@ def compare_sessions(sessions, settings, **account_inputs):
                 blocked_seconds_by_status=dict(blocked_seconds_by_status),
                 missing_session_seconds_by_input=dict(missing_seconds_by_input),
                 declared_session_seconds=declared_seconds,
+                session_calendar_span_seconds=calendar_span_seconds,
+                undeclared_between_sessions_seconds=calendar_span_seconds - declared_seconds,
                 replayed_session_seconds=replayed_seconds,
                 blocked_session_seconds=declared_seconds - replayed_seconds,
                 replayed_session_fraction=replayed_seconds / declared_seconds,
