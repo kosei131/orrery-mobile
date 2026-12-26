@@ -1,0 +1,36 @@
+{
+  "source_repository": "kevingtlin/Market-Data-Lab",
+  "source_revision": "b60bd71d0e34a42cb962daf688ff252e73f409ca",
+  "files": {
+    "bid_2025_01.csv": {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2025_01.csv",
+      "git_blob_sha": "f0211e901b6f8b26996ba1a48aeba73f599bd5fe",
+      "bytes": 2231746
+    },
+    "bid_2025_02.csv": {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2025_02.csv",
+      "git_blob_sha": "e3beb3def6e2502975046d07f43db777604110b2",
+      "bytes": 2015844
+    },
+    "bid_2025_03.csv": {
+      "path": "xauusd/bid/m1/xauusd_bid_m1_2025_03.csv",
+      "git_blob_sha": "fefe437f1f5b7565ca3cf10c10c60a63edf527ef",
+      "bytes": 2231490
+    },
+    "ask_2025_01.csv": {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2025_01.csv",
+      "git_blob_sha": "0c4259264dc500f708afb8d4d1e6957784905828",
+      "bytes": 2231840
+    },
+    "ask_2025_02.csv": {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2025_02.csv",
+      "git_blob_sha": "7f79e223bd3aa7eced38c40ce4878894cfb63b52",
+      "bytes": 2015501
+    },
+    "ask_2025_03.csv": {
+      "path": "xauusd/ask/m1/xauusd_ask_m1_2025_03.csv",
+      "git_blob_sha": "722fb80a08dbd2dd752fd4db98143d3584dbec52",
+      "bytes": 2231659
+    }
+  }
+}

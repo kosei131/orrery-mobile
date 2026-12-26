@@ -28,7 +28,9 @@ class HistoryTests(unittest.TestCase):
         self.assertTrue(all(c['indicators']['atr'] is not None for c in result['analysis']['charts']))
         with patch.object(dashboard,'HISTORY_SNAPSHOT',result),patch.object(dashboard,'mt5') as mt5:
             display=dashboard.snapshot()
-            self.assertEqual({k:v for k,v in display.items() if k!='prospective_readiness'},result)
+            self.assertEqual({k:v for k,v in display.items() if k not in ('prospective_readiness','data_freshness')},result)
+            self.assertTrue(all(c['status']=='OFFLINE_ARCHIVE' for c in display['data_freshness']['charts']))
+            self.assertFalse(display['data_freshness']['live_market_verified'])
             self.assertFalse(display['prospective_readiness']['data_acquired'])
             self.assertIsNone(display['prospective_readiness']['prospective_candidates'])
             mt5.initialize.assert_not_called()
