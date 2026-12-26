@@ -3,6 +3,7 @@ No inferred ticks, TradingView login, Pine strategy equivalence or live orders.
 """
 import argparse
 import csv
+import re
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from hashlib import sha256
@@ -21,7 +22,7 @@ def _number(cell):
     if not isinstance(cell,str) or not 0<len(cell)<=100 or cell!=cell.strip():raise ValueError('Bounded decimal cell required')
     try:v=Decimal(cell)
     except InvalidOperation:raise ValueError('Invalid decimal') from None
-    if not v.is_finite() or abs(v)>Decimal('1e12'):raise ValueError('Invalid numeric range')
+    if not v.is_finite() or v.copy_abs()>Decimal('1e12'):raise ValueError('Invalid numeric range')
     return v
 
 
@@ -44,13 +45,20 @@ def normalize(raw, *, timeframe, settings):
             if n!=n.to_integral_value():raise ValueError('Whole UTC seconds required')
             at=int(n)
         else:
+            # datetime can silently discard sub-microsecond or zero-second offset fractions.
+            if any(int(part) for part in re.findall(r'[.,](\d+)', row['time'])):
+                raise ValueError('Whole UTC seconds required')
             t=datetime.fromisoformat(row['time'].replace('Z','+00:00'))
             if t.tzinfo is None or t.microsecond:raise ValueError('Explicit timezone and whole seconds required')
-            at=int(t.timestamp())
+            stamp=t.timestamp()
+            if not stamp.is_integer():raise ValueError('Whole UTC seconds required')
+            at=int(stamp)
         if at<0 or at>asof or (previous is not None and (at<=previous or (at-previous)%interval)):
             raise ValueError('Future, unordered or inconsistent timeframe clocks')
-        prices={k:float(_number(row[k])) for k in ('open','high','low','close')}
+        prices = {key: _number(row[key]) for key in ('open', 'high', 'low', 'close')}
         if not 0<prices['low']<=min(prices['open'],prices['close'])<=max(prices['open'],prices['close'])<=prices['high']:
+            raise ValueError('Invalid OHLC')
+        if float(prices['low']) == 0:
             raise ValueError('Invalid OHLC')
         prior=previous
         previous=at
@@ -59,7 +67,9 @@ def normalize(raw, *, timeframe, settings):
             gaps.append(dict(after_open=prior,before_open=at,missing_grid_bars=(at-prior)//interval-1))
             segments.append(segment_rows);segment_rows=0
         segment_rows+=1
-        bars.append(dict(close_time=at+interval,**prices))
+        # Retain the float interface for the strategy engine after validating source precision.
+        bars.append(dict(close_time=at + interval,
+                         **{key: float(value) for key, value in prices.items()}))
     if not bars:raise ValueError('Confirmed history required')
     segments.append(segment_rows)
     return bars,dict(raw_sha256=sha256(raw).hexdigest(),confirmed_rows=len(bars),
