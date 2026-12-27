@@ -231,10 +231,17 @@ def compare_sessions(sessions, settings, **account_inputs):
             blocked_seconds_by_status[row['result']['status']] += duration
             for input_name in row['result'].get('missing_inputs', ()):
                 missing_seconds_by_input[input_name] += duration
+    risk_day_boundary_s = 10 * 3600
+    same_risk_day_starts = [
+        current['start_s'] for previous, current in zip(rows, rows[1:])
+        if (previous['end_s'] - 1 - risk_day_boundary_s) // 86400
+        == (current['start_s'] - risk_day_boundary_s) // 86400
+    ]
     return dict(sessions=rows, completed_sessions=completed,
                 blocked_seconds_by_status=dict(blocked_seconds_by_status),
                 missing_session_seconds_by_input=dict(missing_seconds_by_input),
                 declared_session_seconds=declared_seconds,
+                same_risk_day_session_starts_s=same_risk_day_starts,
                 session_calendar_span_seconds=calendar_span_seconds,
                 undeclared_between_sessions_seconds=calendar_span_seconds - declared_seconds,
                 replayed_session_seconds=replayed_seconds,

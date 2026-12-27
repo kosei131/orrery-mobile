@@ -290,6 +290,15 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['undeclared_between_sessions_seconds'], 14400)
         self.assertEqual(result['blocked_session_seconds'], 43200)
 
+    def test_session_report_flags_splits_within_the_same_risk_day(self):
+        from orrery_aligned_account_study import compare_sessions
+
+        windows = [(0, 18000), (21600, 36000), (36000, 50400)]
+        sessions = [dict(start_s=start, end_s=end, raw_csvs=None,
+                         path=None, catalog_sha256=None) for start, end in windows]
+        result = compare_sessions(sessions, {})
+        self.assertEqual(result['same_risk_day_session_starts_s'], [21600])
+
     def test_session_batch_rejects_overlap(self):
         from orrery_aligned_account_study import compare_sessions
 
