@@ -178,7 +178,10 @@ class AlignedAccountTests(unittest.TestCase):
     def test_wrong_h4_blocks_both_accounts(self):
         result = self.run_comparison(h4_high=101)
         self.assertEqual(result['status'], 'BLOCKED_BAR_QUOTE_ALIGNMENT')
-        self.assertEqual(result['alignment']['frames']['H4']['mismatched_bars'], 1)
+        audit = result['alignment']['frames']['H4']
+        self.assertEqual(audit['mismatched_bars'], 1)
+        self.assertEqual(audit['first_mismatch_close_s'], 28800)
+        self.assertEqual(audit['first_mismatch_fields'], ['high'])
         self.assertIsNone(result['accounts'])
 
     def test_partial_first_bar_is_not_verified_context(self):

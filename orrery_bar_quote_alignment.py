@@ -63,14 +63,22 @@ def audit_session(raw_csvs, settings, quotes, *, start_s, end_s, max_gap_msc,
         first_gap = (previous, end_s * 1000)
     results = {}
     for frame, (_, expected, reference, observed, digest) in frames.items():
-        mismatch = sum(
-            any(abs(value - Decimal(str(reference[close][key]))) > tolerance
-                for key, value in zip(FIELDS, observed[close]))
-            for close in reference.keys() & observed.keys()
-        )
+        mismatch_count = 0
+        first_mismatch_close = None
+        first_mismatch_fields = []
+        for close in reference.keys() & observed.keys():
+            fields = [key for key, value in zip(FIELDS, observed[close])
+                      if abs(value - Decimal(str(reference[close][key]))) > tolerance]
+            if fields:
+                mismatch_count += 1
+                if first_mismatch_close is None or close < first_mismatch_close:
+                    first_mismatch_close = close
+                    first_mismatch_fields = fields
         results[frame] = dict(expected=len(expected), missing_bars=len(expected)-len(reference),
                               missing_quote_bars=len(expected)-len(observed),
-                              mismatched_bars=mismatch, raw_sha256=digest)
+                              mismatched_bars=mismatch_count, raw_sha256=digest,
+                              first_mismatch_close_s=first_mismatch_close,
+                              first_mismatch_fields=first_mismatch_fields)
     aligned = first_gap is None and all(
         row['expected'] and not (row['missing_bars'] or row['missing_quote_bars']
                                  or row['mismatched_bars']) for row in results.values())
