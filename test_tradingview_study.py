@@ -175,6 +175,12 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual([row['initial_equity_usd'] for row in result['accounts'].values()],
                          [3000, 3000])
 
+    def test_zero_tolerance_compares_original_csv_precision(self):
+        result = self.run_comparison(h4_high='100.00000000000000001')
+        self.assertEqual(result['status'], 'BLOCKED_BAR_QUOTE_ALIGNMENT')
+        self.assertEqual(result['alignment']['frames']['H4']['first_mismatch_fields'], ['high'])
+        self.assertIsNone(result['accounts'])
+
     def test_wrong_h4_blocks_both_accounts(self):
         result = self.run_comparison(h4_high=101)
         self.assertEqual(result['status'], 'BLOCKED_BAR_QUOTE_ALIGNMENT')

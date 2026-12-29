@@ -26,7 +26,7 @@ def _number(cell):
     return v
 
 
-def normalize(raw, *, timeframe, settings):
+def normalize(raw, *, timeframe, settings, decimal_prices=False):
     if not isinstance(raw,bytes) or len(raw)>32*1024*1024:raise ValueError('Bounded CSV bytes required')
     interval=INTERVALS[timeframe];columns=settings['column_map'];asof=settings['as_of_s']
     reader=csv.reader(StringIO(raw.decode('utf-8-sig'),newline=''),strict=True)
@@ -68,8 +68,9 @@ def normalize(raw, *, timeframe, settings):
             segments.append(segment_rows);segment_rows=0
         segment_rows+=1
         # Retain the float interface for the strategy engine after validating source precision.
-        bars.append(dict(close_time=at + interval,
-                         **{key: float(value) for key, value in prices.items()}))
+        if not decimal_prices:
+            prices = {key: float(value) for key, value in prices.items()}
+        bars.append(dict(close_time=at + interval, **prices))
     if not bars:raise ValueError('Confirmed history required')
     segments.append(segment_rows)
     return bars,dict(raw_sha256=sha256(raw).hexdigest(),confirmed_rows=len(bars),

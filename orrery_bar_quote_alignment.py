@@ -29,7 +29,8 @@ def audit_session(raw_csvs, settings, quotes, *, start_s, end_s, max_gap_msc,
 
     frames = {}
     for frame, seconds in INTERVALS.items():
-        bars, provenance = normalize(raw_csvs[frame], timeframe=frame, settings=settings)
+        bars, provenance = normalize(raw_csvs[frame], timeframe=frame, settings=settings,
+                                     decimal_prices=True)
         # Use the exported grid phase, including when the first in-session bar is missing.
         first = start_s + (provenance['first_open_s'] - start_s) % seconds
         expected = range(first + seconds, end_s + 1, seconds)
@@ -68,7 +69,7 @@ def audit_session(raw_csvs, settings, quotes, *, start_s, end_s, max_gap_msc,
         first_mismatch_fields = []
         for close in reference.keys() & observed.keys():
             fields = [key for key, value in zip(FIELDS, observed[close])
-                      if abs(value - Decimal(str(reference[close][key]))) > tolerance]
+                      if abs(value - reference[close][key]) > tolerance]
             if fields:
                 mismatch_count += 1
                 if first_mismatch_close is None or close < first_mismatch_close:
