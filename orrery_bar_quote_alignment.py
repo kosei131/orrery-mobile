@@ -78,6 +78,10 @@ def audit_session(raw_csvs, settings, quotes, *, start_s, end_s, max_gap_msc,
         results[frame] = dict(expected=len(expected), missing_bars=len(expected)-len(reference),
                               missing_quote_bars=len(expected)-len(observed),
                               mismatched_bars=mismatch_count, raw_sha256=digest,
+                              first_missing_csv_close_s=next(
+                                  (close for close in expected if close not in reference), None),
+                              first_missing_quote_close_s=next(
+                                  (close for close in expected if close not in observed), None),
                               first_mismatch_close_s=first_mismatch_close,
                               first_mismatch_fields=first_mismatch_fields)
     aligned = first_gap is None and all(

@@ -181,6 +181,30 @@ class AlignedAccountTests(unittest.TestCase):
         self.assertEqual(result['alignment']['frames']['H4']['first_mismatch_fields'], ['high'])
         self.assertIsNone(result['accounts'])
 
+    def test_alignment_report_locates_missing_bars_by_source(self):
+        from orrery_bar_quote_alignment import audit_session
+
+        start, end = 0, 43200
+        settings = dict(
+            chart_type='STANDARD', symbol='XAUUSD', data_source='synthetic',
+            as_of_s=end, price_basis='BID', time_format='UNIX_SECONDS',
+            column_map={key: key for key in ('time', 'open', 'high', 'low', 'close')})
+        raw = {
+            frame: export([dict(close_time=at + seconds, open=100, high=100, low=100, close=100)
+                           for at in range(start, end, seconds)
+                           if frame != 'H4' or at != 14400], seconds)
+            for frame, seconds in (('H4', 14400), ('M15', 900), ('M5', 300))
+        }
+        quotes = [dict(time_msc=at * 1000, bid=100, ask=101)
+                  for at in range(start, end, 60) if not 28800 <= at < end]
+        result = audit_session(raw, settings, quotes, start_s=start, end_s=end,
+                               max_gap_msc=60000, quote_symbol='XAUUSD',
+                               quote_source='synthetic', price_tolerance=0)
+        self.assertFalse(result['aligned'])
+        self.assertEqual(result['frames']['H4']['first_missing_csv_close_s'], 28800)
+        self.assertEqual(result['frames']['H4']['first_missing_quote_close_s'], 43200)
+        self.assertIsNone(result['frames']['M5']['first_missing_csv_close_s'])
+
     def test_wrong_h4_blocks_both_accounts(self):
         result = self.run_comparison(h4_high=101)
         self.assertEqual(result['status'], 'BLOCKED_BAR_QUOTE_ALIGNMENT')
