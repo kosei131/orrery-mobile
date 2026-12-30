@@ -101,7 +101,13 @@ class SummaryTests(unittest.TestCase):
         a.update(closed_trade_net_usd=-1, ending_balance_usd=2999, ending_equity_usd=2998,
                  balance_change_usd=-1, equity_change_usd=-2, max_sampled_equity_drawdown_usd=3,
                  open_position={'id':'NOT_FOR_OUTPUT'}, max_consecutive_losses=1)
+        for key in ('balance_return_pct', 'equity_return_pct'):
+            a.pop(key, None)
         value = _account_summary(a)
+        self.assertAlmostEqual(value['equity_return_pct'], -2/30)
+        a['equity_return_pct'] = 99
+        with self.assertRaises(ValueError): _account_summary(a)
+        del a['equity_return_pct']
         self.assertEqual(value['closed_trades'], 2); self.assertEqual(value['win_rate_fraction'], .5)
         self.assertEqual(value['expectancy_r'], -.5); self.assertEqual(value['profit_factor'], .5)
         self.assertEqual(value['open_positions'], 1)
